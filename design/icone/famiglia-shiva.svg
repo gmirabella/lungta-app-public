@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Shiva">
+<title>Shiva</title>
+<desc>Tre archi concentrici per il canto. Segno astratto senza attributi aggiuntivi.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M4 35C3 22 10 10 23 9C36 8 44 21 44 35Q44 37 41 37H38C38 24 33 16 24 16C15 16 10 24 10 35Q10 37 7 37Q4 37 4 35Z" fill="var(--blu-profondo, #3E5E6E)"/><path d="M13 35C12 26 17 20 24 20C31 20 36 27 35 35Q35 37 32 37Q29 37 29 35C29 29 27 26 24 26C20 26 19 30 19 35Q19 37 16 37Q13 37 13 35Z" fill="var(--corallo, #D9785F)"/><path d="M21 35C21 30 27 30 27 35Q27 37 25.5 37Q24.5 37 24.5 35.5Q24 34.5 23.5 35.5Q23.5 37 22.5 37Q21 37 21 35Z" fill="var(--luce, #FBF4E6)"/>
+</svg>

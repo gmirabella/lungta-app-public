@@ -1,0 +1,3246 @@
+{
+  "versione": "64993eb9631abac3",
+  "voci": [
+    {
+      "tipo_voce": "domanda_squilibrio",
+      "id": "domanda-calore",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6–7, testo sanscrito e traduzione consultati. Domande e risposte sono adattamenti editoriali per osservazione, non un questionario diagnostico validato. Giorno lunare 8: scelta di prodotto, non prescrizione del testo.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "testo": "Senti più freddo o più calore del solito?",
+      "risposte": [
+        {
+          "testo": "Cerco più calore",
+          "squilibri": [
+            "vata"
+          ]
+        },
+        {
+          "testo": "Calore, bruciore",
+          "squilibri": [
+            "pitta"
+          ]
+        },
+        {
+          "testo": "Nessuno dei due",
+          "squilibri": []
+        }
+      ]
+    },
+    {
+      "tipo_voce": "domanda_squilibrio",
+      "id": "domanda-corpo",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6–7, testo sanscrito e traduzione consultati. Domande e risposte sono adattamenti editoriali per osservazione, non un questionario diagnostico validato. Giorno lunare 8: scelta di prodotto, non prescrizione del testo.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "testo": "Come senti il corpo?",
+      "risposte": [
+        {
+          "testo": "Pesante, poca voglia di muovermi",
+          "squilibri": [
+            "kapha"
+          ]
+        },
+        {
+          "testo": "Tremori o forze che calano",
+          "squilibri": [
+            "vata"
+          ]
+        },
+        {
+          "testo": "Bene",
+          "squilibri": []
+        }
+      ]
+    },
+    {
+      "tipo_voce": "domanda_squilibrio",
+      "id": "domanda-mente",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6–7, testo sanscrito e traduzione consultati. Domande e risposte sono adattamenti editoriali per osservazione, non un questionario diagnostico validato. Giorno lunare 8: scelta di prodotto, non prescrizione del testo.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "testo": "Come senti la mente?",
+      "risposte": [
+        {
+          "testo": "Più timorosa o irritabile",
+          "squilibri": [
+            "vata"
+          ]
+        },
+        {
+          "testo": "Tranquilla",
+          "squilibri": []
+        }
+      ]
+    },
+    {
+      "tipo_voce": "domanda_squilibrio",
+      "id": "domanda-pancia",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6–7, testo sanscrito e traduzione consultati. Domande e risposte sono adattamenti editoriali per osservazione, non un questionario diagnostico validato. Giorno lunare 8: scelta di prodotto, non prescrizione del testo.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "testo": "Come va la pancia?",
+      "risposte": [
+        {
+          "testo": "Gonfiore o stitichezza",
+          "squilibri": [
+            "vata"
+          ]
+        },
+        {
+          "testo": "Fame o sete eccessive",
+          "squilibri": [
+            "pitta"
+          ]
+        },
+        {
+          "testo": "Digestione lenta",
+          "squilibri": [
+            "kapha"
+          ]
+        },
+        {
+          "testo": "Bene",
+          "squilibri": []
+        }
+      ]
+    },
+    {
+      "tipo_voce": "domanda_squilibrio",
+      "id": "domanda-sonno",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6–7, testo sanscrito e traduzione consultati. Domande e risposte sono adattamenti editoriali per osservazione, non un questionario diagnostico validato. Giorno lunare 8: scelta di prodotto, non prescrizione del testo.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "testo": "Come stai dormendo?",
+      "risposte": [
+        {
+          "testo": "Dormo poco",
+          "squilibri": [
+            "vata",
+            "pitta"
+          ]
+        },
+        {
+          "testo": "Normalmente",
+          "squilibri": []
+        }
+      ]
+    },
+    {
+      "tipo_voce": "dosha",
+      "id": "dosha-kapha",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.7: segni tradizionali di aumento, confrontati col testo; nessuna corrispondenza ai chakra NgalSo o equivalenza clinica coi nyepa tibetani attestata da questa fonte.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/7"
+      },
+      "stato": "verificato",
+      "nome": "Kapha",
+      "segni_di_aumento": [
+        "agnisādana – digestione debole",
+        "praseka – salivazione eccessiva",
+        "ālasya – pigrizia",
+        "gaurava – pesantezza"
+      ],
+      "chakra": []
+    },
+    {
+      "tipo_voce": "dosha",
+      "id": "dosha-pitta",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.7: segni tradizionali di aumento, confrontati col testo; nessuna corrispondenza ai chakra NgalSo o equivalenza clinica coi nyepa tibetani attestata da questa fonte.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/7"
+      },
+      "stato": "verificato",
+      "nome": "Pitta",
+      "segni_di_aumento": [
+        "colore giallastro di feci, urine, occhi e pelle",
+        "kṣut – fame eccessiva",
+        "tṛṭ – sete eccessiva",
+        "dāha – bruciore",
+        "alpanidratā – poco sonno"
+      ],
+      "chakra": []
+    },
+    {
+      "tipo_voce": "dosha",
+      "id": "dosha-vata",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 11 (Doṣādivijñānīya)",
+        "dettaglio": "Sūtrasthāna 11.6: segni tradizionali di aumento, confrontati col testo; nessuna corrispondenza ai chakra NgalSo o equivalenza clinica coi nyepa tibetani attestata da questa fonte.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/11/6"
+      },
+      "stato": "verificato",
+      "nome": "Vāta",
+      "segni_di_aumento": [
+        "kārśya – dimagrimento",
+        "kārṣṇya – colorito scuro",
+        "uṣṇakāmatva – desiderio di calore",
+        "kampa – tremori",
+        "ānāha – gonfiore addominale",
+        "śakṛdgraha – stitichezza",
+        "bala-, nidrā-, indriya-bhraṃśa – perdita di forza, di sonno, dei sensi",
+        "pralāpa – parlare confuso",
+        "bhrama – capogiro",
+        "dīnatā – sconforto"
+      ],
+      "chakra": []
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-abhyanga",
+      "fonte": {
+        "testo": "Vāgbhaṭa, Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.8–9",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.siva.sh/astanga-hrudaya/sutra-sthana/2/8"
+      },
+      "stato": "verificato",
+      "nome": "Abhyanga · riferimento tradizionale",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "L’Aṣṭāṅga Hṛdaya, Sūtrasthāna 2.8, descrive abhyanga come parte della routine e lo collega a vāta. Il verso 2.9 indica esclusioni tradizionali, fra cui indigestione, disturbi kapha e periodo dopo procedure di purificazione. Questi versi non forniscono una procedura personale completa con scelta dell’olio, pressione, durata e adattamenti. Qui è disponibile il riferimento per lo studio; non viene proposta una prescrizione automatica."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-ashwagandha",
+      "fonte": {
+        "testo": "NCCIH · Ashwagandha",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.nccih.nih.gov/health/ashwagandha"
+      },
+      "stato": "verificato",
+      "nome": "Ashwagandha · fonti e precauzioni",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "Pianta impiegata in Ayurveda. La scheda NCCIH distingue gli usi tradizionali dalle prove disponibili, che non stabiliscono benefici per l’infertilità femminile. Segnala precauzioni per gravidanza e allattamento, tiroide, autoimmunità, fegato e interazioni con farmaci. Mancano nella scheda originale formulazione e protocollo individuale: nessuna dose o associazione ai dosha viene inventata."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-cannella",
+      "fonte": {
+        "testo": "NCCIH · Cinnamon",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.nccih.nih.gov/health/cinnamon"
+      },
+      "stato": "verificato",
+      "nome": "Cannella · fonti e precauzioni",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "La cannella comprende specie diverse, fra cui Ceylon e cassia, con composizioni differenti. NCCIH riporta usi tradizionali in India, Cina e Persia e prove cliniche non conclusive. L’impiego alimentare non equivale a un trattamento con integratori o infusi concentrati; la cassia può apportare cumarina. La voce non prescrive tisane né associazioni automatiche ai dosha."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-curcuma",
+      "fonte": {
+        "testo": "NCCIH · Turmeric",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.nccih.nih.gov/health/turmeric"
+      },
+      "stato": "verificato",
+      "nome": "Curcuma · fonti e precauzioni",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "NCCIH descrive l’uso della curcuma nei sistemi tradizionali e distingue spezia, curcumina e formulazioni ad alta biodisponibilità. Queste ultime possono danneggiare il fegato; la sicurezza degli integratori non coincide con quella delle quantità alimentari. La vecchia etichetta “latte d’oro” non documentava una ricetta: questa scheda non propone dosi né attribuzioni ai dosha."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-liquirizia",
+      "fonte": {
+        "testo": "NCCIH · Licorice Root",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.nccih.nih.gov/health/licorice-root"
+      },
+      "stato": "verificato",
+      "nome": "Liquirizia · fonti e precauzioni",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "La radice ha impieghi documentati in diverse tradizioni, incluse quelle indiana, cinese e tibetana. NCCIH segnala che le prove non sostengono chiaramente un uso generale per condizioni di salute. La glicirrizina può provocare effetti seri, soprattutto con ipertensione, problemi cardiaci o renali; sono possibili interazioni farmacologiche. Questa scheda non propone una tisana terapeutica, una dose o un dosha da correggere."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rimedio-zenzero",
+      "fonte": {
+        "testo": "NCCIH · Ginger",
+        "dettaglio": "Controllo documentale del 1 novembre 2026. Riferimento informativo, escluso dai rimedi suggeriti automaticamente. Nessun protocollo terapeutico personale validato.",
+        "url": "https://www.nccih.nih.gov/health/ginger"
+      },
+      "stato": "verificato",
+      "nome": "Zenzero · fonti e precauzioni",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "NCCIH descrive impieghi tradizionali digestivi e distingue gli studi sugli integratori dall’uso alimentare. Gli effetti studiati non validano automaticamente una tisana o un protocollo personalizzato. Sono possibili disturbi gastrointestinali e interazioni con farmaci. La fonte è disponibile per consultazione; nessuna dose o associazione automatica ai dosha viene dedotta."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "rtu-rosenberg",
+      "fonte": {
+        "testo": "Kerstin Rosenberg · Europäische Akademie für Ayurveda, «Mit Ayurveda fit durch den Winter»",
+        "dettaglio": "Tabella «Ritucarya – Ayurvedische Gesundheitstipps für jede Jahreszeit», consultata il 2 novembre 2026. Convenzione editoriale del calendario.",
+        "url": "https://ayurveda-akademie.org/wissen/ayurveda/ayurveda-ernaehrung/ayurveda-artikel/mit-ayurveda-fit-durch-den-winter"
+      },
+      "stato": "verificato",
+      "nome": "Ṛtu · schema di Kerstin Rosenberg",
+      "tradizione": "ayurveda",
+      "famiglia": "ayurveda",
+      "testo": "Schema civile autoriale a sei periodi annuali fissi:\nHemanta · primo inverno: 22 ottobre–21 dicembre.\nŚiśira · tardo inverno: 22 dicembre–21 febbraio.\nVasanta · primavera: 22 febbraio–21 aprile.\nGrīṣma · prima estate: 22 aprile–21 giugno.\nVarṣā · tarda estate: 22 giugno–21 agosto.\nŚarad · autunno: 22 agosto–21 ottobre.\nLa fonte scrive «Shishima»; qui il nome è normalizzato in Śiśira.\nÈ una convenzione contemporanea attribuita all’autrice, distinta dal calcolo siderale delle ṛtu indiane. Le date restano fisse e non costituiscono una misurazione o una calibrazione del clima locale. Questo riferimento riporta soltanto periodi e denominazioni, senza trasformare le indicazioni alimentari o sanitarie della pagina in pratiche automatiche.\n",
+      "letture": {
+        "hemanta": "Hemanta è il primo inverno. Nella lettura stagionale di Rosenberg, il calore e il nutrimento diventano centrali nella cura quotidiana.",
+        "sisira": "Śiśira è il tardo inverno. Nello schema di Rosenberg, calore e stabilità accompagnano l’ultima parte della stagione fredda.",
+        "vasanta": "Vasanta è la primavera. La lettura di Rosenberg porta l’attenzione al movimento e alla leggerezza.",
+        "grisma": "Grīṣma è la prima estate. Nella lettura di Rosenberg, freschezza e misura accompagnano il caldo.",
+        "varsa": "Varṣā è la tarda estate nello schema di Rosenberg. L’autrice richiama un ritmo misurato e l’attenzione agli eccessi di calore e sforzo.",
+        "sarad": "Śarad è l’autunno. Nella lettura di Rosenberg, la freschezza e la leggerezza accompagnano il passaggio dopo l’estate."
+      }
+    },
+    {
+      "tipo_voce": "calendario",
+      "id": "navaratri-2026-2027",
+      "stato": "DA_VERIFICARE",
+      "periodo": "novembre 2026 - ottobre 2027",
+      "voci": [
+        {
+          "id": "magha-gupta-2027",
+          "nome": "Māgha Gupta Navarātri",
+          "tipo": "navaratri",
+          "da": "2027-02-07",
+          "a": "2027-02-15",
+          "fonte": {
+            "testo": "Drik Panchang, calendario per New Delhi",
+            "url": "https://www.drikpanchang.com/navratri/magha-gupta-navratri-dates.html?year=2027"
+          }
+        },
+        {
+          "id": "chaitra-2027",
+          "nome": "Chaitra (Vasanta) Navarātri",
+          "tipo": "navaratri",
+          "da": "2027-04-07",
+          "a": "2027-04-15",
+          "fonte": {
+            "testo": "Drik Panchang, calendario per New Delhi",
+            "url": "https://www.drikpanchang.com/navratri/chaitra-vasant-navratri-dates.html?year=2027"
+          }
+        },
+        {
+          "id": "ashadha-gupta-2027",
+          "nome": "Āṣāḍha Gupta Navarātri",
+          "tipo": "navaratri",
+          "da": "2027-07-04",
+          "a": "2027-07-12",
+          "fonte": {
+            "testo": "Drik Panchang, calendario per New Delhi",
+            "url": "https://www.drikpanchang.com/navratri/ashadha-gupta-navratri-dates.html?year=2027"
+          }
+        },
+        {
+          "id": "sharad-2027",
+          "nome": "Śāradīya Navarātri",
+          "tipo": "navaratri",
+          "da": "2027-09-30",
+          "a": "2027-10-09",
+          "fonte": {
+            "testo": "Drik Panchang, calendario per New Delhi",
+            "url": "https://www.drikpanchang.com/navratri/ashwin-shardiya-navratri-dates.html?year=2027"
+          }
+        }
+      ]
+    },
+    {
+      "tipo_voce": "calendario",
+      "id": "ngalso-2026-2027",
+      "stato": "DA_VERIFICARE",
+      "periodo": "novembre 2026 - ottobre 2027",
+      "ricorrenze_mensili": [
+        {
+          "giorno_lunare": 8,
+          "nome": "Tara e Buddha della Medicina"
+        },
+        {
+          "giorno_lunare": 10,
+          "nome": "Giorno dei Daka, offerta tsog"
+        },
+        {
+          "giorno_lunare": 15,
+          "nome": "Luna piena, Buddha Amitābha"
+        },
+        {
+          "giorno_lunare": 25,
+          "nome": "Giorno delle Dakini, offerta tsog"
+        },
+        {
+          "giorno_lunare": 30,
+          "nome": "Luna nuova, Buddha Shakyamuni"
+        }
+      ],
+      "fonte_ricorrenze": {
+        "testo": "context/03-knowledge-base.md (sezione Calendari)"
+      },
+      "voci": [
+        {
+          "id": "losar-2027",
+          "nome": "Losar, capodanno tibetano (anno della Pecora di Fuoco)",
+          "tipo": "ngalso",
+          "data": "2027-02-07",
+          "fonte": {
+            "testo": "Tibetan Nuns Project; Mindrolling Monastery, calendario 2027",
+            "url": "https://www.mindrolling.org/calendar/"
+          }
+        },
+        {
+          "id": "chotrul-duchen-2027",
+          "nome": "Chötrul Düchen (15° giorno del 1° mese)",
+          "tipo": "ngalso",
+          "data": "CONTENUTO_DA_FORNIRE"
+        },
+        {
+          "id": "saga-dawa-duchen-2027",
+          "nome": "Saga Dawa Düchen (15° giorno del 4° mese)",
+          "tipo": "ngalso",
+          "data": "CONTENUTO_DA_FORNIRE"
+        },
+        {
+          "id": "chokhor-duchen-2027",
+          "nome": "Chökhor Düchen (4° giorno del 6° mese)",
+          "tipo": "ngalso",
+          "data": "CONTENUTO_DA_FORNIRE"
+        },
+        {
+          "id": "lhabab-duchen-2027",
+          "nome": "Lhabab Düchen (22° giorno del 9° mese)",
+          "tipo": "ngalso",
+          "data": "CONTENUTO_DA_FORNIRE"
+        },
+        {
+          "id": "giorni-saltati-doppi",
+          "nome": "Giorni lunari saltati e doppi del calendario Phugpa",
+          "tipo": "ngalso",
+          "data": "CONTENUTO_DA_FORNIRE"
+        }
+      ],
+      "fonte": {
+        "testo": "Kunpen Lama Gangchen, Calendario Tibetano – Date Speciali",
+        "url": "https://kunpen.ngalso.org/calendario-tibetano/"
+      }
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "baduanjin",
+      "fonte": {
+        "testo": "Baduanjin qigong, Wikipedia (ordine più comune dei movimenti); forma standard della Chinese Health Qigong Association (2003)",
+        "dettaglio": "elenco degli otto movimenti",
+        "url": "https://en.wikipedia.org/wiki/Baduanjin_qigong"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Baduanjin – Gli otto pezzi di broccato",
+      "tradizione": "medicina_cinese",
+      "tipo": "esercizio_corpo",
+      "focus": [
+        "corpo"
+      ],
+      "durataMin": 10,
+      "durataMax": 20,
+      "istruzioni": "Sequenza di otto movimenti in piedi del qigong per la salute.",
+      "passi": [
+        {
+          "nome": "Le due mani sostengono il cielo"
+        },
+        {
+          "nome": "Tendere l'arco per colpire l'aquila"
+        },
+        {
+          "nome": "Separare cielo e terra"
+        },
+        {
+          "nome": "Il gufo saggio guarda indietro"
+        },
+        {
+          "nome": "Oscillare la testa e muovere la coda"
+        },
+        {
+          "nome": "Le due mani afferrano i piedi per rafforzare reni e vita"
+        },
+        {
+          "nome": "Stringere i pugni con sguardo intenso"
+        },
+        {
+          "nome": "Rimbalzare sulle punte"
+        }
+      ],
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "drenaggio-linfatico-semplice",
+      "fonte": {
+        "testo": "Gateshead Health NHS Foundation Trust, Simple Lymphatic Drainage (opuscolo per pazienti)",
+        "dettaglio": "passi 1-4 e 13 (respirazione, collo, clavicole, ascelle); durata circa 20 minuti",
+        "url": "https://www.gatesheadhealth.nhs.uk/resources/simple-lymphatic-drainage/"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Drenaggio linfatico semplice (parte iniziale)",
+      "tradizione": "personale",
+      "tipo": "drenaggio",
+      "focus": [
+        "corpo"
+      ],
+      "durataMin": 10,
+      "durataMax": 20,
+      "istruzioni": "Automassaggio molto lento e leggero, senza premere, mai doloroso. Da seduta o distesa.",
+      "passi": [
+        {
+          "nome": "Respirazione addominale (5 volte)"
+        },
+        {
+          "nome": "Collo: da sotto l'orecchio verso la clavicola (10 per lato)"
+        },
+        {
+          "nome": "Clavicole: pressione leggera sopra e sotto (10 per lato)"
+        },
+        {
+          "nome": "Ascelle (10 per lato)"
+        },
+        {
+          "nome": "Respirazione finale (5 volte)"
+        }
+      ],
+      "zone": [
+        "zona-spalle-collo"
+      ],
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "mattino-baduanjin",
+      "fonte": {
+        "testo": "British Health Qigong Association · Zhao Yi Gang; dimostrazione collegata da GERI",
+        "dettaglio": "Health-Preserving Characteristics of Ba Duan Jin: ordine e descrizione degli otto movimenti. GERI, Baduanjin Exercise Resources for Older Adults, 12 dicembre 2023, collega il video dell’insegnante. Non si generalizzano i risultati sugli anziani alla fertilità. Verifica 1 novembre 2026; tempi editoriali.",
+        "url": "https://healthqigong.org.uk/info/?page_alias=ba_duan_jin_article_19_health_preserving_characteristics",
+        "equivalenza_fonte": {
+          "testo": "GERI · dimostrazione dell’insegnante",
+          "url": "https://www.geri.com.sg/publications-and-products/products/videos-on-baduanjin-exercise/"
+        }
+      },
+      "stato": "verificato",
+      "nome": "Qigong del mattino · otto broccati",
+      "tradizione": "medicina_cinese",
+      "famiglia": "corpo",
+      "tipo": "esercizio_corpo",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "corpo"
+      ],
+      "durataMin": 10,
+      "durataMax": 15,
+      "istruzioni": "Promemoria per ripetere la forma già appresa: guarda prima la dimostrazione collegata se il Baduanjin è nuovo per te. Tempi editoriali, non sincronizzati al video: esegui lentamente, alterna i lati senza inseguire un numero di ripetizioni. Nessuna apnea, scatto o piegamento forzato; riposa nel tempo rimanente. Non praticare attraverso dolore, instabilità o capogiri; per problemi cervicali, lombari, articolari o recenti interventi chiedi una variante all’insegnante. La versione da 15 minuti lascia più tempo ai movimenti. È utilizzabile tutto l’anno: la fonte riconosce il rapporto con le stagioni ma non prescrive questa scaletta a una stagione specifica. I riferimenti a organi e qi appartengono al modello tradizionale, non sono diagnosi né promesse cliniche.",
+      "passi": [
+        {
+          "nome": "Preparazione in piedi",
+          "durataSec": 60,
+          "nota": "Piedi stabili, ginocchia morbide, spalle rilassate. Respiro naturale."
+        },
+        {
+          "nome": "Sostenere il cielo",
+          "durataSec": 60,
+          "nota": "Solleva insieme le mani, poi rilasciale con controllo."
+        },
+        {
+          "nome": "Tendere l’arco",
+          "durataSec": 60,
+          "nota": "Apri le braccia come per tendere un arco, alternando i lati."
+        },
+        {
+          "nome": "Separare cielo e terra",
+          "durataSec": 60,
+          "nota": "Una mano sale, l’altra scende; alterna i lati."
+        },
+        {
+          "nome": "Guardare indietro",
+          "durataSec": 60,
+          "nota": "Gira il capo a destra e sinistra entro un arco comodo."
+        },
+        {
+          "nome": "Oscillare capo e coda",
+          "durataSec": 60,
+          "nota": "Nella posizione appresa, sposta dolcemente busto e bacino tra i lati."
+        },
+        {
+          "nome": "Mani verso i piedi",
+          "durataSec": 60,
+          "nota": "Inclina il busto nella misura comoda, poi risali lentamente. Non cercare il pavimento a ogni costo."
+        },
+        {
+          "nome": "Pugni e sguardo",
+          "durataSec": 60,
+          "nota": "Alterna i pugni in avanti con controllo, senza colpi bruschi."
+        },
+        {
+          "nome": "Sollevare e abbassare i talloni",
+          "durataSec": 60,
+          "nota": "Ritorno leggero a terra, senza impatti; cerca stabilità."
+        },
+        {
+          "nome": "Chiusura e ascolto",
+          "durataSec": 60,
+          "nota": "Resta in piedi, lascia riposare le braccia e senti il corpo."
+        }
+      ],
+      "link": "https://www.youtube.com/watch?v=6lHKdnE729c",
+      "scopo_secondo_il_testo": "Forma di movimento e attenzione della tradizione cinese. I nomi terapeutici tradizionali dei broccati non dimostrano effetti su ovuli, gravidanza, peso o sistema immunitario.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "mattino-kum-nye",
+      "fonte": {
+        "testo": "Tarthang Tulku · Kum Nye — Tibetan Yoga, p. 32; Dharma Publishing",
+        "dettaglio": "Gateway to Kum Nye with Andis Egle, esercizio pubblico “Letting Go”. Verifica 1 novembre 2026. Tempi di assestamento e ascolto editoriali; durata del movimento conservata.",
+        "url": "https://dharmapublishing.com/blogs/dharma-publishing-news/gateway-to-kum-nye-with-andis-egle"
+      },
+      "stato": "verificato",
+      "nome": "Kum Nye del mattino · lasciare andare",
+      "tradizione": "medicina_tibetana",
+      "famiglia": "corpo",
+      "tipo": "esercizio_corpo",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "corpo"
+      ],
+      "durataMin": 10,
+      "durataMax": 15,
+      "istruzioni": "Kum Nye di Tarthang Tulku: yoga tibetano del suo lignaggio, distinto dal NgalSo e dal massaggio medico Ku Nye. Esercizio “Letting Go” con tre ripetizioni; la distribuzione dei minuti è editoriale. Movimento per circa un minuto, seguito da ascolto immobile. Nessuna pressione sulle ginocchia: se la posizione o il movimento danno fastidio, interrompi. Per lesioni o problemi di anche e ginocchia serve un adattamento individuale. La fonte non fornisce un protocollo clinico né associazioni stagionali o ai chakra NgalSo. Puoi sceglierlo tutto l’anno nelle mattine in cui desideri più raccoglimento.",
+      "passi": [
+        {
+          "nome": "Preparare la seduta",
+          "durataSec": 60,
+          "nota": "Siediti sul tappetino o su un cuscino, piante dei piedi unite a distanza comoda. Appoggia le mani senza premere."
+        },
+        {
+          "nome": "Lasciare andare · giro 1",
+          "durataSec": 60,
+          "nota": "Movimento leggero delle gambe su e giù, come ali; attenzione alla risalita. Niente forzature."
+        },
+        {
+          "nome": "Ascolto · giro 1",
+          "durataSec": 120,
+          "nota": "Fermati, siedi quieta e senti le sensazioni del corpo. Respiro libero."
+        },
+        {
+          "nome": "Lasciare andare · giro 2",
+          "durataSec": 60,
+          "nota": "Movimento leggero delle gambe su e giù, come ali; attenzione alla risalita. Niente forzature."
+        },
+        {
+          "nome": "Ascolto · giro 2",
+          "durataSec": 120,
+          "nota": "Fermati, siedi quieta e senti le sensazioni del corpo. Respiro libero."
+        },
+        {
+          "nome": "Lasciare andare · giro 3",
+          "durataSec": 60,
+          "nota": "Movimento leggero delle gambe su e giù, come ali; attenzione alla risalita. Niente forzature."
+        },
+        {
+          "nome": "Ascolto · giro 3",
+          "durataSec": 120,
+          "nota": "Fermati, siedi quieta e senti le sensazioni del corpo. Respiro libero."
+        }
+      ],
+      "scopo_secondo_il_testo": "Nella presentazione di Dharma Publishing il Kum Nye esplora il rilassamento e l’integrazione di corpo e mente. Questo preset non rappresenta l’intero metodo né una cura medica.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "mattino-yoga",
+      "fonte": {
+        "testo": "Ministry of AYUSH · Common Yoga Protocol",
+        "dettaglio": "Edizione International Day of Yoga: linee guida pp. 6–7; collo pp. 9–10; Tadasana e Vrksasana pp. 13–14; Trikonasana e Bhadrasana pp. 16–18; Shavasana p. 26. Verifica 1 novembre 2026; selezione e tempi editoriali.",
+        "url": "https://ndmc.gov.in/common-yoga-protocol.pdf",
+        "equivalenza_fonte": {
+          "testo": "Ministry of Ayush · IDY Handbook 2024, Digital Resources for Yoga",
+          "dettaglio": "Elenco istituzionale dei video: Common Yoga Protocol – English.",
+          "url": "https://dbtindia.gov.in/sites/default/files/IDY-Handbook-2024.pdf"
+        }
+      },
+      "stato": "verificato",
+      "nome": "Yoga del mattino · stabilità e spazio",
+      "tradizione": "yoga",
+      "famiglia": "yoga",
+      "tipo": "yoga_asana",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "corpo"
+      ],
+      "durataMin": 10,
+      "durataMax": 15,
+      "istruzioni": "Sequenza editoriale per chi conosce già queste asana. I tempi comprendono entrata, brevi ripetizioni, uscita e riposo: non sono tenute continue. Respira liberamente; interrompi se compare dolore o vertigine. Evita albero con problemi di equilibrio o artrite, triangolo con sciatalgia, problemi discali o dopo chirurgia addominale; bhadrasana con artrite grave o sciatalgia. Per adattamenti usa le indicazioni del tuo insegnante. A 15 minuti aumentano soprattutto le pause e il rilassamento. Scelta stagionale editoriale: versione breve nelle mattine calde, più distesa nei mesi freddi, secondo come ti senti. Il tema di radicamento è un’intenzione personale, non una corrispondenza asana–chakra attestata dalla fonte. Il video inglese collegato è il Common Yoga Protocol completo: è un riferimento più ampio, non una guida sincronizzata a questa selezione breve.",
+      "passi": [
+        {
+          "nome": "Arrivare in piedi",
+          "durataSec": 60,
+          "nota": "Appoggio stabile, respiro spontaneo. Prepara spazio e tappetino."
+        },
+        {
+          "nome": "Mobilità del collo",
+          "durataSec": 60,
+          "nota": "Piccole flessioni e rotazioni destra/sinistra, senza circonduzioni né forzature."
+        },
+        {
+          "nome": "Tadasana",
+          "durataSec": 120,
+          "nota": "Allunga le braccia verso l’alto; solleva i talloni solo se stabile, 10–15 secondi. Rilascia e riposa tra le ripetizioni."
+        },
+        {
+          "nome": "Vrksasana · i due lati",
+          "durataSec": 120,
+          "nota": "Piede sull’interno coscia, mai sul ginocchio. Alterna i lati, 10–30 secondi per tenuta e riposo in piedi."
+        },
+        {
+          "nome": "Trikonasana · i due lati",
+          "durataSec": 120,
+          "nota": "Gambe divaricate, inclinazione laterale senza forzare. Alterna i lati, 10–30 secondi; risali e riposa."
+        },
+        {
+          "nome": "Bhadrasana",
+          "durataSec": 60,
+          "nota": "Siediti con piante unite; sostieni le ginocchia con cuscini senza spingerle."
+        },
+        {
+          "nome": "Shavasana",
+          "durataSec": 60,
+          "nota": "Distenditi e lascia il respiro naturale. Per rialzarti prenditi il tempo necessario."
+        }
+      ],
+      "link": "https://www.youtube.com/watch?v=K-GJh9GeOxE",
+      "scopo_secondo_il_testo": "Il protocollo AYUSH presenta yoga come pratica di armonia tra corpo e mente. Questa selezione di esercizi e la sua durata sono editoriali; non è un trattamento per fertilità, immunità o dimagrimento.",
+      "daEvitareIn": [
+        "stomaco_pieno"
+      ],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "bandha-uddiyana-mula",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE",
+        "dettaglio": "controindicazioni da context/03"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Uḍḍiyāna e mūla bandha",
+      "tradizione": "yoga",
+      "tipo": "kriya",
+      "focus": [
+        "corpo"
+      ],
+      "durataMin": 3,
+      "durataMax": 10,
+      "istruzioni": "Contrazioni energetiche addominale e del perineo.",
+      "daEvitareIn": [
+        "mestruazione",
+        "gravidanza",
+        "postparto",
+        "stomaco_pieno"
+      ],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "bhramari",
+      "fonte": {
+        "testo": "Ministry of AYUSH · Common Yoga Protocol",
+        "dettaglio": "pp. 30–31, Type I, cinque cicli e precauzioni. Questa fonte non è un protocollo individuale per la gravidanza.",
+        "url": "https://ndmc.gov.in/common-yoga-protocol.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Bhrāmarī",
+      "tradizione": "yoga",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "mente"
+      ],
+      "durataMin": 3,
+      "durataMax": 5,
+      "istruzioni": "Seduta comoda, inspira dal naso ed espira con un ronzio dolce e continuo. Variante semplice senza chiudere occhi o orecchie con le dita: cinque cicli, poi respiro naturale. Nessuna apnea o forzatura; interrompi se compare fastidio. Evita con infezioni di naso o orecchie. I 3–5 minuti sono una finestra editoriale che comprende riposo.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "kapalabhati",
+      "fonte": {
+        "testo": "Ministero AYUSH, Common Yoga Protocol, 4ª edizione riveduta (maggio 2019)",
+        "dettaglio": "sezione Pranayama: Kapalabhati, 3 cicli da 40 colpi",
+        "url": "https://www.mea.gov.in/images/pdf/common-yoga-protocol-english.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Kapālabhāti",
+      "tradizione": "yoga",
+      "tipo": "kriya",
+      "focus": [
+        "corpo"
+      ],
+      "durataMin": 3,
+      "durataMax": 10,
+      "istruzioni": "Espirazioni attive e rapide dall'addome, inspirazioni passive.",
+      "daEvitareIn": [
+        "mestruazione",
+        "gravidanza",
+        "postparto",
+        "stomaco_pieno"
+      ],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "nadi-shodhana",
+      "fonte": {
+        "testo": "Ministry of AYUSH · Common Yoga Protocol",
+        "dettaglio": "pp. 29–30, cinque cicli, versione senza ritenzione e senza forzatura. Questa fonte non è un protocollo individuale per la gravidanza.",
+        "url": "https://ndmc.gov.in/common-yoga-protocol.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Nāḍī śodhana",
+      "tradizione": "yoga",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "mente"
+      ],
+      "durataMin": 3,
+      "durataMax": 5,
+      "istruzioni": "Seduta comoda: inspira a sinistra, espira a destra; inspira a destra, espira a sinistra, alternando la chiusura delicata delle narici. Cinque cicli senza trattenere, con inspirazione ed espirazione comode e di durata simile; poi respiro spontaneo. Non forzare né restringere il respiro. Interrompi con fastidio o capogiri. I 3–5 minuti comprendono riposo e sono editoriali.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "sitali",
+      "fonte": {
+        "testo": "Morarji Desai National Institute of Yoga (Ministero AYUSH), Yoga protocol for Pregnant Ladies",
+        "dettaglio": "sezione Pranayama: Sitali, 5 cicli",
+        "url": "https://www.yogamdniy.nic.in/files/pdf/Yoga-protocol-for-Pregnant-Ladies.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Śītalī",
+      "tradizione": "yoga",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo"
+      ],
+      "durataMin": 5,
+      "durataMax": 10,
+      "istruzioni": "Respirazione rinfrescante, inspirando dalla lingua arrotolata.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "ujjayi",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE",
+        "dettaglio": "voce di partenza in context/03"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Ujjāyī",
+      "tradizione": "yoga",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 10,
+      "istruzioni": "Respirazione con leggera contrazione della glottide.",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "pratiche-corso-yoga",
+      "fonte": {
+        "testo": "Insegnante del corso di yoga",
+        "dettaglio": "CONTENUTO_DA_FORNIRE"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Pratiche di un corso di yoga",
+      "tradizione": "yoga",
+      "tipo": "kriya",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "durataMin": 10,
+      "durataMax": 30,
+      "istruzioni": "CONTENUTO_DA_FORNIRE",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "video-yoga-autunno-saraswati",
+      "fonte": {
+        "testo": "Riferimento video · titolo e canale verificati su YouTube",
+        "dettaglio": "1 novembre 2026: pagina del video controllata, non visionato integralmente. Riferimento editoriale per la consultazione; nessuna validazione di un protocollo terapeutico o di un lignaggio non dichiarato.",
+        "url": "https://www.youtube.com/watch?v=qm-76fkIrVY"
+      },
+      "stato": "verificato",
+      "nome": "Yoga autunno · Saraswati",
+      "tradizione": "yoga",
+      "famiglia": "yoga",
+      "testo": "Lezione di riferimento per “autunno – Saraswati”. Titolo originale “pratica n 5 Coltiva la tua fiamma interiore”, canale wamiyoga, durata circa 1:27:41. Il collegamento stagionale e a Saraswati è un'associazione editoriale; non è attestato dalla descrizione, assente sulla pagina, come prescrizione antica. Seguendo il video restano valide le indicazioni del proprio insegnante. Nessun esercizio viene ricostruito dal titolo.",
+      "link": "https://www.youtube.com/watch?v=qm-76fkIrVY"
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "video-yoga-nidra-utente",
+      "fonte": {
+        "testo": "Riferimento video · titolo e canale verificati su YouTube",
+        "dettaglio": "1 novembre 2026: pagina del video controllata, non visionato integralmente. Riferimento editoriale per la consultazione; nessuna validazione di un protocollo terapeutico o di un lignaggio non dichiarato.",
+        "url": "https://www.youtube.com/watch?v=AKNFGJmXvhg"
+      },
+      "stato": "verificato",
+      "nome": "Yoga nidra · Fermati a Respirare l’Autunno",
+      "tradizione": "yoga",
+      "famiglia": "yoga",
+      "testo": "Riferimento video come yoga nidra. Titolo originale “Fermati a Respirare l’Autunno”, canale wamiyoga, circa 9:51. La pagina non fornisce una descrizione: non viene attribuito alla scuola Satyananda/Bihar né si ricostruiscono una sequenza o precauzioni non verificate. Il titolo “yoga nidra” è la classificazione editoriale del progetto.",
+      "link": "https://www.youtube.com/watch?v=AKNFGJmXvhg"
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "yoga-nidra-satyananda",
+      "fonte": {
+        "testo": "Swami Satyananda Saraswati, Yoga Nidra, Bihar School of Yoga",
+        "dettaglio": "opera di riferimento"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Yoga nidra",
+      "tradizione": "yoga",
+      "tipo": "yoga_nidra",
+      "focus": [
+        "mente",
+        "corpo"
+      ],
+      "durataMin": 20,
+      "durataMax": 45,
+      "istruzioni": "Rilassamento guidato in posizione distesa, nella tradizione Satyananda.",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "amitayus",
+      "fonte": {
+        "testo": "Lama Caroline, Práctica de Tara Blanca – trascrizione dell'insegnamento, Albagnano Healing Meditation Centre, 9 aprile 2020",
+        "dettaglio": "p. 5, mantra di Amitayus (forma lunga e breve)",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/LC_ES_practica_de_Tara_Blanca.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Amitayus",
+      "nomiAlternativi": [
+        "Tsepame"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Divinità di lunga vita",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM AMARANI DZIWANTIYE SOHA"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "buddha-della-medicina",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Um arco-íris de néctares medicinais – Prática de Autocura Tântrica NgalSo dos Sete Buddhas da Medicina, Centro de Dharma da Paz (gennaio 2017)",
+        "dettaglio": "sezioni Mantra do Buddha da Medicina e Repetição do mantra",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Buddha-da-Medicina.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Buddha della Medicina",
+      "nomiAlternativi": [
+        "Sangye Menla",
+        "Bhaishajyaguru"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Guarigione di corpo e mente",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "TAYATHA OM BEKANDZE BEKANDZE MAHA BEKANDZE BEKANDZE RANDZA SAMUGATE BEKANDZAYE SOHA",
+        "mantri_ngalso": [
+          "OM AH GURU BUDDHA BEKANDZE SHANTI SIDDHI HUNG",
+          "OM AH GURU BUDDHA BEKANDZE PUNHIE SIDDHI HUNG",
+          "OM AH GURU BUDDHA BEKANDZE PRAJNA SIDDHI HUNG",
+          "OM AH GURU BUDDHA BEKANDZE SIDDHI SIDDHI HUNG"
+        ]
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "chenrezig",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "p. 17, Iniziazione segreta",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Chenrezig",
+      "nomiAlternativi": [
+        "Avalokiteshvara"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Compassione",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "OM MANI PEME HUM"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "dzambhala-giallo",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE",
+        "dettaglio": "da context/03, senza fonte"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Dzambhala Giallo",
+      "nomiAlternativi": [],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Prosperità, generosità",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM DZAMBHALA DZALENDRAYE SOHA"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "lama-gangchen",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "p. 4, Invocazione del Guru",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Lama Gangchen Rinpoche",
+      "nomiAlternativi": [
+        "Lobsang Thubten Trinley Yarpel"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Guru radice del lignaggio NgalSo",
+      "attivita": [],
+      "mantra": {
+        "testo": "OM AH GURU VAJRADHARA SUMATI MUNI SHASANE KARMA UTA VARDANYE SHRI BADHRA VAR SAMANYA SARWA SIDDHI HUM HUM"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "lama-tsongkhapa",
+      "fonte": {
+        "testo": "Lama Tsongkhapa Guru Yoga (Ganden Lha Gyäma), Lama Yeshe Wisdom Archive / FPMT",
+        "dettaglio": "mantra del nome",
+        "url": "https://www.lamayeshe.com/node/17483"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Lama Tsongkhapa",
+      "nomiAlternativi": [
+        "Je Rinpoche",
+        "Lobsang Drakpa"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Unione di compassione, saggezza e potere (Chenrezig, Manjushri, Vajrapani)",
+      "attivita": [],
+      "mantra": {
+        "testo": "OM AH GURU VAJRADHARA SUMATI KIRTI SIDDHI HUM"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "manjushri",
+      "fonte": {
+        "testo": "Ven. Thubten Chodron, insegnamento sul Lama Tsongkhapa Guru Yoga",
+        "dettaglio": "insegnamento sul Guru Yoga di Lama Tsongkhapa",
+        "url": "https://thubtenchodron.org/?p=28875"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Manjushri",
+      "nomiAlternativi": [
+        "Jampelyang"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Saggezza, chiarezza",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM AH RA PA TSA NA DHI"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "padmasattva",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 50",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Padmasattva",
+      "nomiAlternativi": [],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Purificazione",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "OM PADMASATTVA SAMAYA MANU PALAYA … AH HUNG PHE (mantra delle cento sillabe)"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "shakyamuni",
+      "fonte": {
+        "testo": "Lama Michel Rinpoche, Meditazione guidata delle pratiche preliminari e dell'Autoguarigione Tantrica NgalSo, Lama Gangchen Peace Publications (SD-313-IT-01)",
+        "dettaglio": "pratiche preliminari",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/SD-313-IT-01.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Buddha Shakyamuni",
+      "nomiAlternativi": [],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Base di ogni pratica",
+      "attivita": [],
+      "mantra": {
+        "testo": "OM MUNI MUNI MAHAMUNI SHAKYAMUNIYE SOHA"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "tara-bianca",
+      "fonte": {
+        "testo": "Lama Caroline, Práctica de Tara Blanca – trascrizione dell'insegnamento, Albagnano Healing Meditation Centre, 9 aprile 2020",
+        "dettaglio": "pp. 7, 10–11, 16–19; verificata la distinzione fra recitazione e pratica completa.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/LC_ES_practica_de_Tara_Blanca.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara Bianca",
+      "nomiAlternativi": [
+        "Drolkar"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Figura di lunga vita nella tradizione NgalSo. Per la recitazione occorre la trasmissione; la pratica completa e l’autogenerazione richiedono la relativa autorizzazione del maestro. Il significato spirituale di lunga vita non è una promessa clinica.",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM TARE TUTTARE TURE MAMA AYUR PUNYE GYANA PUSHTRIM KURUYE SOHA",
+        "variante_per_il_guru": "OM TARE TUTTARE TURE GURU AYUR PUNYE GYANA PUSHTRIM KURUYE SOHA"
+      },
+      "iconografia": "Tara bianca con sette occhi: tre sul volto, uno su ciascun palmo e su ciascuna pianta dei piedi; seduta su un disco lunare.",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "tara-chittamani",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 33: visualizzazione frontale e iconografia; pp. 46–49: mantra e significato religioso.",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara Chittamani",
+      "nomiAlternativi": [
+        "Tara Tchittamani"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Tara liberatrice dalle paure nel contesto spirituale NgalSo. Questa scheda conserva i requisiti di trasmissione del lignaggio; non è un’autorizzazione alla pratica completa. Per la semplice recitazione pubblica è disponibile la scheda distinta Tara Verde — recitazione del mantra, basata sulle indicazioni FPMT.",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "OM TARE TUTTARE TURE SOHA"
+      },
+      "iconografia": "Tara verde smeraldo, seduta su loto, sole e luna; gamba destra distesa e sinistra raccolta. La mano destra esprime generosità, la sinistra il gesto delle Tre Gioielli; entrambe reggono steli di utpala.",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "tara-verde",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 33: visualizzazione frontale e iconografia; pp. 46–49: mantra e significato religioso.",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara Verde",
+      "nomiAlternativi": [
+        "Drolma",
+        "Jetsun Drolma"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Tara liberatrice dalle paure nel contesto spirituale NgalSo. Questa scheda conserva i requisiti di trasmissione del lignaggio; non è un’autorizzazione alla pratica completa. Per la semplice recitazione pubblica è disponibile la scheda distinta Tara Verde — recitazione del mantra, basata sulle indicazioni FPMT.",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "OM TARE TUTTARE TURE SOHA"
+      },
+      "iconografia": "Tara verde smeraldo, seduta su loto, sole e luna; gamba destra distesa e sinistra raccolta. La mano destra esprime generosità, la sinistra il gesto delle Tre Gioielli; entrambe reggono steli di utpala.",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "ushnishavijaya",
+      "fonte": {
+        "testo": "Lama Caroline, Pratica di Ushnishavijaya – trascrizione dell'insegnamento, Albagnano Healing Meditation Centre, 7 aprile 2020",
+        "dettaglio": "pp. 5, 9 e sezione dei mantra brevi; verificata la distinzione fra recitazione e pratica completa.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Pratica_di_Ushnishavijaya_Lama_Caroline.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Ushnishavijaya",
+      "nomiAlternativi": [
+        "Namgyalma"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Figura di lunga vita nella tradizione NgalSo. Per la recitazione occorre la trasmissione; la pratica completa e l’autogenerazione richiedono la relativa autorizzazione del maestro. Il significato spirituale di lunga vita non è una promessa clinica.",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM BHRUM SOHA / OM AMRITA AYUR DADE SOHA"
+      },
+      "iconografia": "Figura bianca con tre volti e otto braccia. Lama Caroline descrive anche una visualizzazione semplificata con un volto, due braccia, vaso di lunga vita e doppio vajra.",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "vajrasattva",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE",
+        "dettaglio": "forma breve in context/03, senza fonte"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Vajrasattva",
+      "nomiAlternativi": [
+        "Dorje Sempa"
+      ],
+      "tradizione": "gelug_ngalso",
+      "qualita": "Purificazione",
+      "attivita": [
+        "pacificare"
+      ],
+      "mantra": {
+        "testo": "OM VAJRASATTVA HUM"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-accresce",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che accresce tutte le cose positive",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE PUNHYA SIDDHI SOHA",
+      "scopo_secondo_il_testo": "Accrescere il positivo",
+      "attivita": [
+        "accrescere"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-elemento-acqua",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 47",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che protegge dalla distruzione per acqua",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MAMA SARWA BAM BAM DZALA BHAYA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Protezione dalla distruzione per l'elemento acqua",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-elemento-fuoco",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 47",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che protegge dalla distruzione per fuoco",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MAMA SARWA RAM RAM DZALA BHAYA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Protezione dalla distruzione per l'elemento fuoco",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-elemento-spazio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 47",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che protegge dalla distruzione per spazio",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MAMA SARWA EH EH DZALA BHAYA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Protezione dalla distruzione per l'elemento spazio",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-elemento-terra",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 47",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che protegge dalla distruzione per terra",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MAMA SARWA LAM LAM DZALA BHAYA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Protezione dalla distruzione per l'elemento terra",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-elemento-vento",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "p. 47",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che protegge dalla distruzione per vento",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MAMA SARWA YAM YAM DZALA BHAYA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Protezione dalla distruzione per l'elemento vento",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-longevita",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che concede la longevità",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE AYUR SIDDHI SOHA",
+      "scopo_secondo_il_testo": "Longevità",
+      "attivita": [
+        "accrescere"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-ostacoli",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che distrugge tutti gli ostacoli",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE SHATRUM MARAYA HUNG PHE",
+      "scopo_secondo_il_testo": "Distruzione degli ostacoli",
+      "attivita": [
+        "irata"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": true
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-pace",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che concede pace interiore e pace nel mondo",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE SHANTI SIDDHI SOHA",
+      "scopo_secondo_il_testo": "Pace interiore e nel mondo",
+      "attivita": [
+        "pacificare"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-attaccamento",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dall'attaccamento",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE DOTCHAG SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dal grande fiume dell'attaccamento",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-attaccamento"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-avarizia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dall'avarizia",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE SERNE SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dalla prigione dell'avarizia",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-orgoglio"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-dubbio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dal dubbio",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE TETSON SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dai demoni del dubbio",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-dubbio"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-gelosia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dalla gelosia",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE THRADOK SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dal serpente della gelosia",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-gelosia"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-ignoranza",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dall'ignoranza",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE MARIGPA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dagli elefanti selvaggi dell'ignoranza",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-confusione"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-odio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dall'odio",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE KONTRO SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dalle fiamme dell'odio",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-rabbia"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-orgoglio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dall'orgoglio",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE NGAGUIEL SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dal leone selvaggio dell'orgoglio",
+      "attivita": [
+        "pacificare"
+      ],
+      "stati": [
+        "stato-orgoglio"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-paura-visioni-errate",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che libera dalle visioni errate",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE TAWA LOGPA SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Liberazione dai ladri delle visioni errate",
+      "attivita": [
+        "pacificare"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-potere",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che concede potere",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE WASHAM KURU HO",
+      "scopo_secondo_il_testo": "Potere (magnetizzare)",
+      "attivita": [
+        "magnetizzare"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-purifica",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che purifica tutte le cose negative",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE SARWA PAPAM SHANTI KURUYE SOHA",
+      "scopo_secondo_il_testo": "Purificazione",
+      "attivita": [
+        "pacificare"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-tutte-le-realizzazioni",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 47-48",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Tara che concede tutte le realizzazioni",
+      "tradizione": "gelug_ngalso",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recitazione da svolgere soltanto secondo le istruzioni e le autorizzazioni ricevute dal proprio insegnante. Questa scheda non insegna la sadhana completa né l’autogenerazione. I 5–15 minuti sono una scelta del timer, non una durata prescritta dal testo. Lo scopo è religioso e non costituisce una promessa sanitaria.",
+      "divinitaId": "tara-chittamani",
+      "mantra": "OM TARE TUTTARE TURE SARWA SIDDHI SOHA",
+      "scopo_secondo_il_testo": "Tutte le realizzazioni",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": true,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "tara-verde-recitazione",
+      "fonte": {
+        "testo": "FPMT, Discovering Buddhism — General Practice Questions; Green Tara Mantra, recitazione di Lama Zopa Rinpoche",
+        "dettaglio": "FAQ: Is it necessary to receive empowerment or permission before reciting the mantra of Green Tara? Recitazione pubblica; non autorizza la sadhana completa. Mantra confrontato anche con il testo NgalSo di Tara, p. 46.",
+        "url": "https://fpmt.org/education/programs/discovering-buddhism/faq/faq-general-practice-questions-page-2/"
+      },
+      "stato": "verificato",
+      "nome": "Tara Verde — recitazione del mantra",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "tara",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "spirituale"
+      ],
+      "durataMin": 5,
+      "durataMax": 15,
+      "istruzioni": "Recita il mantra a voce o mentalmente, con un ritmo confortevole e senza trattenere il respiro. Puoi ascoltare la registrazione di Lama Zopa Rinpoche dalla pagina collegata. Questa scheda segue l’indicazione pubblica FPMT per la sola recitazione: la trasmissione orale è raccomandata, ma non è un requisito. Non comprende autogenerazione o sadhana di Tara Cittamani. I 5–15 minuti sono una scelta libera del timer. Registrazione musicale scelta dall’utente: Meditative Mind, collegamento YouTube a 2:02. La scelta dell’interprete non sostituisce la fonte FPMT della recitazione pubblica.",
+      "link": "https://www.youtube.com/watch?v=eBopONbgNpQ&t=122s",
+      "mantra": "OM TARE TUTTARE TURE SOHA",
+      "scopo_secondo_il_testo": "Devozione a Tara e aspirazione a superare gli ostacoli interiori, con una motivazione di beneficio per gli esseri. Fonte Gelug FPMT, distinta dalle istruzioni specifiche del lignaggio NgalSo.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "lettura-ngalso-cornice",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen Rinpoche · History of Tibetan Elemental Astrology, sito ufficiale NgalSo",
+        "dettaglio": "Passaggio finale di History, paragrafi sul carattere non fatalista dell’astrologia e sulla pratica spirituale e cura degli altri (righe 42–44 della pagina consultata). Parafrasi italiana; l’ultima frase esplicita il criterio editoriale di Lung-ta. Non vengono trascritte istruzioni rituali, corrispondenze terapeutiche o previsioni individuali. Verifica documentale del 2 novembre 2026.",
+        "url": "https://tibetanastrology.ngalso.org/home?_locale=en-gb"
+      },
+      "stato": "verificato",
+      "nome": "La lettura del giorno nella prospettiva NgalSo",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "altro",
+      "testo": "Nella prospettiva NgalSo, l’astrologia tibetana non descrive un destino immutabile: ciò che accade dipende anche dalle nostre azioni. La pratica spirituale e la cura degli altri possono cambiare il modo in cui viviamo. La lettura del giorno conserva questa apertura al cambiamento, senza trasformarsi in un verdetto sulla persona."
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "lettura-ngalso-giorni",
+      "fonte": {
+        "testo": "Calendario Tibetano NgalSo España · Año 2148, 2021–2022",
+        "dettaglio": "Sezione Referencias, pagina 34 del PDF (indice 33), tabella Los días de la semana llevan nombres de los astros; testo estratto confrontato per tutti i sette giorni. Chiavi editoriali 0=domenica fino a 6=sabato. La tabella documenta i nomi dei giorni, non una lettura psicologica, un oroscopo del 2026 o un calcolo dei transiti. Verifica documentale del 2 novembre 2026.",
+        "url": "https://www.ngalso.es/es/calendario-tibetano-2021-v3.pdf"
+      },
+      "stato": "verificato",
+      "nome": "I giorni e gli astri nella settimana tibetana",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "altro",
+      "testo": "Nella settimana tibetana i giorni portano i nomi degli astri. Questa corrispondenza è un riferimento del calendario: non attribuisce al giorno qualità psicologiche e non descrive la posizione attuale dei pianeti.",
+      "letture": {
+        "0": "La domenica porta il nome del Sole nella settimana tibetana.",
+        "1": "Il lunedì porta il nome della Luna nella settimana tibetana.",
+        "2": "Il martedì porta il nome di Marte nella settimana tibetana.",
+        "3": "Il mercoledì porta il nome di Mercurio nella settimana tibetana.",
+        "4": "Il giovedì porta il nome di Giove nella settimana tibetana.",
+        "5": "Il venerdì porta il nome di Venere nella settimana tibetana.",
+        "6": "Il sabato porta il nome di Saturno nella settimana tibetana."
+      }
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "lettura-occidentale-segni",
+      "fonte": {
+        "testo": "Dana Gerhardt · The Signs — and Hercules’ Twelve Labors, Astrodienst",
+        "dettaglio": "Sintesi italiane originali dei dodici paragrafi Aries–Pisces e dei relativi articoli autoriali collegati dalla pagina. Il significato riguarda il segno, non un pronostico individuale del transito lunare. La categoria personale è una collocazione editoriale nello schema di Lung-ta, che non dispone di una tradizione occidentale dedicata; non indica una fonte autobiografica. Verifica documentale del 2 novembre 2026.",
+        "url": "https://www.astro.com/astrology/in_dg_signs_e.htm"
+      },
+      "stato": "verificato",
+      "nome": "I dodici segni nella lettura simbolica occidentale",
+      "tradizione": "personale",
+      "famiglia": "altro",
+      "testo": "Questi richiami appartengono al simbolismo occidentale dei segni: sono spunti di osservazione, non previsioni personali né descrizioni di come dovresti sentirti.",
+      "letture": {
+        "Ariete": "Iniziativa e coraggio del primo passo.",
+        "Toro": "Semplicità, sicurezza e concretezza.",
+        "Gemelli": "Curiosità, scambio e prospettive diverse.",
+        "Cancro": "Ascolto dei sentimenti e protezione.",
+        "Leone": "Creatività, coraggio e fiducia nell’espressione.",
+        "Vergine": "Attenzione pratica e cura dei dettagli.",
+        "Bilancia": "Relazione, confronto e ricerca di accordo.",
+        "Scorpione": "Profondità, intuizione e determinazione.",
+        "Sagittario": "Esplorazione, speranza e ricerca di significato.",
+        "Capricorno": "Responsabilità, costanza e disciplina.",
+        "Acquario": "Idee nuove e prospettiva collettiva.",
+        "Pesci": "Immaginazione, sensibilità e connessioni."
+      }
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "lettura-vedica-mansioni",
+      "fonte": {
+        "testo": "Drik Panchang · Nakshatra Seven Category Classification",
+        "dettaglio": "Sezioni Star grouping in Vedic Astrology e Seven Nakshatra Groups, elenco e spiegazioni delle sette classi (righe 134–239 della pagina consultata). Per la divisione standard in 27 settori si esclude Abhijit, elencato separatamente. Le classi cruel e sharp riportano solo l’etichetta storica: nessuna attività ostile è trascritta e nessuna qualità benefica viene inventata. La categoria personale è una collocazione editoriale nello schema, privo di una tradizione jyotiṣa dedicata. Verifica documentale del 2 novembre 2026.",
+        "url": "https://www.drikpanchang.com/panchang/nakshatra/classification/nakshatra-seven-category.html"
+      },
+      "stato": "verificato",
+      "nome": "Le classi tradizionali dei nakṣatra",
+      "tradizione": "personale",
+      "famiglia": "altro",
+      "testo": "Nel muhūrta, la scelta tradizionale dei tempi, i nakṣatra sono raggruppati secondo le attività a cui vengono associati. La classe della mansione lunare è un riferimento culturale: non descrive il carattere di chi legge e non predice ciò che gli accadrà.",
+      "letture": {
+        "fixed": "La classe stabile richiama opere destinate a durare, come costruzioni e coltivazioni.",
+        "movable": "La classe mobile è associata a viaggi, spostamenti e attività che richiedono movimento.",
+        "mixed": "La classe mista è associata a lavorazioni tecniche, materiali e fuoco.",
+        "swift": "La classe rapida è associata all’avvio di attività, all’apprendimento e alle arti.",
+        "gentle": "La classe gentile è associata alla musica, al gioco e all’amicizia.",
+        "cruel": "Classe tradizionale ugra o krura, detta aspra.",
+        "sharp": "Classe tradizionale teekshna o daruna, detta acuta."
+      }
+    },
+    {
+      "tipo_voce": "chakra",
+      "id": "chakra-capo",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 5-10, 15; corrispondenze della pratica religiosa, non indicazioni cliniche. Diagramma di p. 6 controllato visivamente.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Chakra del capo",
+      "ordine": 1,
+      "elemento": "spazio",
+      "colore_luce": "bianco",
+      "loto": {
+        "colore": "bianco",
+        "petali": 32
+      },
+      "sillaba_seme": "OM",
+      "mantra_elemento": "EH HO SHUDDE SHUDDE SOHA",
+      "simbolo": "Ruota del Dharma bianca marcata dalla OM",
+      "guaritore": {
+        "nome": "Vairochana",
+        "colore": "bianco",
+        "mudra": "mudra dell'insegnamento",
+        "mantra": "OM AH VAIROCHANA HUM",
+        "mantra_generazione": "OM KORLO NANGDZE DORJE",
+        "iniziazione_nella_pratica": "iniziazione del Nome",
+        "lama": "Lama Namze Dorje Kien"
+      },
+      "veleni": [
+        "ignoranza",
+        "chiusura mentale"
+      ],
+      "aggregato": "forma",
+      "reame": "animale",
+      "umore_tibetano": "flemma",
+      "vento": "Vento che sostiene la vita",
+      "qualita_conferite": [
+        "intelligenza",
+        "Saggezza simile allo Specchio",
+        "corpo di puro cristallo",
+        "potere di pacificazione"
+      ]
+    },
+    {
+      "tipo_voce": "chakra",
+      "id": "chakra-cuore",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 5-10, 13; corrispondenze della pratica religiosa, non indicazioni cliniche. Diagramma di p. 6 controllato visivamente.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Chakra del cuore",
+      "ordine": 3,
+      "elemento": "terra",
+      "colore_luce": "blu",
+      "loto": {
+        "colore": "blu",
+        "petali": 8
+      },
+      "sillaba_seme": "HUM",
+      "mantra_elemento": "LAM HO SHUDDE SHUDDE SOHA",
+      "simbolo": "Dorje blu marcato dalla HUM",
+      "guaritore": {
+        "nome": "Akshobya",
+        "colore": "blu",
+        "mudra": "mudra della stabilità",
+        "mantra": "OM AH AKSHOBYA HUM",
+        "mantra_generazione": "HUM DORJE MIKYO DORJE",
+        "iniziazione_nella_pratica": "iniziazione dell'Acqua",
+        "lama": "Lama Michio Dorje Kien"
+      },
+      "veleni": [
+        "odio",
+        "ira"
+      ],
+      "aggregato": "coscienza",
+      "reame": "esseri infernali",
+      "umore_tibetano": "bile",
+      "vento": "Vento pervasivo",
+      "qualita_conferite": [
+        "compassione",
+        "Saggezza del Dharmadatu",
+        "mente di puro cristallo",
+        "potere della stabilità"
+      ],
+      "zone_secondo_il_testo": [
+        "cuore",
+        "circolazione"
+      ],
+      "stati_secondo_il_testo": [
+        "nervosismo",
+        "ansia",
+        "panico",
+        "stress"
+      ]
+    },
+    {
+      "tipo_voce": "chakra",
+      "id": "chakra-gola",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 5-10, 14; corrispondenze della pratica religiosa, non indicazioni cliniche. Diagramma di p. 6 controllato visivamente.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Chakra della gola",
+      "ordine": 2,
+      "elemento": "acqua",
+      "colore_luce": "rosso",
+      "loto": {
+        "colore": "rosso",
+        "petali": 16
+      },
+      "sillaba_seme": "AH",
+      "mantra_elemento": "BAM HO SHUDDE SHUDDE SOHA",
+      "simbolo": "Fiore di Loto rosso marcato dalla AH",
+      "guaritore": {
+        "nome": "Amitabha",
+        "colore": "rosso",
+        "mudra": "mudra della concentrazione",
+        "mantra": "OM AH AMITABHA HUM",
+        "mantra_generazione": "AH PEMA CHO DORJE",
+        "iniziazione_nella_pratica": "iniziazione del Dorje",
+        "lama": "Lama Cio Dorje Kien"
+      },
+      "veleni": [
+        "attaccamento",
+        "desiderio"
+      ],
+      "aggregato": "discriminazione",
+      "reame": "umano",
+      "umore_tibetano": "bile",
+      "vento": "Vento ascendente",
+      "qualita_conferite": [
+        "soddisfazione",
+        "Saggezza Discriminante",
+        "consapevolezza",
+        "parola pura",
+        "potere di controllo della mente"
+      ],
+      "zone_secondo_il_testo": [
+        "gola",
+        "tiroide",
+        "lingua",
+        "bocca",
+        "naso"
+      ],
+      "stati_secondo_il_testo": [
+        "nervosismo",
+        "impazienza",
+        "intolleranza",
+        "difficoltà di memoria"
+      ]
+    },
+    {
+      "tipo_voce": "chakra",
+      "id": "chakra-ombelico",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 5-10, 12; corrispondenze della pratica religiosa, non indicazioni cliniche. Diagramma di p. 6 controllato visivamente.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Chakra dell'ombelico",
+      "ordine": 4,
+      "elemento": "fuoco",
+      "colore_luce": "giallo",
+      "loto": {
+        "colore": "giallo",
+        "petali": 64
+      },
+      "sillaba_seme": "TRAM",
+      "mantra_elemento": "RAM HO SHUDDE SHUDDE SOHA",
+      "simbolo": "Gioiello giallo marcato dalla TRAM",
+      "guaritore": {
+        "nome": "Ratnasambhava",
+        "colore": "giallo",
+        "mudra": "mudra della generosità",
+        "mantra": "OM AH RATNASAMBHAVA HUM",
+        "mantra_generazione": "TRAM NORBU RINCIUNG DORJE",
+        "iniziazione_nella_pratica": "iniziazione della Corona",
+        "lama": "Lama Rinciung Dorje Kien"
+      },
+      "veleni": [
+        "orgoglio",
+        "avarizia"
+      ],
+      "aggregato": "sensazione",
+      "reame": "spiriti famelici",
+      "umore_tibetano": "flemma e bile combinati",
+      "vento": "Vento simile al fuoco",
+      "qualita_conferite": [
+        "umiltà",
+        "generosità",
+        "Saggezza dell'Equanimità",
+        "pure qualità",
+        "potere dell'incremento"
+      ],
+      "zone_secondo_il_testo": [
+        "stomaco",
+        "digestione",
+        "articolazioni",
+        "pelle"
+      ]
+    },
+    {
+      "tipo_voce": "chakra",
+      "id": "chakra-segreto",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 5-10, 11; corrispondenze della pratica religiosa, non indicazioni cliniche. Diagramma di p. 6 controllato visivamente.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Chakra segreto",
+      "ordine": 5,
+      "elemento": "aria",
+      "colore_luce": "verde",
+      "loto": {
+        "colore": "verde",
+        "petali": 32
+      },
+      "sillaba_seme": "HRI",
+      "mantra_elemento": "YAM HO SHUDDE SHUDDE SOHA",
+      "simbolo": "Doppio Dorje verde marcato dalla HRI",
+      "guaritore": {
+        "nome": "Amoghasiddhi",
+        "colore": "verde",
+        "mudra": "mudra della protezione dalla paura",
+        "mantra": "OM AH AMOGHASIDDHI HUM",
+        "mantra_generazione": "HRI NATSO DORJE TON YON DORJE",
+        "iniziazione_nella_pratica": "iniziazione della Campana",
+        "lama": "Lama Tonyon Dorje Kien"
+      },
+      "veleni": [
+        "gelosia",
+        "paura"
+      ],
+      "aggregato": "fattori composti",
+      "reame": "semidei (asura)",
+      "umore_tibetano": "vento",
+      "vento": "Vento discendente",
+      "qualita_conferite": [
+        "capacità di gioire",
+        "Saggezza che Tutto Compie",
+        "azione illuminata"
+      ],
+      "zone_secondo_il_testo": [
+        "reni",
+        "vescica",
+        "organi sessuali",
+        "ginocchia",
+        "sciatica"
+      ]
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "autoguarigione-ngalso-ambiente",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione per l'Ambiente – Meditazione guidata, Lama Gangchen Peace Publications",
+        "dettaglio": "pratica trasmessa nel 1994; sezione 'Purificazione pacifica e irata dei cinque elementi'",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/SH-Environment-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Autoguarigione per l'Ambiente",
+      "nomiAlternativi": [
+        "Metodo per risvegliare ed energizzare i cinque elementi"
+      ],
+      "tradizione": "gelug_ngalso",
+      "tipo": "autoguarigione",
+      "focus": [
+        "mente",
+        "corpo"
+      ],
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "istruzioni": "Purificazione pacifica e irata dei cinque elementi (spazio, vento, fuoco, terra, acqua) con il mantra EH YAM RAM LAM BAM x3, SHUDDHE SHUDDHE SOHA x2, attraverso i cinque venti degli elementi e il potere delle Cinque Grandi Madri.",
+      "chakraNgalso": [
+        "chakra-capo",
+        "chakra-gola",
+        "chakra-cuore",
+        "chakra-ombelico",
+        "chakra-segreto"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "autoguarigione-ngalso-i-iii",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Autoguarigione Tantrica NgalSo I e III",
+      "tradizione": "gelug_ngalso",
+      "tipo": "autoguarigione",
+      "focus": [
+        "mente",
+        "corpo"
+      ],
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "istruzioni": "CONTENUTO_DA_FORNIRE",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "autoguarigione-ngalso-ii",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "sequenza delle sezioni, pp. 4-20; durata editoriale per il timer",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Autoguarigione Tantrica NgalSo II",
+      "nomiAlternativi": [
+        "Forma di Puro Cristallo",
+        "Come rilassare corpo, parola e mente"
+      ],
+      "tradizione": "gelug_ngalso",
+      "tipo": "autoguarigione",
+      "focus": [
+        "mente",
+        "corpo"
+      ],
+      "durataMin": 20,
+      "durataMax": 30,
+      "passi": [
+        {
+          "nome": "Invocazione del Guru e richiesta del suo permesso"
+        },
+        {
+          "nome": "Richiesta al Guru Buddha delle benedizioni per i cinque chakra"
+        },
+        {
+          "nome": "Purificazione dei cinque elementi ai cinque chakra"
+        },
+        {
+          "nome": "Generazione dei cinque fiori di loto"
+        },
+        {
+          "nome": "Generazione delle cinque sillabe-seme"
+        },
+        {
+          "nome": "Generazione dei cinque simboli"
+        },
+        {
+          "nome": "Generazione dei cinque Supremi Guaritori"
+        },
+        {
+          "nome": "Iniziazioni dei cinque Supremi Guaritori (Campana, Corona, Acqua, Dorje, Nome)"
+        },
+        {
+          "nome": "Iniziazione del maestro Vajra"
+        },
+        {
+          "nome": "Iniziazione segreta (energia maschile e femminile)"
+        },
+        {
+          "nome": "Iniziazione della consorte di Saggezza"
+        },
+        {
+          "nome": "Iniziazione della parola"
+        },
+        {
+          "nome": "Preghiere e dediche"
+        }
+      ],
+      "link": "https://www.youtube.com/watch?v=FS5Tqcx9hCo",
+      "chakraNgalso": [
+        "chakra-capo",
+        "chakra-gola",
+        "chakra-cuore",
+        "chakra-ombelico",
+        "chakra-segreto"
+      ],
+      "daEvitareIn": [],
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "autoguarigione-ngalso-quotidiana",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo – Pratica quotidiana di autoguarigione, Lama Gangchen Peace Publications, prima edizione italiana 2019",
+        "dettaglio": "testo indicato come 'ad uso esclusivo del gompa'; citato solo come riferimento"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Autoguarigione Tantrica NgalSo – Pratica quotidiana",
+      "tradizione": "gelug_ngalso",
+      "tipo": "autoguarigione",
+      "focus": [
+        "mente",
+        "corpo"
+      ],
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "istruzioni": "Si pratica dal testo ricevuto al gompa. L'app non ne riporta il contenuto.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "cinque-grandi-madri-riferimenti",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen · Self-Healing for the Environment, edizione pubblica NgalSo",
+        "dettaglio": "Pagine 6 e 11, corrispondenze e nomi; p. 3 per le fasi pacifica e irata. Pagina 11 controllata anche visivamente. Video: titolo, descrizione, canale, durata (54:47 circa) e capitoli controllati nel browser; non visionato integralmente. Verifica del 1 novembre 2026.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/SH-Environment-ENG.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Le Cinque Grandi Madri · riferimenti NgalSo",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "autoguarigione",
+      "testo": "Nell’Autoguarigione per l’Ambiente di Lama Gangchen, le Cinque Grandi Madri rappresentano gli elementi purificati. Queste sono le corrispondenze di quel testo, che differiscono da quelle dell’Autoguarigione II:\n\nAkash Devi — spazio, blu, chakra del capo.\nPandaravasini — fuoco, rosso, chakra della gola.\nMamaki — acqua, bianco, chakra del cuore.\nTara — vento, verde, chakra dell’ombelico.\nLochana — terra, giallo, chakra segreto.\n\nIl collegamento apre “Self-Healing for the Environment”, pubblicato da NgalSo Healing Music il 12 novembre 2022: meditazione guidata completa, circa 55 minuti. La pagina YouTube è stata controllata: fra i capitoli compaiono la generazione dei loti, delle sillabe, dei mandala e delle Cinque Madri. Il timer nell’app è personale e indipendente dalla durata del video. Non sono stati ricostruiti gesti o una variante del rito da 10–15 minuti.\n\nIl testo completo dell’Autoguarigione per l’Ambiente comprende mantra, mudra, visualizzazioni e fasi pacifiche e irate. Questa è una scheda di studio: per eseguire la pratica segui le istruzioni e i requisiti del lignaggio, senza ricostruire i gesti dai soli nomi. Nessuna corrispondenza con gli organi è qui proposta come promessa di cura.",
+      "link": "https://www.youtube.com/watch?v=W7laF0um7ZE"
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "ngalso-presenza-sul-respiro",
+      "fonte": {
+        "testo": "Lama Michel Rinpoche, Meditation and Mindfulness in Health Care, discorso pubblico del 15 novembre 2017, Nijmegen",
+        "dettaglio": "pp. 4–5, Meditation techniques e mindfulness. Sintesi italiana, non trascrizione di una meditazione guidata.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Meditation_and_mindfulness_in_health_care.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Presenza sul respiro — Lama Michel",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "respiro",
+      "tipo": "meditazione",
+      "focus": [
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "mente"
+      ],
+      "durataMin": 3,
+      "durataMax": 10,
+      "istruzioni": "In una posizione comoda, lascia riposare l’attenzione sulle sensazioni del respiro naturale. Quando ti accorgi di una distrazione, torna con gentilezza a questo riferimento. Non occorre bloccare i pensieri né irrigidirti. Non modificare il ritmo del respiro e non introdurre ritenzioni. Se stare sul respiro aumenta il disagio, interrompi. I 3–10 minuti sono una proposta libera del timer.",
+      "scopo_secondo_il_testo": "Coltivare presenza e stabilità dell’attenzione nella vita quotidiana.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "ngalso-respirazione-purificazione",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "p. 21, Esercizi di respirazione",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Respirazione per purificare le interferenze interiori",
+      "tradizione": "gelug_ngalso",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "istruzioni": "OM inspirando, AH trattenendo, HUM espirando, PHET espellendo tutte le negatività. Metodo per purificare le interferenze interiori e creare equilibrio.",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "ngalso-respirazione-vaso",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "p. 21, Respirazione del Vaso per la Lunga Vita",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Respirazione del Vaso per la Lunga Vita",
+      "tradizione": "gelug_ngalso",
+      "tipo": "pranayama",
+      "focus": [
+        "corpo",
+        "mente"
+      ],
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "istruzioni": "OM inspirando, HUM trattenendo, AH espirando. Segue la preghiera per la Lunga Vita.",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": "CONTENUTO_DA_FORNIRE",
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "riferimento",
+      "id": "video-ngalso-senza-musica",
+      "fonte": {
+        "testo": "Riferimento video · titolo e canale verificati su YouTube",
+        "dettaglio": "1 novembre 2026: pagina del video controllata, non visionato integralmente. Riferimento editoriale per la consultazione; nessuna validazione di un protocollo terapeutico o di un lignaggio non dichiarato.",
+        "url": "https://www.youtube.com/watch?v=APUaYeRC8g8&t=2s"
+      },
+      "stato": "verificato",
+      "nome": "Autoguarigione NgalSo · video senza musica",
+      "tradizione": "gelug_ngalso",
+      "famiglia": "autoguarigione",
+      "testo": "Meditazione guidata senza musica – Autoguarigione Tantrica NgalSo, canale ufficiale NgalSo. Riferimento video, durata circa 37:34. Il collegamento conserva l’avvio a 2 secondi. Seguire i requisiti e le istruzioni del lignaggio: questa scheda identifica il video, non certifica una trasmissione ricevuta e non modifica i requisiti delle altre schede NgalSo.",
+      "link": "https://www.youtube.com/watch?v=APUaYeRC8g8&t=2s"
+    },
+    {
+      "tipo_voce": "preset",
+      "id": "autoguarigione-ii-corto",
+      "nome": "Autoguarigione II · corto",
+      "famiglia": "autoguarigione",
+      "durataSec": 900,
+      "praticaId": "autoguarigione-ngalso-ii",
+      "link": "https://www.youtube.com/watch?v=APUaYeRC8g8&t=2s",
+      "campana": true,
+      "modalita": "timer",
+      "stato": "DA_VERIFICARE"
+    },
+    {
+      "tipo_voce": "preset",
+      "id": "autoguarigione-ii-lungo",
+      "nome": "Autoguarigione NgalSo · video lungo",
+      "famiglia": "autoguarigione",
+      "durataSec": 5475,
+      "praticaId": "autoguarigione-ngalso-ii",
+      "link": "https://www.youtube.com/watch?v=FS5Tqcx9hCo",
+      "campana": true,
+      "modalita": "timer",
+      "stato": "DA_VERIFICARE"
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "namah-shivaya",
+      "fonte": {
+        "testo": "Himalayan Academy, Dancing with Śiva",
+        "dettaglio": "śloka 138",
+        "url": "https://www.himalayanacademy.com/media/books/dancing-with-siva/web/ch10_13.html"
+      },
+      "stato": "verificato",
+      "nome": "Namaḥ Śivāya — canto devozionale",
+      "tradizione": "shivaismo",
+      "famiglia": "shiva",
+      "tipo": "mantra",
+      "focus": [
+        "mente"
+      ],
+      "ambitiConsiglio": [
+        "spirituale"
+      ],
+      "durataMin": 3,
+      "durataMax": 10,
+      "istruzioni": "Canta o recita Namaḥ Śivāya in modo confortevole, senza trattenere o forzare il respiro. La fonte distingue il canto aperto a tutti dal japa yoga ricevuto tramite dīkṣā: questa scheda riguarda solo il canto devozionale. I 3–10 minuti sono una proposta del timer, non una prescrizione tradizionale.",
+      "mantra": "OM NAMAH SHIVAYA",
+      "scopo_secondo_il_testo": "Devozione a Śiva nella tradizione Śaiva Siddhānta; non viene presentata come pratica NgalSo o del Kashmir.",
+      "daEvitareIn": [],
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "pratica",
+      "id": "shiva-shambho",
+      "fonte": {
+        "testo": "Sivananda India Chant Book",
+        "dettaglio": "p. 11, n. 70",
+        "url": "https://sivananda.org.in/wp-content/uploads/2020/04/SivanandaIndia_ChantBook.pdf"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Shiva Shambho",
+      "tradizione": "shivaismo",
+      "famiglia": "shiva",
+      "tipo": "CONTENUTO_DA_FORNIRE",
+      "focus": "CONTENUTO_DA_FORNIRE",
+      "durataMin": "CONTENUTO_DA_FORNIRE",
+      "durataMax": "CONTENUTO_DA_FORNIRE",
+      "mantra": "SIVA SIVA SIVA SHAMBHO",
+      "daEvitareIn": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": false,
+      "richiedeIniziazione": "CONTENUTO_DA_FORNIRE",
+      "irata": "CONTENUTO_DA_FORNIRE"
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-bagalamukhi",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Bagalāmukhī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 8,
+      "significato_del_nome": "colei che paralizza",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "carnagione dorata, veste, ornamenti e ghirlanda gialli",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-bhairavi",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Bhairavī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 5,
+      "significato_del_nome": "la feroce",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "veste rossa, ghirlanda di teste recise",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-bhuvaneshvari",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Bhuvaneśvarī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 4,
+      "significato_del_nome": "colei il cui corpo è il mondo",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-chinnamasta",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Chinnamastā",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 6,
+      "significato_del_nome": "la dea che si decapita",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "tiene la propria testa recisa in una mano e una spada nell'altra",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-dhumavati",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Dhūmāvatī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 7,
+      "significato_del_nome": "la dea vedova",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "aspetto brutto, turbato e scarmigliato; mani tremanti",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-kali",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Kālī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 1,
+      "significato_del_nome": "la dea nera",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "secondo alcune fonti tiene una mannaia insanguinata e una testa recisa nelle mani sinistre",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-kamala",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Kamalā",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 10,
+      "significato_del_nome": "la dea del loto",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-matangi",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Mātaṅgī",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 9,
+      "significato_del_nome": "CONTENUTO_DA_FORNIRE",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-tara-mahavidya",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Tārā (Mahāvidyā)",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 2,
+      "significato_del_nome": "CONTENUTO_DA_FORNIRE",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "spada e testa recisa nelle mani; tre occhi rossi",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": true
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "mahavidya-tripura-sundari",
+      "fonte": {
+        "testo": "David Kinsley, Tantric Visions of the Divine Feminine: The Ten Mahāvidyās, University of California Press (1997)",
+        "dettaglio": "capitolo sulla dea; consultato tramite la sintesi di J. Hancock (2010) sul sito Mahavidya dell'Università di Lethbridge",
+        "url": "https://mahavidya.ca/?p=763"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Tripura Sundarī",
+      "nomiAlternativi": [
+        "Lalitā",
+        "Lalitā Tripurasundarī"
+      ],
+      "famiglia": "lalita",
+      "tradizione": "shakta_mahavidya",
+      "ordine_mahavidya": 3,
+      "significato_del_nome": "colei che è bella nei tre mondi",
+      "qualita": "CONTENUTO_DA_FORNIRE",
+      "attivita": [],
+      "mantra": {
+        "testo": "CONTENUTO_DA_FORNIRE"
+      },
+      "iconografia": "nelle quattro mani: laccio, pungolo, frecce e arco",
+      "periodo_dell_anno": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "divinita",
+      "id": "sarasvati",
+      "fonte": {
+        "testo": "CONTENUTO_DA_FORNIRE",
+        "dettaglio": "voce di partenza in context/03-knowledge-base.md, senza fonte"
+      },
+      "stato": "DA_VERIFICARE",
+      "nome": "Sarasvatī",
+      "nomiAlternativi": [
+        "Yangchenma"
+      ],
+      "famiglia": "sarasvati",
+      "tradizione": "shakta_mahavidya",
+      "qualita": "Creatività, parola, arti, studio",
+      "attivita": [
+        "accrescere"
+      ],
+      "mantra": {
+        "testo": "OM AIM SARASVATYAI NAMAH"
+      },
+      "iconografia": "CONTENUTO_DA_FORNIRE",
+      "richiedeTrasmissione": true,
+      "richiedeIniziazione": false,
+      "irata": false
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-ansia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Ansia",
+      "chakra": [
+        "chakra-cuore"
+      ],
+      "termini_nel_testo": [
+        "ansia",
+        "panico",
+        "stress"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-attaccamento",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Attaccamento",
+      "chakra": [
+        "chakra-gola"
+      ],
+      "termini_nel_testo": [
+        "attaccamento",
+        "desiderio"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-confusione",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Confusione",
+      "chakra": [
+        "chakra-capo"
+      ],
+      "termini_nel_testo": [
+        "ignoranza",
+        "chiusura mentale",
+        "confusione mentale",
+        "ottusità"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-dubbio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autocura Tântrica NgalSo – Prática de Tara Tchittamani, Lama Gangchen Peace Publications (Saka Dawa 1999; 4ª ed. Centro de Dharma da Paz, ottobre 2015)",
+        "dettaglio": "pp. 48-49, Purificazione degli otto timori ('demoni del dubbio'); corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://centrodedharma.ngalso.org/wp-content/uploads/2024/02/SD-Tara-Tchittamani.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Dubbio",
+      "chakra": [],
+      "termini_nel_testo": [
+        "dubbio"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-felicita",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia",
+        "url": "https://app.spline.design/file/97a328fa-e973-4144-803a-963c3cbe3a90"
+      },
+      "stato": "verificato",
+      "nome": "Felicità",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-gelosia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Gelosia",
+      "chakra": [
+        "chakra-segreto"
+      ],
+      "termini_nel_testo": [
+        "gelosia"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-gratitudine",
+      "fonte": {
+        "testo": "Scelta editoriale dell'interfaccia"
+      },
+      "stato": "verificato",
+      "nome": "Gratitudine",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-impazienza",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Impazienza",
+      "chakra": [
+        "chakra-gola"
+      ],
+      "termini_nel_testo": [
+        "impazienza",
+        "intolleranza"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-nervosismo",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Nervosismo",
+      "chakra": [
+        "chakra-cuore",
+        "chakra-gola"
+      ],
+      "termini_nel_testo": [
+        "nervosismo"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-orgoglio",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Orgoglio",
+      "chakra": [
+        "chakra-ombelico"
+      ],
+      "termini_nel_testo": [
+        "orgoglio",
+        "avarizia"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-paura",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Paura",
+      "chakra": [
+        "chakra-segreto"
+      ],
+      "termini_nel_testo": [
+        "paura"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-rabbia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Rabbia",
+      "chakra": [
+        "chakra-cuore"
+      ],
+      "termini_nel_testo": [
+        "odio",
+        "ira"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-serenita",
+      "fonte": {
+        "testo": "Scelta editoriale dell'interfaccia"
+      },
+      "stato": "verificato",
+      "nome": "Serenità",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-stanchezza",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia",
+        "url": "https://app.spline.design/file/97a328fa-e973-4144-803a-963c3cbe3a90"
+      },
+      "stato": "verificato",
+      "nome": "Stanchezza",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_stato",
+      "id": "stato-tristezza",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia",
+        "url": "https://app.spline.design/file/97a328fa-e973-4144-803a-963c3cbe3a90"
+      },
+      "stato": "verificato",
+      "nome": "Tristezza",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-anche",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia"
+      },
+      "stato": "verificato",
+      "nome": "Anche",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-ginocchia-gambe",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Ginocchia e gambe",
+      "chakra": [
+        "chakra-segreto"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-gola",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Gola",
+      "chakra": [
+        "chakra-gola"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-pancia",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Pancia e digestione",
+      "chakra": [
+        "chakra-ombelico"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-petto",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Petto e cuore",
+      "chakra": [
+        "chakra-cuore"
+      ]
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-schiena",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia"
+      },
+      "stato": "verificato",
+      "nome": "Schiena",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-spalle-collo",
+      "fonte": {
+        "testo": "Etichetta editoriale dell'interfaccia"
+      },
+      "stato": "verificato",
+      "nome": "Spalle e collo",
+      "chakra": []
+    },
+    {
+      "tipo_voce": "etichetta_zona",
+      "id": "zona-testa",
+      "fonte": {
+        "testo": "T.Y.S. Lama Gangchen, Autoguarigione Tantrica NgalSo II – Meditazione guidata, Lama Gangchen Peace Publications (1993)",
+        "dettaglio": "pp. 11-15; corrispondenza religiosa testuale, non diagnosi o indicazione terapeutica.",
+        "url": "https://kunpen.ngalso.org/wp-content/uploads/Sadhana_SH-ITA.pdf"
+      },
+      "stato": "verificato",
+      "nome": "Testa",
+      "chakra": [
+        "chakra-capo"
+      ]
+    }
+  ]
+}

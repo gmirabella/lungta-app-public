@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Yoga">
+<title>Yoga</title>
+<desc>Tappetino isometrico dalle estremità morbide, sotto una piccola mezzaluna.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M21 4C16 7 16 15 22 18C27 21 33 17 34 12C30 17 22 15 21 10Q20 7 21 4Z" fill="var(--luce, #FBF4E6)"/><path d="M4 30L28 21Q30 20 32 22L43 29Q45 30 43 32L20 42Q18 43 16 42L4 35Q2 34 3 31Z" fill="var(--blu-profondo, #3E5E6E)"/><path d="M4 29.5L28 20.5Q30 20 32 21.5L43 28.5Q45 30 43 31L20 40.5Q18 41.5 16 40L4 33Q2 31.5 4 29.5Z" fill="var(--salvia, #7FA595)"/><path d="M7 29.2L28 21.2Q29.8 20.5 31 21.4L33 22.7L10 31.6Z" fill="var(--salvia-ombra, #5F8372)"/>
+</svg>

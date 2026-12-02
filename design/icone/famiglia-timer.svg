@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Timer e sottofondi">
+<title>Timer e sottofondi</title>
+<desc>Arco di cerchio aperto su un punto, con tre tratti di pioggia.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M33 7C20 0 5 10 5 24C5 39 20 47 33 40Q35 39 33 36L31 33C20 39 11 32 11 24C11 14 21 9 30 14L33 11Q35 8 33 7Z" fill="var(--salvia, #7FA595)"/><path d="M8 14C1 26 8 41 21 42Q27 43 33 40Q35 39 33 36L31 33Q24 37 18 34C10 31 8 23 8 14Z" fill="var(--salvia-ombra, #5F8372)"/><circle cx="40" cy="24" r="3.2" fill="var(--luce, #FBF4E6)"/><path d="M16 18Q18 17 18 19L15 30Q14 32 12 30L15 19Q15 18 16 18Z" fill="var(--corallo, #D9785F)"/><path d="M23 18Q25 17 25 19L22 30Q21 32 19 30L22 19Q22 18 23 18Z" fill="var(--corallo, #D9785F)"/><path d="M30 18Q32 17 32 19L29 30Q28 32 26 30L29 19Q29 18 30 18Z" fill="var(--corallo, #D9785F)"/>
+</svg>

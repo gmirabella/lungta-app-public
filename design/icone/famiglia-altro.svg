@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Altro">
+<title>Altro</title>
+<desc>Nicchia vuota ad arco su due gradoni. Segno neutro.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M10 36L10 20C10 10 16 5 24 5C33 5 38 11 38 20V36H30V20C30 15 28 12 24 12C20 12 18 15 18 20L18 36Z" fill="var(--ocra, #E8B65A)"/><path d="M24 12C28 12 30 15 30 20V36H34V20C34 13 30 9 24 9C19 9 15 13 15 19V36H18V20C18 15 20 12 24 12Z" fill="var(--ocra-ombra, #C69043)"/><path d="M9 35H39Q41 35 41 37V39H7V37Q7 35 9 35Z" fill="var(--ocra-ombra, #C69043)"/><path d="M6 39H42Q44 39 44 41V44H4V41Q4 39 6 39Z" fill="var(--ocra-profonda, #9C6D34)"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Respiro">
+<title>Respiro</title>
+<desc>Due onde morbide intrecciate, con alternanza sopra e sotto.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M3 14C12 11 14 30 22 30C28 30 28 14 36 13C40 12 43 16 45 19V26C41 22 40 19 36 20C31 22 31 37 22 37C11 37 11 19 3 21Z" fill="var(--salvia, #7FA595)"/><path d="M3 30C11 30 12 13 21 12C31 11 31 30 38 30C41 30 43 27 45 25V33C43 36 40 38 36 37C27 35 28 18 21 19C15 20 14 37 3 37Z" fill="var(--corallo, #D9785F)"/><path d="M22 30C28 30 28 14 36 13L36 20C31 22 31 37 22 37Z" fill="var(--salvia, #7FA595)"/>
+</svg>

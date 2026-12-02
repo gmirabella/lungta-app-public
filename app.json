@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Lung-ta",
+    "slug": "lungta-app-public",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./icone-app/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./icone-app/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B36A6"
+    },
+    "assetBundlePatterns": [
+      "src/**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./icone-app/adaptive-icon.png",
+        "backgroundColor": "#1B36A6"
+      },
+      "package": "com.example.lungta",
+      "permissions": []
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-font",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true,
+          "recordAudioAndroid": false,
+          "microphonePermission": false
+        }
+      ]
+    ],
+    "scheme": "lungta"
+  }
+}

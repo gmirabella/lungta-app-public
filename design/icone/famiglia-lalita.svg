@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Lalitā Tripurasundarī">
+<title>Lalitā Tripurasundarī</title>
+<desc>Un arco teso con una freccia.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M13 5C24 7 31 14 31 24C31 34 24 41 13 43Q10 43 11 40C21 36 26 32 26 24C26 16 21 12 11 8Q10 5 13 5Z" fill="var(--corallo, #D9785F)"/><path d="M12 6Q13 6 13.5 7L21.5 24L13.5 41Q12.5 43 11.5 41L18.5 24L11.5 8Q11 6 12 6Z" fill="var(--luce, #FBF4E6)"/><path d="M6 23H34L33 18Q33 17 34 18L43 23.2Q44 24 43 24.8L34 30Q33 31 33 30L34 25H6Q4 25 4 24Q4 23 6 23Z" fill="var(--ocra, #E8B65A)"/><path d="M6 23L4 20L11 22L12 24L11 26L4 28L6 25Z" fill="var(--ocra-ombra, #C69043)"/>
+</svg>

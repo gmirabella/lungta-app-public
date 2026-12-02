@@ -1,0 +1,48 @@
+import kb from '../kb/kb.json';
+import type { DatiPreset, Famiglia } from './preset';
+import { linkWeb } from './pratichePersonali';
+
+export interface Scheda { id: string; nome: string; tipo_voce: string; stato: string; [campo: string]: unknown }
+export const famiglie = [
+  ['autoguarigione', 'Autoguarigione NgalSo'], ['tara', 'Tara'], ['sarasvati', 'Sarasvatī'], ['shiva', 'Shiva'], ['lalita', 'Lalitā'], ['altro', 'Altro'], ['respiro', 'Respiro'], ['yoga', 'Yoga'], ['corpo', 'Corpo e medicina cinese'], ['ayurveda', 'Ayurveda Studies'], ['timer', 'Timer']
+] as const;
+
+function famiglia(v: Scheda): string {
+  if (typeof v.famiglia === 'string') return v.famiglia;
+  if (v.id.startsWith('tara-')) return 'tara';
+  if (v.tipo === 'autoguarigione') return 'autoguarigione';
+  if (v.tipo === 'pranayama' || ['kapalabhati'].includes(v.id)) return 'respiro';
+  if (v.tradizione === 'yoga') return 'yoga';
+  if (v.tradizione === 'ayurveda') return 'ayurveda';
+  if (['baduanjin', 'drenaggio-linfatico-semplice'].includes(v.id)) return 'corpo';
+  return 'altro';
+}
+// La durata proposta è la minima della scheda: prima dell'avvio si può sempre cambiare.
+export function presetDaScheda(v: Scheda): DatiPreset {
+  const f = famiglia(v);
+  const p: DatiPreset = { nome: v.nome, praticaId: v.id, campana: true };
+  if (famiglie.some(([id]) => id === f)) p.famiglia = f as Famiglia;
+  if (typeof v.durataMin === 'number' && v.durataMin > 0) p.durataSec = Math.round(v.durataMin * 60);
+  if (typeof v.link === 'string' && linkWeb(v.link)) p.link = v.link;
+  return p;
+}
+
+// Un campo di sicurezza non definito (es. CONTENUTO_DA_FORNIRE) esclude la voce: nel dubbio, non compare.
+const assente = (x: unknown) => x === undefined || x === false;
+const TIPI_SCHEDA = ['pratica', 'divinita', 'rimedio', 'preset', 'riferimento'];
+const visibile = (v: Scheda) => v.stato === 'verificato' && assente(v.richiedeIniziazione) && assente(v.irata);
+
+// Consultazione personale delle schede disponibili: non modifica stati né candidate AI.
+const consultabile = (v: Scheda) => TIPI_SCHEDA.includes(v.tipo_voce) && visibile(v);
+
+export function schedeDellaFamiglia(id: string, voci = kb.voci as unknown as Scheda[]): Scheda[] {
+  return voci.filter(v => consultabile(v) && famiglia(v) === id);
+}
+
+// La scheda di una voce e la sua famiglia, per aprirla da un link del consiglio: le voci nascoste non si aprono.
+export function schedaPerId(id: string, voci = kb.voci as unknown as Scheda[]): { scheda: Scheda; famiglia: string } | null {
+  const scheda = voci.find(v => v.id === id && consultabile(v));
+  return scheda ? { scheda, famiglia: famiglia(scheda) } : null;
+}
+
+export { famiglia as famigliaDi };

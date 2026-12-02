@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Rimedi ayurvedici">
+<title>Rimedi ayurvedici</title>
+<desc>Una tazza vista in prospettiva con una radice di zenzero.</desc>
+<!-- Campiture rimappabili; grana esterna. Ruoli descritti in LEGGIMI.md. -->
+<path d="M32 16C44 9 48 26 35 29L34 25C42 23 41 16 34 20Z" fill="var(--ocra-ombra, #C69043)"/><path d="M8 15C12 13 30 13 36 15L34 29Q31 34 22 34Q13 34 10 29Z" fill="var(--corallo, #D9785F)"/><path d="M8 15C13 18 20 19 24 19L23 34C16 34 12 32 10 29Z" fill="var(--ocra, #E8B65A)"/><path d="M8 15C8 11 16 9 23 9C31 9 37 12 36 15C35 19 27 21 21 20C13 20 7 18 8 15Z" fill="var(--luce, #FBF4E6)"/><path d="M11 15C12 12 19 12 23 12C28 12 33 13 33 15C32 17 26 18 22 17.8C16 18 12 17 11 15Z" fill="var(--blu-profondo, #3E5E6E)"/><path d="M6 39Q7 37 11 37L15 35L15 31Q15 29 17 30Q19 31 19 34L23 35L28 32Q30 31 31 33Q32 35 29 37L34 38L38 37Q41 37 41 39Q41 41 37 42L29 41L26 44Q24 46 22 44Q21 43 23 41L17 40L12 42Q9 44 7 42Q5 41 6 39Z" fill="var(--ocra, #E8B65A)"/><path d="M7 40Q8 42 12 40L17 38L26 39L32 40L38 39L40 39Q41 41 37 42L29 41L26 44Q24 46 22 44Q21 43 23 41L17 40L12 42Q9 44 7 42Z" fill="var(--ocra-ombra, #C69043)"/>
+</svg>

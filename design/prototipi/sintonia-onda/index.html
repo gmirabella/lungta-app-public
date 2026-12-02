@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1b36a6">
+<title>Lung-ta · Onda di sintonia</title>
+<style>
+@font-face{font-family:Nunito;src:url('../../../node_modules/@expo-google-fonts/nunito-sans/400Regular/NunitoSans_400Regular.ttf')}@font-face{font-family:Nunito;src:url('../../../node_modules/@expo-google-fonts/nunito-sans/700Bold/NunitoSans_700Bold.ttf');font-weight:700}
+:root{color-scheme:dark;--blu:#1b36a6;--inchiostro:#fbf4e6;--secondario:#d0daf4}
+*{box-sizing:border-box}body{margin:0;background:var(--blu);color:var(--inchiostro);font:16px/1.5 Nunito,sans-serif}body:before{content:'';position:fixed;inset:0;pointer-events:none;background:url('../../icone/grana.png') repeat;opacity:.13;mix-blend-mode:soft-light;z-index:5}button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:2px solid #fbf4e6;outline-offset:5px}button:active{opacity:.7}::selection{color:var(--blu);background:var(--inchiostro)}
+main{position:relative;isolation:isolate;width:min(100%,430px);margin:0 auto;min-height:100svh;padding:34px 26px 30px;overflow:hidden}header{display:flex;align-items:center;justify-content:space-between;margin-bottom:42px;font-size:15px;color:var(--secondario)}header strong{color:var(--inchiostro);font-size:24px;letter-spacing:-.5px}h1{font-size:30px;line-height:1.2;margin:0;letter-spacing:-.7px;font-weight:700}.aiuto{font-size:14px;color:var(--secondario);margin:8px 0 0}
+.campo{position:relative;height:288px;margin:10px -26px 0;overflow:hidden}canvas{display:block;width:100%;height:100%}.fila{display:flex;gap:28px;overflow:auto;scrollbar-width:none;margin:0 -26px;padding:0 26px;overscroll-behavior-x:contain}.fila::-webkit-scrollbar{display:none}.voce{position:relative;border:0;background:none;flex:0 0 auto;padding:10px 0 15px;min-height:52px;color:var(--secondario);font-size:23px;letter-spacing:-.4px}.voce[aria-pressed=true]{color:var(--inchiostro);font-weight:700}.voce:after{content:'';position:absolute;left:30%;right:30%;bottom:4px;height:3px;background:transparent;border-radius:3px}.voce[aria-pressed=true]:after{background:var(--inchiostro)}h2{font-size:17px;font-weight:400;margin:31px 0 8px}.zone{gap:30px}.zone .voce{font-size:17px;letter-spacing:0;padding-bottom:13px}.zone .voce:after{height:2px}.conferma{border:0;display:block;width:100%;background:var(--inchiostro);color:var(--blu);border-radius:28px 33px 27px 32px;min-height:55px;margin-top:29px;font-size:17px;font-weight:700}.stato{color:var(--secondario);font-size:13px;text-align:center;min-height:21px;margin:11px 0 0}.prova{display:flex;justify-content:center;margin-top:32px}.pausa{font-size:13px;color:var(--secondario);padding:10px 12px;background:none;border:0;text-decoration:underline;text-underline-offset:4px}.nota{font-size:12px;color:var(--secondario);text-align:center;margin:12px auto 0;max-width:32ch}
+@media(min-width:700px){body{background:#112570}main{margin:30px auto;background:var(--blu);min-height:820px;border-radius:28px;padding-top:32px}body:before{opacity:.15}}@media(max-width:360px){h1{font-size:28px}.campo{height:260px}header{margin-bottom:32px}}
+</style>
+<main>
+ <header><strong>Lung-ta</strong><span>Oggi</span></header>
+ <h1>Come mi sento</h1>
+ <p class="aiuto">Lo scorrimento esplora, il tocco sceglie.</p>
+ <div class="campo" role="img" aria-label="Un'unica onda di particelle, espressione visiva delle scelte, senza misurazioni"><canvas aria-hidden="true"></canvas></div>
+ <div class="fila sensazioni" role="group" aria-label="Sensazioni, selezione multipla">
+  <button class="voce" data-stato="paura" aria-pressed="false">Paura</button>
+  <button class="voce" data-stato="orgoglio" aria-pressed="false">Orgoglio</button>
+  <button class="voce" data-stato="serenita" aria-pressed="true">Serenità</button>
+  <button class="voce" data-stato="stanchezza" aria-pressed="false">Stanchezza</button>
+  <button class="voce" data-stato="gioia" aria-pressed="false">Gioia</button>
+  <button class="voce" data-stato="rabbia" aria-pressed="false">Rabbia</button>
+ </div>
+ <h2>Dove lo sento</h2>
+ <div class="fila zone" role="group" aria-label="Zone del corpo, selezione multipla">
+  <button class="voce" data-zona="petto" aria-pressed="false">Petto</button>
+  <button class="voce" data-zona="pancia" aria-pressed="false">Pancia</button>
+  <button class="voce" data-zona="ginocchio" aria-pressed="true">Ginocchio</button>
+  <button class="voce" data-zona="testa" aria-pressed="false">Testa</button>
+ </div>
+ <button class="conferma">Conferma la sintonia</button>
+ <p class="stato" aria-live="polite">Puoi scegliere più sensazioni e zone.</p>
+ <div class="prova"><button class="pausa" aria-pressed="false">Ferma il movimento</button></div>
+ <p class="nota">Prototipo grafico. Le scelte restano in questa pagina; nessuna richiesta AI.</p>
+</main>
+<script>
+// Prova del materiale e del movimento, non una misurazione di frequenze o del corpo.
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d',{alpha:true});
+const fila=document.querySelector('.sensazioni'),pulsanti=[...fila.querySelectorAll('button')],zone=[...document.querySelectorAll('[data-zona]')];
+const scelti=new Set(['serenita']),zoneScelte=new Set(['ginocchio']);
+const parametri={serenita:[1.16,74,14,.10,0],paura:[1.72,49,22,.38,.20],orgoglio:[1.27,85,13,.18,.62],stanchezza:[.78,32,22,.08,.06],gioia:[1.38,76,16,.16,.36],rabbia:[1.82,77,17,.31,.78]};
+let attuale=[...parametri.serenita],destinazione=[...attuale],anteprima=null,w=430,h=288,raf=0,tempo=0,precedente=0,pausa=false,inVista=true;
+const ridotto=matchMedia('(prefers-reduced-motion:reduce)');
+let seme=7831;const random=()=>{seme=(Math.imul(seme,1664525)+1013904223)>>>0;return seme/4294967296};
+const punti=Array.from({length:16000},()=>{const u=random(),a=Math.max(.0001,random()),b=random();return{u,n:Math.sqrt(-2*Math.log(a))*Math.cos(2*Math.PI*b),profondita:random(),fase:random()*Math.PI*2,r:.35+random()*.55,alfa:.24+random()*.62}});
+function aggiorna(){const ids=anteprima?[...new Set([...scelti,anteprima])]:[...scelti];destinazione=Array.from({length:5},(_,i)=>ids.length?ids.reduce((s,id)=>s+parametri[id][i],0)/ids.length:parametri.serenita[i]);programma()}
+function scegli(el,set,id){set.has(id)?set.delete(id):set.add(id);el.setAttribute('aria-pressed',String(set.has(id)));document.querySelector('.stato').textContent='Sintonia da confermare';aggiorna()}
+pulsanti.forEach(el=>el.addEventListener('click',()=>{anteprima=null;scegli(el,scelti,el.dataset.stato)}));
+zone.forEach(el=>el.addEventListener('click',()=>scegli(el,zoneScelte,el.dataset.zona)));
+let termine;fila.addEventListener('scroll',()=>{clearTimeout(termine);const r=fila.getBoundingClientRect(),p=r.left+r.width*.40;let vicino=pulsanti[0];for(const el of pulsanti){const x=el.getBoundingClientRect(),v=vicino.getBoundingClientRect();if(Math.abs(x.left+x.width/2-p)<Math.abs(v.left+v.width/2-p))vicino=el}anteprima=vicino.dataset.stato;aggiorna();termine=setTimeout(()=>{anteprima=null;aggiorna()},240)},{passive:true});
+document.querySelector('.conferma').addEventListener('click',()=>{document.querySelector('.stato').textContent='Sintonia confermata · solo anteprima grafica'});
+const btnPausa=document.querySelector('.pausa');btnPausa.addEventListener('click',()=>{pausa=!pausa;btnPausa.textContent=pausa?'Riprendi il movimento':'Ferma il movimento';btnPausa.setAttribute('aria-pressed',String(pausa));programma()});
+function ridimensiona(){const r=canvas.getBoundingClientRect();w=r.width;h=r.height;const d=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(w*d);canvas.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);programma()}
+function disegna(){ctx.clearRect(0,0,w,h);const[freq,amp,spessore,tensione,calore]=attuale;const t=tempo;
+ // Tutti i punti appartengono alla stessa curva aperta. La polvere si distribuisce attorno al suo campo.
+ for(const p of punti){const u=p.u,e=Math.pow(Math.sin(Math.PI*u),.85),x=-12+u*(w+24);const fase=u*Math.PI*2*freq-.65+Math.sin(t*.18)*.18;
+  const centro=h*.51-e*amp*(.78*Math.sin(fase)+.22*Math.sin(fase*1.65+.6));
+  let zona=0;for(const z of zoneScelte){const posizione={petto:.35,pancia:.57,ginocchio:.76,testa:.22}[z];zona+=3.1*Math.exp(-Math.pow((u-posizione)*6,2))*Math.sin(u*8+t*.10)}
+  const respiro=1+.07*Math.sin(t*.22+p.u*4);const nube=(5+e*spessore)*respiro;
+  const torsione=Math.sin(fase*.7+p.profondita*2)*tensione*7;
+  const y=centro+p.n*nube+torsione+zona+Math.sin(t*.24+p.fase)*1.2;
+  const lontano=Math.exp(-p.n*p.n*.26),bordi=Math.min(1,e*3.8);ctx.globalAlpha=p.alfa*lontano*bordi;
+  const inferiore=(p.n+.4)/1.7;ctx.fillStyle=inferiore>.45?'#8fae9b':p.profondita<calore*.25?'#e8b497':'#fbf1d8';
+  const r=p.r*(.8+e*.35);ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.fill();
+ }ctx.globalAlpha=1;
+}
+function fotogramma(ms){raf=0;const dt=precedente?Math.min((ms-precedente)/1000,.05):0;precedente=ms;const anima=!pausa&&!ridotto.matches;let cambia=false;for(let i=0;i<5;i++){const scarto=destinazione[i]-attuale[i];if(Math.abs(scarto)>.001){attuale[i]+=scarto*(ridotto.matches?1:1-Math.exp(-dt*5));cambia=true}}if(anima)tempo+=dt;disegna();if(inVista&&!document.hidden&&(anima||cambia))raf=requestAnimationFrame(fotogramma)}
+function programma(){if(inVista&&!document.hidden&&!raf){precedente=0;raf=requestAnimationFrame(fotogramma)}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else programma()});
+new IntersectionObserver(([e])=>{inVista=e.isIntersecting;if(!inVista){cancelAnimationFrame(raf);raf=0}else programma()}).observe(canvas);
+ridotto.addEventListener('change',programma);new ResizeObserver(ridimensiona).observe(canvas);aggiorna();
+</script>
+</html>

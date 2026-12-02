@@ -1,0 +1,12 @@
+name = "lungta-worker"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+workers_dev = true
+preview_urls = false
+
+[vars]
+MODELLO = "deepseek/deepseek-v4.1-flash"
+
+[[kv_namespaces]]
+binding = "LIMITI"
+id = "DA_CREARE"

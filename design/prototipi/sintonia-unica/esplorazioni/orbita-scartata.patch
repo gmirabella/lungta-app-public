@@ -1,0 +1,311 @@
+diff --git a/src/__tests__/OndeSintonia.test.tsx b/src/__tests__/OndeSintonia.test.tsx
+index d5b6ecc7..e0db246b 100644
+--- a/src/__tests__/OndeSintonia.test.tsx
++++ b/src/__tests__/OndeSintonia.test.tsx
+@@ -3,16 +3,70 @@ import { AccessibilityInfo, AppState, type AppStateStatus } from 'react-native';
+ import { cancelAnimation, withRepeat } from 'react-native-reanimated';
+ import { OndeSintonia } from '@/ui/OndeSintonia';
+
++let mockMovimentoRidotto = false;
++
+ // Si osserva il confine con il motore nativo, non si sostituisce il componente.
+ jest.mock('react-native-reanimated', () => {
+   const reale = jest.requireActual('react-native-reanimated');
+-  return { ...reale, __esModule: true, default: reale.default, useReducedMotion: () => false, withRepeat: jest.fn(reale.withRepeat), cancelAnimation: jest.fn(reale.cancelAnimation) };
++  return { ...reale, __esModule: true, default: reale.default, useReducedMotion: () => mockMovimentoRidotto, withRepeat: jest.fn(reale.withRepeat), cancelAnimation: jest.fn(reale.cancelAnimation) };
+ });
+ jest.mock('expo-router', () => ({
+   useFocusEffect: (effetto: () => void) => require('react').useEffect(effetto, [effetto])
+ }));
+
+-afterEach(() => jest.restoreAllMocks());
++afterEach(() => { jest.restoreAllMocks(); jest.useRealTimers(); mockMovimentoRidotto = false; });
++
++type Nodo = { props?: { d?: string; mask?: unknown }; children?: (Nodo | string)[] };
++function contorno(nodo: Nodo | null): string | undefined {
++  if (nodo?.props?.mask && nodo.props.d) return nodo.props.d;
++  for (const figlio of nodo?.children ?? []) {
++    if (typeof figlio === 'string') continue;
++    const d = contorno(figlio);
++    if (d) return d;
++  }
++}
++
++it('disegna un solo campo coeso anche con più sensazioni', async () => {
++  const vista = await render(<OndeSintonia scelte={[{ id: 'paura', nome: 'Paura' }, { id: 'serenita', nome: 'Serenità' }]} />);
++  const alberi = JSON.stringify(vista.toJSON()).match(/RNSVGSvgView(?:Android)?/g) ?? [];
++  expect(alberi).toHaveLength(1);
++});
++
++it('con movimento ridotto cambia il contorno durante l’esplorazione e poi ritrova le scelte', async () => {
++  mockMovimentoRidotto = true;
++  const serenita = { id: 'serenita', nome: 'Serenità' };
++  const vista = await render(<OndeSintonia scelte={[serenita]} />);
++  const scelto = contorno(vista.toJSON() as Nodo);
++  expect(scelto).toBeDefined();
++  await vista.rerender(<OndeSintonia scelte={[serenita]} anteprima={{ id: 'paura', nome: 'Paura' }} />);
++  expect(contorno(vista.toJSON() as Nodo)).not.toBe(scelto);
++  await vista.rerender(<OndeSintonia scelte={[serenita]} />);
++  expect(contorno(vista.toJSON() as Nodo)).toBe(scelto);
++});
++
++it('le zone perturbano lievemente solo una parte dello stesso contorno', async () => {
++  mockMovimentoRidotto = true;
++  const scelte = [{ id: 'stato-serenita', nome: 'Serenità' }];
++  const vista = await render(<OndeSintonia scelte={scelte} />);
++  const prima = contorno(vista.toJSON() as Nodo)!.match(/-?\d+(?:\.\d+)?/g)!.map(Number);
++  await vista.rerender(<OndeSintonia {...{ scelte, zone: [{ id: 'zona-ginocchia-gambe', nome: 'Ginocchia e gambe' }] }} />);
++  const dopo = contorno(vista.toJSON() as Nodo)!.match(/-?\d+(?:\.\d+)?/g)!.map(Number);
++  const distanze = prima.filter((_, i) => i % 2 === 0).map((_, i) => Math.hypot(dopo[i * 2] - prima[i * 2], dopo[i * 2 + 1] - prima[i * 2 + 1]));
++  expect(Math.max(...distanze)).toBeGreaterThan(0.1);
++  expect(Math.max(...distanze)).toBeLessThan(4);
++  expect(distanze.filter(d => d > 0.01).length).toBeLessThan(distanze.length / 2);
++  expect(JSON.stringify(vista.toJSON()).match(/RNSVGSvgView(?:Android)?/g)).toHaveLength(1);
++});
++
++it('la combinazione non dipende dall’ordine e non duplica una sensazione già scelta', async () => {
++  mockMovimentoRidotto = true;
++  const a = { id: 'stato-paura', nome: 'Paura' };
++  const b = { id: 'stato-orgoglio', nome: 'Orgoglio' };
++  const vista = await render(<OndeSintonia scelte={[a, b]} />);
++  const insieme = contorno(vista.toJSON() as Nodo);
++  await vista.rerender(<OndeSintonia scelte={[b, a]} anteprima={a} />);
++  expect(contorno(vista.toJSON() as Nodo)).toBe(insieme);
++});
+
+ it('sospende i cicli in background e con movimento ridotto, poi li riprende', async () => {
+   let cambiaApp!: (stato: AppStateStatus) => void;
+@@ -31,19 +85,19 @@ it('sospende i cicli in background e con movimento ridotto, poi li riprende', as
+   jest.mocked(cancelAnimation).mockClear();
+   const vista = await render(<OndeSintonia scelte={[{ id: 'calma', nome: 'Calma' }]} />);
+   await act(() => cambiaApp('active'));
+-  expect(withRepeat).toHaveBeenCalledTimes(3);
++  expect(withRepeat).toHaveBeenCalledTimes(1);
+   const arrestiIniziali = jest.mocked(cancelAnimation).mock.calls.length;
+   await act(() => cambiaApp('background'));
+-  expect(withRepeat).toHaveBeenCalledTimes(3);
++  expect(withRepeat).toHaveBeenCalledTimes(1);
+   expect(jest.mocked(cancelAnimation).mock.calls.length).toBeGreaterThan(arrestiIniziali);
+   await act(() => cambiaApp('active'));
+-  expect(withRepeat).toHaveBeenCalledTimes(6);
++  expect(withRepeat).toHaveBeenCalledTimes(2);
+   const arrestiDopoRipresa = jest.mocked(cancelAnimation).mock.calls.length;
+   await act(() => riduciMovimento(true));
+-  expect(withRepeat).toHaveBeenCalledTimes(6);
++  expect(withRepeat).toHaveBeenCalledTimes(2);
+   expect(jest.mocked(cancelAnimation).mock.calls.length).toBeGreaterThan(arrestiDopoRipresa);
+   await act(() => riduciMovimento(false));
+-  expect(withRepeat).toHaveBeenCalledTimes(9);
++  expect(withRepeat).toHaveBeenCalledTimes(3);
+   await vista.unmount();
+   expect(rimuoviApp).toHaveBeenCalledTimes(1);
+   expect(rimuoviAccessibilita).toHaveBeenCalledTimes(1);
+diff --git a/src/ui/FrequencySetter.tsx b/src/ui/FrequencySetter.tsx
+index 3d27e41c..5a38a629 100644
+--- a/src/ui/FrequencySetter.tsx
++++ b/src/ui/FrequencySetter.tsx
+@@ -55,7 +55,7 @@ export function FrequencySetter({ stati, zone, scelte, onAlterna, onConferma, pe
+   return <View style={styles.radice}>
+     <Text accessibilityRole="header" style={styles.titolo}>Come mi sento</Text>
+     <Text style={styles.aiuto}>Lo scorrimento esplora, il tocco sceglie.</Text>
+-    <OndeSintonia scelte={[...scelte.stati, ...scelte.zone]} anteprima={anteprima} />
++    <OndeSintonia scelte={scelte.stati} zone={scelte.zone} anteprima={anteprima} />
+     <Animated.ScrollView horizontal testID="sensazioni" accessibilityLabel="Sensazioni" showsHorizontalScrollIndicator={false} contentContainerStyle={styles.fila}
+       onLayout={e => larghezza.set(e.nativeEvent.layout.width)} onScroll={onScroll} scrollEventThrottle={16}
+       onScrollBeginDrag={iniziaEsplorazione} onMomentumScrollBegin={iniziaEsplorazione}
+diff --git a/src/ui/OndeSintonia.tsx b/src/ui/OndeSintonia.tsx
+index a6e9b2c5..1381e112 100644
+--- a/src/ui/OndeSintonia.tsx
++++ b/src/ui/OndeSintonia.tsx
+@@ -1,70 +1,128 @@
+-import { type ComponentRef, memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
++import { type ComponentRef, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+ import { AccessibilityInfo, AppState, StyleSheet, useWindowDimensions, View } from 'react-native';
+ import { useFocusEffect } from 'expo-router';
+-import Animated, { cancelAnimation, Easing, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
++import Animated, { cancelAnimation, Easing, useAnimatedProps, useAnimatedReaction, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withTiming } from 'react-native-reanimated';
+ import { scheduleOnRN } from 'react-native-worklets';
+-import { SvgXml } from 'react-native-svg';
++import Svg, { Defs, LinearGradient, Mask, Path, Pattern, Rect, Stop } from 'react-native-svg';
+ import type { Etichetta } from '@/lib/consiglio';
+ import { useMondo } from './organica/Mondo';
+
+-// Pigmenti del Flusso: le variazioni sono espressive, non una misura dello stato.
+-const PIGMENTI = ['#fbf4e6', '#7fa595', '#e8b65a'];
++// Un solo anello di pigmento: espressione visiva, non una misura dello stato.
+ const LARGHEZZA = 390;
+-const ALTEZZA = 240;
++const ALTEZZA = 300;
++const PIGMENTO = '#fbf0d2';
+
+ function semeDi(ids: string[]) {
+   return [...new Set(ids)].sort().join('|').split('').reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 17);
+ }
+
+-function disegnaNastro(seme: number, nastro: number) {
+-  const fase = ((seme % 997) / 997) * Math.PI * 2 + nastro * 1.8;
+-  let granelli = '';
+-  // Pochi gruppi SVG statici: nessun nodo o calcolo React viene aggiornato per frame.
+-  for (let col = 0; col < 68; col++) {
+-    const t = col / 67;
+-    const x = 9 + t * 372;
+-    const inviluppo = Math.pow(Math.sin(t * Math.PI), 0.7);
+-    const centro = 117 + Math.sin(t * 5.5 + fase) * 37 + Math.sin(t * 10 - fase * 0.7) * 21;
+-    for (let riga = -3; riga <= 3; riga++) {
+-      const casuale = Math.sin((col + 3) * 127.1 + (riga + 4) * 311.7 + nastro * 53.8) * 43758.5453;
+-      const rumore = casuale - Math.floor(casuale);
+-      const y = centro + riga * (3.8 + inviluppo * 3.6) + (rumore - 0.5) * 4;
+-      const opacita = inviluppo * (0.18 + (1 - Math.abs(riga) / 4) * 0.5) * (0.65 + rumore * 0.35);
+-      const raggio = 0.7 + rumore * 0.8;
+-      granelli += `<circle cx="${(x + (rumore - 0.5) * 2.4).toFixed(2)}" cy="${y.toFixed(2)}" r="${raggio.toFixed(2)}" opacity="${opacita.toFixed(3)}"/>`;
++// La tessitura è statica e riutilizzata dal renderer nativo, senza nodi per granello.
++function grana() {
++  let d = '';
++  let casuale = 781;
++  const prossimo = () => { casuale = (Math.imul(casuale, 1664525) + 1013904223) >>> 0; return casuale / 4294967296; };
++  for (let i = 0; i < 1500; i++) {
++    const x = prossimo() * 72;
++    const y = prossimo() * 72;
++    const r = 0.18 + prossimo() * 0.57;
++    d += `M${x.toFixed(2)},${y.toFixed(2)}m-${r.toFixed(2)},0a${r.toFixed(2)},${r.toFixed(2)} 0 1,0 ${(r * 2).toFixed(2)},0a${r.toFixed(2)},${r.toFixed(2)} 0 1,0 -${(r * 2).toFixed(2)},0`;
++  }
++  return d;
++}
++const GRANA = grana();
++const BASE = [
++  170,27, 204,22,225,48,270,68, 313,87,341,104,337,151, 333,198,313,238,277,261,
++  248,282,211,258,179,242, 134,220,72,229,58,191, 43,153,69,104,87,63, 105,24,139,21,170,27,
++  170,31, 139,28,111,31,94,66, 77,104,55,149,67,178, 82,205,133,199,181,225,
++  215,245,247,272,275,253, 308,232,326,193,331,151, 335,108,311,93,267,72, 224,52,201,27,170,31
++];
++
++function disegnaContorno(punti: number[]) {
++  'worklet';
++  let d = '';
++  const anello = punti.length / 2;
++  for (let inizio = 0; inizio < punti.length; inizio += anello) {
++    d += `M${punti[inizio].toFixed(2)},${punti[inizio + 1].toFixed(2)}`;
++    for (let i = inizio + 2; i < inizio + anello; i += 6) {
++      d += `C${punti[i].toFixed(2)},${punti[i + 1].toFixed(2)} ${punti[i + 2].toFixed(2)},${punti[i + 3].toFixed(2)} ${punti[i + 4].toFixed(2)},${punti[i + 5].toFixed(2)}`;
+     }
++    d += 'Z';
+   }
+-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${LARGHEZZA} ${ALTEZZA}"><g fill="${PIGMENTI[nastro]}">${granelli}</g></svg>`;
++  return d;
+ }
+
+-const Nastro = memo(function Nastro({ seme, indice, attivo }: { seme: number; indice: number; attivo: boolean }) {
+-  const ciclo = useSharedValue(0);
+-  const assetto = useSharedValue(0);
+-  const xml = useMemo(() => disegnaNastro(17 + indice * 131, indice), [indice]);
++function forma(ids: string[], zone: string[]) {
++  // Somma normalizzata: l’ordine delle scelte non crea segnali o forme aggiuntivi.
++  const contributi = ids.map(id => {
++    if (id.includes('serenita')) return [0, 0, 0];
++    const fase = semeDi([id]) % 628 / 100;
++    return [Math.cos(fase) * 10, Math.sin(fase) * 10, Math.sin(fase * 1.7) * 6];
++  });
++  const parametri = [0, 1, 2].map(i => contributi.reduce((n, c) => n + c[i], 0) / Math.max(1, contributi.length));
++  return BASE.map((v, i) => {
++    const x = BASE[i - i % 2] - 195;
++    const y = BASE[i - i % 2 + 1] - 150;
++    const angolo = Math.atan2(y, x);
++    const spostamento = parametri[0] * Math.cos(angolo * 2) + parametri[1] * Math.sin(angolo * 3) + parametri[2] * Math.cos(angolo);
++    // La zona è soltanto un accento locale, senza mappa anatomica o corrispondenze cliniche.
++    const accento = zone.reduce((n, id) => {
++      const fase = semeDi([id]) % 628 / 100;
++      const distanza = Math.abs(Math.atan2(Math.sin(angolo - fase), Math.cos(angolo - fase)));
++      return n + Math.pow(Math.max(0, 1 - distanza / 0.8), 2) * 2.4;
++    }, 0) / Math.max(1, zone.length);
++    return v + (spostamento + accento) * (i % 2 === 0 ? Math.cos(angolo) : Math.sin(angolo));
++  });
++}
++const ContornoAnimato = Animated.createAnimatedComponent(Path);
++
++function Orbita({ attivo, punti }: { attivo: boolean; punti: number[] }) {
++  const partenza = useSharedValue(punti);
++  const arrivo = useSharedValue(punti);
++  const passaggio = useSharedValue(1);
+   useEffect(() => {
+-    cancelAnimation(ciclo);
+-    if (attivo) ciclo.set(withRepeat(withTiming(Math.PI * 2, { duration: 24000 + indice * 3700, easing: Easing.linear }), -1, false));
+-    else ciclo.set(0);
+-    return () => cancelAnimation(ciclo);
+-  }, [attivo, ciclo, indice]);
++    const prima = partenza.get();
++    const dopo = arrivo.get();
++    const t = passaggio.get();
++    const corrente = prima.map((v, i) => v + (dopo[i] - v) * t);
++    cancelAnimation(passaggio);
++    partenza.set(corrente);
++    arrivo.set(punti);
++    passaggio.set(0);
++    passaggio.set(attivo ? withTiming(1, { duration: 340, easing: Easing.bezier(0.23, 1, 0.32, 1) }) : 1);
++    return () => cancelAnimation(passaggio);
++  }, [punti, attivo, partenza, arrivo, passaggio]);
++  const contorno = useAnimatedProps(() => {
++    const da = partenza.get();
++    const a = arrivo.get();
++    const t = passaggio.get();
++    return { d: disegnaContorno(da.map((v, i) => v + (a[i] - v) * t)) };
++  });
++  const respiro = useSharedValue(0);
+   useEffect(() => {
+-    const posizione = ((seme % (227 + indice * 76)) / (227 + indice * 76)) * 2 - 1;
+-    assetto.set(attivo ? withTiming(posizione, { duration: 900, easing: Easing.bezier(0.23, 1, 0.32, 1) }) : posizione);
+-    return () => cancelAnimation(assetto);
+-  }, [assetto, attivo, seme, indice]);
++    cancelAnimation(respiro);
++    respiro.set(attivo ? withRepeat(withTiming(1, { duration: 6800, easing: Easing.bezier(0.37, 0, 0.63, 1) }), -1, true) : 0);
++    return () => cancelAnimation(respiro);
++  }, [attivo, respiro]);
+   const stile = useAnimatedStyle(() => ({
+-    opacity: 0.85 + Math.sin(ciclo.get() + indice) * 0.1,
+-    transform: [
+-      { translateX: Math.sin(ciclo.get() + indice * 1.5) * 10 + assetto.get() * (indice + 1) * 5 },
+-      { translateY: Math.cos(ciclo.get() + indice) * 6 + assetto.get() * (indice - 1) * 16 },
+-      { rotate: `${Math.sin(ciclo.get() + indice) * 3 + assetto.get() * 7}deg` },
+-      { scaleY: 0.9 + assetto.get() * 0.15 }
+-    ]
++    transform: [{ scale: 0.992 + respiro.get() * 0.016 }, { translateY: respiro.get() * -1.5 }]
+   }));
+-  return <Animated.View style={[StyleSheet.absoluteFill, stile]}><SvgXml xml={xml} width="100%" height="100%" /></Animated.View>;
+-});
++  return <Animated.View style={[StyleSheet.absoluteFill, stile]}>
++    <Svg width="100%" height="100%" viewBox={`0 0 ${LARGHEZZA} ${ALTEZZA}`}>
++      <Defs>
++        <Pattern id="sintonia-grana" width={72} height={72} patternUnits="userSpaceOnUse"><Path d={GRANA} fill="white" /></Pattern>
++        <Pattern id="sintonia-pori" width={72} height={72} patternUnits="userSpaceOnUse"><Rect width={72} height={72} fill="white" /><Path d={GRANA} fill="black" opacity={0.66} /></Pattern>
++        <Mask id="sintonia-materia" x={0} y={0} width={LARGHEZZA} height={ALTEZZA} maskUnits="userSpaceOnUse"><Rect width={LARGHEZZA} height={ALTEZZA} fill="url(#sintonia-pori)" /></Mask>
++        <LinearGradient id="sintonia-pigmento" x1="0%" y1="100%" x2="100%" y2="0%"><Stop offset="0" stopColor={PIGMENTO} /><Stop offset="1" stopColor="#f8e9bb" stopOpacity={0.76} /></LinearGradient>
++      </Defs>
++      <ContornoAnimato d={disegnaContorno(punti)} animatedProps={attivo ? contorno : undefined} fill="url(#sintonia-pigmento)" fillRule="evenodd" stroke="url(#sintonia-grana)" strokeWidth={9} strokeOpacity={0.48} mask="url(#sintonia-materia)" />
++    </Svg>
++  </Animated.View>;
++}
+
+-export function OndeSintonia({ scelte, anteprima }: { scelte: Etichetta[]; anteprima?: Etichetta }) {
++export function OndeSintonia({ scelte, anteprima, zone = [] }: { scelte: Etichetta[]; anteprima?: Etichetta; zone?: Etichetta[] }) {
++  const firma = [...new Set([...scelte.map(s => s.id), ...(anteprima ? [anteprima.id] : [])])].sort().join('|');
++  const firmaZone = [...new Set(zone.map(z => z.id))].sort().join('|');
++  const punti = useMemo(() => forma(firma ? firma.split('|') : [], firmaZone ? firmaZone.split('|') : []), [firma, firmaZone]);
+   const riduzioneIniziale = useReducedMotion();
+   const [ridotto, setRidotto] = useState(riduzioneIniziale);
+   const [appAttiva, setAppAttiva] = useState(AppState.currentState == null || AppState.currentState === 'active');
+@@ -77,7 +135,6 @@ export function OndeSintonia({ scelte, anteprima }: { scelte: Etichetta[]; antep
+   const scroll = mondo?.scroll ?? locale;
+   const posizioneY = useSharedValue(0);
+   const altezza = useSharedValue(ALTEZZA);
+-  const seme = useMemo(() => semeDi([...scelte.map(s => s.id), ...(anteprima ? [anteprima.id] : [])]), [scelte, anteprima]);
+
+   useEffect(() => {
+     const app = AppState.addEventListener('change', s => setAppAttiva(s === 'active'));
+@@ -98,7 +155,7 @@ export function OndeSintonia({ scelte, anteprima }: { scelte: Etichetta[]; antep
+   useEffect(() => { misura(); });
+   const attivo = !ridotto && appAttiva && aFuoco && visibile;
+   return <View ref={ref} collapsable={false} onLayout={misura} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.campo}>
+-    {PIGMENTI.map((_, indice) => <Nastro key={indice} indice={indice} seme={seme} attivo={attivo} />)}
++    <Orbita attivo={attivo} punti={punti} />
+   </View>;
+ }
+ const styles = StyleSheet.create({ campo: { height: ALTEZZA, marginHorizontal: -26, overflow: 'hidden' } });

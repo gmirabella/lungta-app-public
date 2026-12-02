@@ -1,0 +1,47 @@
+{
+  "alba": {
+    "luce": "#FBF4E6",
+    "tessuto-ombra": "#F1DCCB",
+    "blu-profondo": "#3E5E6E",
+    "blu-tessuto": "#5689A6",
+    "blu-fiore": "#82B3DA",
+    "ocra": "#E8B65A",
+    "ocra-ombra": "#C69043",
+    "ocra-profonda": "#9C6D34",
+    "corallo": "#D9785F",
+    "salvia": "#7FA595",
+    "salvia-ombra": "#5F8372",
+    "dettaglio": "#24211F",
+    "chakra-spazio": "#FBF4E6",
+    "chakra-acqua": "#CC4B3E",
+    "chakra-terra": "#356DB3",
+    "chakra-fuoco": "#E7C84D",
+    "chakra-aria": "#4D9967"
+  },
+  "notte": {
+    "luce": "#F3E7CF",
+    "tessuto-ombra": "#D8C7A8",
+    "blu-profondo": "#52606A",
+    "blu-tessuto": "#628BA3",
+    "blu-fiore": "#91B8CC",
+    "ocra": "#E0A64B",
+    "ocra-ombra": "#B9843A",
+    "ocra-profonda": "#8E6430",
+    "corallo": "#C4664F",
+    "salvia": "#7FA595",
+    "salvia-ombra": "#527D6A",
+    "dettaglio": "#24211F",
+    "chakra-spazio": "#FBF4E6",
+    "chakra-acqua": "#CC4B3E",
+    "chakra-terra": "#356DB3",
+    "chakra-fuoco": "#E7C84D",
+    "chakra-aria": "#4D9967"
+  },
+  "chakra": {
+    "chakra-spazio": "#FBF4E6",
+    "chakra-acqua": "#CC4B3E",
+    "chakra-terra": "#356DB3",
+    "chakra-fuoco": "#E7C84D",
+    "chakra-aria": "#4D9967"
+  }
+}
