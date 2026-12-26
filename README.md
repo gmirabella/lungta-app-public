@@ -47,7 +47,7 @@ The repository is a public source example; it does not include signing credentia
 
 The timer, bundled library, offline search and local practice history work on the phone. Calendar calculations and a local daily-reading fallback are also available without a connection. Fresh AI suggestions require a configured backend; YouTube and other linked content require internet access. You can use the timer and library independently of those services.
 
-Records stay on the device. Backup and restore are manual; the backup is encrypted with a passphrase you choose.
+Practice history and settings are stored on the device. When AI features are configured, selected context is sent to the configured Worker and model provider to generate responses. Backup and restore are manual; the backup is encrypted with a passphrase you choose.
 
 ## How it was made
 
