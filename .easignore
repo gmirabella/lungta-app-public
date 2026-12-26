@@ -1,0 +1,33 @@
+# Keep cloud builds limited to source, config and runtime assets.
+node_modules/
+.git/
+.expo/
+.agents/
+.claude/
+.private/
+context/
+docs/
+worker/
+knowledge/
+scripts/
+src/__tests__/
+src/test/
+dist/
+assets/
+.DS_Store
+.env*
+.dev.vars*
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.jks
+*.keystore
+credentials.json
+
+# IconaFamiglia imports palette.json and grana.png from design/icone.
+# Keep the icon sources; exclude only browser studies and large previews.
+design/prototipi/
+design/restyling/
+design/icone/anteprime/
+design/icone/anteprima.html

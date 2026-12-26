@@ -6,11 +6,6 @@
     "orientation": "portrait",
     "icon": "./icone-app/icon.png",
     "userInterfaceStyle": "dark",
-    "splash": {
-      "image": "./icone-app/icon.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#1B36A6"
-    },
     "assetBundlePatterns": [
       "src/**/*"
     ],
@@ -28,13 +23,23 @@
       "expo-secure-store",
       "expo-font",
       [
+        "expo-splash-screen",
+        {
+          "image": "./icone-app/icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#1B36A6"
+        }
+      ],
+      [
         "expo-audio",
         {
           "enableBackgroundPlayback": true,
           "recordAudioAndroid": false,
           "microphonePermission": false
         }
-      ]
+      ],
+      "expo-asset"
     ],
     "scheme": "lungta"
   }
