@@ -1,5 +1,6 @@
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { cosaManca, DatiPraticaPersonale, NOMI_TIPO, TipoPratica } from '@/lib/pratichePersonali';
 import { Famiglia } from '@/lib/preset';
 import { Bottone } from './Bottone';

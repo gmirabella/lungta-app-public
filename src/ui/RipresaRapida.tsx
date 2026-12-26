@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { Preset, presetRecenti } from '@/lib/preset';
 import { Azione } from './organica/Azione';
@@ -36,7 +37,7 @@ export function RipresaRapida({ organica = false }: { organica?: boolean }) {
           style={[styles.voce, organica && styles.voceOrganica]}
         >
           <IconaFamiglia id={`famiglia-${p.famiglia ?? 'altro'}`} size={organica ? 55 : 32} coloriOriginali={organica} />
-          <View style={{ flex: 1 }}><Text style={[styles.nome, { color: tema.inchiostro }, organica && styles.nomeOrganico]}>{p.nome}{organica && p.durataSec ? ` · ${Math.round(p.durataSec / 60)} minuti` : ''}</Text>{organica && <Text style={styles.nota}>La tua ultima pratica</Text>}</View>
+          <View style={{ flex: 1 }}><Text style={[styles.nome, { color: tema.inchiostro }, organica && styles.nomeOrganico]}>{p.nome}{organica && p.durataSec ? ` · ${Math.round(p.durataSec / 60)} minuti` : ''}</Text>{organica && <Text style={styles.nota}>Ultima pratica</Text>}</View>
           {!organica && p.durataSec ? (
             <Text style={[styles.durata, { color: tema.attenuato }]}>{`${Math.round(p.durataSec / 60)} min`}</Text>
           ) : null}

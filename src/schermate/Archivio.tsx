@@ -1,6 +1,7 @@
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useCallback, useEffect, useRef, useState, type ComponentRef } from 'react';
-import { BackHandler, Linking, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { BackHandler, Linking, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { cercaSchede, famiglie, presetDaScheda, Scheda, schedaPerId, schedeDellaFamiglia } from '@/lib/archivio';
 import { creaPraticaPersonale, DatiPraticaPersonale, elencaPratichePersonali, NOMI_TIPO, TipoPratica } from '@/lib/pratichePersonali';
@@ -196,7 +197,7 @@ export function Archivio() {
       onLayout={evento => setLarghezzaGriglia(evento.nativeEvent.layout.width)}>
       {famiglie.map(([id, nome]) => <Pressable key={id} accessibilityRole="button" accessibilityLabel={nome}
         onPress={() => setFamiglia(id)} style={({ pressed }) => [styles.cella, compatto && { minHeight: 120, gap: 6 }, { width: latoCella, opacity: pressed ? 0.6 : 1 }]}>
-        <View style={styles.iconaCella}><IconaFamiglia id={`famiglia-${id}`} size={76} grana={false} /></View>
+        <View style={[styles.iconaCella, compatto && { width: 72, height: 72 }]}><IconaFamiglia id={`famiglia-${id}`} size={compatto ? 64 : 76} grana={false} /></View>
         <Text style={[styles.nomeCella, { color: tema.inchiostro }]}>{nome}</Text>
       </Pressable>)}
     </View><View style={{

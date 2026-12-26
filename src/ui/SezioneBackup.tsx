@@ -1,5 +1,6 @@
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { useState } from 'react';
-import { StyleSheet, TextInput, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 import { creaBackup, ripristinaBackup } from '@/lib/backup/backup';
 import { ErroreBackup } from '@/lib/backup/cifra';
 import { leggiFileBackup, salvaFileBackup } from '@/lib/backup/file';

@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Linking, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useFocusEffect } from 'expo-router';
 import { dividiPerOggi } from '@/lib/calendarioDalPresente';
 import { dataNelFuso, EventoCalendario, eventiCalendario, leggiFiltriCalendario, salvaFiltriCalendario, SistemaCalendario, SISTEMI_CALENDARIO } from '@/lib/calendarioUnificato';

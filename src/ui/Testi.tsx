@@ -7,9 +7,9 @@ export function Etichetta({ children }: { children: ReactNode }) {
   return <Text style={[styles.etichetta, { color: tema.attenuato }]}>{children}</Text>;
 }
 
-export function Titolo({ children }: { children: ReactNode }) {
+export function Titolo({ children, style }: { children: ReactNode; style?: TextStyle }) {
   const tema = useTema();
-  return <Text style={[styles.titolo, { color: tema.inchiostro }]}>{children}</Text>;
+  return <Text style={[styles.titolo, { color: tema.inchiostro }, style]}>{children}</Text>;
 }
 
 export function Corpo({

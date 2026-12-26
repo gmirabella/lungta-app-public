@@ -1,6 +1,5 @@
 import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { ScrollView, StyleSheet, Text, View } from 'react-native';
-import { Galassia } from './Galassia';
 import { PulsanteSintonia } from './PulsanteSintonia';
 import { organica as o } from './organica/tokens';
 import type { Etichetta } from '@/lib/consiglio';
@@ -16,14 +15,13 @@ export interface FrequencySetterProps {
   confermata?: boolean;
   testoConferma?: string;
   descrizioneStato?: string;
-  mostraSfera?: boolean;
   onSalta?: () => void;
 }
 
-export function FrequencySetter({ stati, zone, scelte, onAlterna, onConferma, pendente = false, modificata, confermata, testoConferma = 'Conferma la sintonia', descrizioneStato, mostraSfera = true, onSalta }: FrequencySetterProps) {
+export function FrequencySetter({ stati, zone, scelte, onAlterna, onConferma, pendente = false, modificata, confermata, testoConferma = 'Conferma la sintonia', descrizioneStato, onSalta }: FrequencySetterProps) {
+  const stato = descrizioneStato ?? (pendente ? 'Caricamento…' : modificata ? 'Sintonia da confermare' : confermata ? 'Sintonia confermata' : '');
   return <View style={styles.radice}>
     <Text accessibilityRole="header" style={styles.titolo}>Come mi sento</Text>
-    {mostraSfera && <Galassia stati={scelte.stati.map(e => e.id)} />}
     <ScrollView horizontal testID="sensazioni" accessibilityLabel="Sensazioni" showsHorizontalScrollIndicator={false} contentContainerStyle={styles.fila}>
       {stati.map(e => <PulsanteSintonia key={e.id} e={e} scelta={scelte.stati.some(s => s.id === e.id)} onPress={() => onAlterna('stati', e)} />)}
     </ScrollView>
@@ -37,7 +35,7 @@ export function FrequencySetter({ stati, zone, scelte, onAlterna, onConferma, pe
       <Text style={styles.testoConferma}>{testoConferma}</Text>
     </Pressable>
     {onSalta && <Pressable accessibilityRole="button" accessibilityLabel="Salta" disabled={pendente} onPress={onSalta} style={styles.salta}><Text style={styles.testoSalta}>Salta</Text></Pressable>}
-    <Text accessibilityLiveRegion="polite" style={styles.stato}>{descrizioneStato ?? (pendente ? 'Preparo le proposte…' : modificata ? 'Sintonia da confermare' : confermata ? 'Sintonia confermata' : zone.length > 0 ? 'Puoi scegliere più sensazioni e zone.' : 'Puoi scegliere più sensazioni.')}</Text>
+    {stato ? <Text accessibilityLiveRegion="polite" style={styles.stato}>{stato}</Text> : null}
   </View>;
 }
 

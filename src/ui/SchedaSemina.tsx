@@ -1,5 +1,6 @@
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { useEffect, useRef, useState } from 'react';
-import { AppState, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { AppState, Pressable, StyleSheet, Text, View } from 'react-native';
 import { aggiornaSemina, leggiSemina, Semina } from '@/lib/checkIn';
 import { MESE_PASSATO, TEMI_SEMINA } from '@/lib/semina';
 import { organica as o } from './organica/tokens';

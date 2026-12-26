@@ -36,8 +36,7 @@ export function Mattino({ onScegli }: { onScegli: (preset: Preset) => void }) {
     finally { occupato.current = false; setCaricamento(false); }
   }
   return <View style={{ marginTop: 28, gap: 12 }}>
-    <Text accessibilityRole="header" style={{ fontFamily: o.titolo, color: o.inchiostro, fontSize: 24 }}>Il corpo al mattino</Text>
-    <Corpo attenuato>Tre percorsi, da 10 o 15 minuti. Esercizi, pause e fonti nella sequenza.</Corpo>
+    <Text accessibilityRole="header" style={{ fontFamily: o.titolo, color: o.inchiostro, fontSize: 24 }}>Mattino</Text>
     <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 10 }}>
       {PRESET_MATTINO.map(p => <Bottone key={p.nome} testo={p.nome} onPress={() => scegli(p)} />)}
     </View>
@@ -58,7 +57,7 @@ export function AnteprimaMattino({ preset }: { preset?: Preset }) {
   if (!passi.length) return <Corpo attenuato>Con questa durata usi solo il timer. Scegli 10 o 15 minuti per seguire gli esercizi.</Corpo>;
   const fonte = fonteScheda(scheda);
   return <View style={{ marginVertical: 20, gap: 12 }}>
-    <Text accessibilityRole="header" style={{ fontFamily: o.titolo, color: o.inchiostro, fontSize: 24 }}>La sequenza</Text>
+    <Text accessibilityRole="header" style={{ fontFamily: o.titolo, color: o.inchiostro, fontSize: 24 }}>Sequenza</Text>
     <Corpo>{String(scheda.istruzioni)}</Corpo>
     {passi.map((p, i) => <View key={i} style={{ gap: 4 }}>
       <Text style={{ fontFamily: o.semibold, color: o.inchiostro, fontSize: 16 }}>{`${p.nome} · ${tempoPasso(p.durataSec)}`}</Text>

@@ -18,6 +18,6 @@ export function Bottone({ testo, onPress, etichetta, attivo }: { testo: string; 
 }
 
 const styles = StyleSheet.create({
-  bottone: { borderWidth: 1, borderRadius: 16, borderCurve: 'continuous', minHeight: 48, justifyContent: 'center', paddingVertical: 12, paddingHorizontal: 20, alignSelf: 'flex-start' },
+  bottone: { borderWidth: 1, borderRadius: 16, borderCurve: 'continuous', minHeight: 48, maxWidth: '100%', flexShrink: 1, justifyContent: 'center', paddingVertical: 12, paddingHorizontal: 20, alignSelf: 'flex-start' },
   testo: { fontFamily: font.sansMedio, fontSize: 14, letterSpacing: 0 }
 });

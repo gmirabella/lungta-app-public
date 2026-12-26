@@ -39,7 +39,7 @@ it('nel timer mostra lo stato iniziale e registra il cambiamento finale senza zo
     await db.runAsync('INSERT INTO check_in (id, tipo, giorno_lunare_data, valori) VALUES (?, ?, ?, ?)', ['iniziale', 'sintonia_osservata', '2026-11-05', JSON.stringify({ stati: [{ id: 'stato-ansia', nome: 'Ansia' }], zone: [{ id: 'zona-testa', nome: 'Testa' }] })]);
     await render(<Pratica ora={() => tempo} />);
     await fireEvent.press(screen.getByText('Inizio'));
-    expect(screen.getByTestId('sfera-pratica')).toBeOnTheScreen();
+    expect(screen.queryByTestId('sfera-pratica')).toBeNull();
     expect(screen.queryByText('Dove lo sento')).toBeNull();
     tempo += 130000;
     await act(async () => { jest.advanceTimersByTime(1000); });

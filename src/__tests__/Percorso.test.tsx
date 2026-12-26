@@ -39,6 +39,15 @@ beforeEach(() => {
 
 const giovedi = new Date(2026, 9, 29, 12);
 
+it('tiene selezionabili i giorni senza comprimere i controlli sul Titan', async () => {
+  await render(<Percorso adesso={giovedi} />);
+  const giorno = await screen.findByLabelText('Pratica lunedì 26 ottobre');
+  expect(giorno).toHaveStyle({ minWidth: 44, minHeight: 44 });
+  expect(screen.getByLabelText('Settimana precedente')).toHaveStyle({ minWidth: 44, minHeight: 44 });
+  await fireEvent.press(giorno);
+  expect(await screen.findByTestId('storico')).toBeOnTheScreen();
+});
+
 it('in cima segna i giorni della settimana con pratiche e allenamenti, senza obiettivi', async () => {
   await render(<Percorso adesso={giovedi} />);
   expect(await screen.findByText('Questa settimana')).toBeOnTheScreen();

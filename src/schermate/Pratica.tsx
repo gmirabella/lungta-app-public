@@ -1,6 +1,7 @@
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { aggiornaPreset, cancellaPreset, creaPreset, DatiPreset, elencaPreset, Preset } from '@/lib/preset';
 import { annotaSessione, registraEmozioniFinali, salvaSessione } from '@/lib/sessioni';
 import { leggiOsservazioneSintonia } from '@/lib/sintonia';
@@ -25,7 +26,6 @@ import { linkWeb } from '@/lib/pratichePersonali';
 import { cambioDaYoutube, idYoutube, sceltaAutoguarigione, testoErroreVideo } from '@/lib/youtube';
 import { PlayerYoutube } from '@/ui/PlayerYoutube';
 import { FrequencySetter } from '@/ui/FrequencySetter';
-import { Galassia } from '@/ui/Galassia';
 import { useSchermoCompatto } from '@/ui/useSchermoCompatto';
 
 const PROPOSTE_MIN = [10, 15, 30];
@@ -240,7 +240,6 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
 
       {fase === 'scelta' && (
         <View style={[styles.scelta, compatto && { paddingTop: 8 }]}>
-          <Text accessibilityRole="header" style={styles.titolo}>Il tuo tempo.</Text>
           <Text style={styles.etichetta} accessibilityLabel={scelto ? `preset scelto: ${scelto.nome}` : undefined}>{scelto?.nome ?? 'Timer libero'}</Text>
           {autoguarigione.corta && autoguarigione.lunga && (
             <View style={styles.proposte}>
@@ -289,8 +288,7 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
       {fase === 'in_corso' && timer && (
         <View style={[styles.timer, compatto && { minHeight: 0, paddingTop: 8, paddingBottom: 8 }]}>
           <Pressable accessibilityRole="button" accessibilityLabel="Torna alla pratica" onPress={() => termina(timer)} style={styles.indietro}><Text style={styles.fineTesto}>‹ Pratica</Text></Pressable>
-          <Text selectable style={sequenza.length ? styles.titoloTimer : styles.mantra}>{sequenza.length ? 'Un movimento alla volta.' : '“Se è per me, mostrami i segni.\nSe non lo è, togli il desiderio dal mio cuore.”'}</Text>
-          {!video && <View testID="sfera-pratica" style={{ alignSelf: 'stretch', paddingTop: compatto ? 8 : 18 }}><Galassia stati={emozioniIniziali.current.map(e => e.id)} pausa={inPausa} altezza={compatto ? 112 : undefined} /></View>}
+          {!sequenza.length && <Text selectable style={styles.mantra}>“Se è per me, mostrami i segni.{'\n'}Se non lo è, togli il desiderio dal mio cuore.”</Text>}
           <Text accessibilityRole="timer" accessibilityLabel={`Tempo restante, ${tempoRestante}`} style={[styles.orologio, !video ? { marginTop: 18 } : sequenza.length > 0 ? { marginTop: 48 } : null, compatto && { fontSize: 60, lineHeight: 68, marginTop: 12 }]}>{tempoRestante}</Text>
           <Text style={styles.notaTimer}>{inPausa ? 'In pausa' : scelto?.nome ?? 'Meditazione'}</Text>
           {passo && <View style={{ alignSelf: 'stretch', gap: 12, paddingTop: 30 }}>
@@ -330,14 +328,14 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
                 onChangeText={setNota}
                 onSubmitEditing={salvaNota}
                 onBlur={salvaNota}
-                placeholder="Una riga, se serve"
+                placeholder="Nota"
                 placeholderTextColor={tema.attenuato}
                 style={[styles.nota, { color: tema.inchiostro, borderColor: tema.linea }]}
               />
               {esitoEmozioni === 'aperto' ? <FrequencySetter stati={EMOZIONI} zone={[]} scelte={{ stati: emozioni, zone: [] }}
                 onAlterna={(_tipo, etichetta) => setEmozioni(attuali => attuali.some(e => e.id === etichetta.id) ? attuali.filter(e => e.id !== etichetta.id) : [...attuali, etichetta])}
                 onConferma={() => void registra()} testoConferma="Salva le emozioni" pendente={salvandoEmozioni}
-                descrizioneStato={salvandoEmozioni ? 'Salvo le emozioni…' : ''} mostraSfera={!video}
+                descrizioneStato={salvandoEmozioni ? 'Salvo le emozioni…' : ''}
                 onSalta={() => { salvaNota(); setEsitoEmozioni('saltato'); }} />
                 : <Text style={styles.notaTimer}>{esitoEmozioni === 'salvato' ? 'Emozioni salvate' : 'Lo stato precedente resta invariato'}</Text>}
             </>
@@ -360,7 +358,6 @@ const styles = StyleSheet.create({
   spazioGrande: { height: 36 },
   riga: { flexDirection: 'row', flexWrap: 'wrap', gap: 10, marginTop: 16 },
   scelta: { paddingTop: 20 },
-  titolo: { fontFamily: o.titolo, color: o.inchiostro, fontSize: 36, lineHeight: 40, letterSpacing: -1.1, includeFontPadding: false },
   etichetta: { fontFamily: o.font, color: o.attenuato, fontSize: 13, lineHeight: 20, paddingTop: 10, paddingBottom: 10 },
   durata: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 16, marginTop: 74, minHeight: 150 },
   numero: { fontFamily: o.medio, color: o.inchiostro, fontSize: 108, lineHeight: 108, letterSpacing: -6, fontVariant: ['tabular-nums'], includeFontPadding: false, flexShrink: 1 },

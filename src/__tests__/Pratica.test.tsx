@@ -68,8 +68,8 @@ it('alla fine salva la sessione e propone nota ed emozioni facoltative', async (
     { tipo: 'meditazione', emozioniPrima: [] }
   );
   expect(screen.getByRole('button', { name: 'Salva le emozioni' })).toBeOnTheScreen();
-  await fireEvent.changeText(screen.getByPlaceholderText('Una riga, se serve'), 'Nota di prova');
-  await fireEvent(screen.getByPlaceholderText('Una riga, se serve'), 'submitEditing');
+  await fireEvent.changeText(screen.getByPlaceholderText('Nota'), 'Nota di prova');
+  await fireEvent(screen.getByPlaceholderText('Nota'), 'submitEditing');
   expect(sessioni.annotaSessione).toHaveBeenCalledWith('s1', { nota: 'Nota di prova' });
   await fireEvent.press(screen.getByRole('button', { name: 'Salta' }));
   expect(screen.getByText('Lo stato precedente resta invariato')).toBeOnTheScreen();
@@ -117,7 +117,16 @@ it('il ritorno del timer conclude e salva il tempo effettivo prima di una nuova 
   await fireEvent.press(screen.getByRole('button', { name: 'Torna alla pratica' }));
   expect(sessioni.salvaSessione).toHaveBeenCalledWith(expect.objectContaining({ fine: adesso }), { tipo: 'meditazione', emozioniPrima: [] });
   await fireEvent.press(screen.getByText('Altra sessione'));
-  expect(screen.getByText('Il tuo tempo.')).toBeOnTheScreen();
+  expect(screen.getByText('Timer libero')).toBeOnTheScreen();
+});
+
+it('presenta il timer senza slogan decorativi', async () => {
+  await render(<Pratica ora={ora} />);
+  expect(screen.queryByText('Il tuo tempo.')).toBeNull();
+  expect(screen.getByRole('button', { name: 'Inizio' })).toBeOnTheScreen();
+  await fireEvent.press(screen.getByText('Inizio'));
+  expect(screen.queryByTestId('sfera-pratica')).toBeNull();
+  expect(screen.getByRole('timer')).toBeOnTheScreen();
 });
 
 it('mostra la frase personale nel timer al posto del titolo, senza un piè di pagina fisso', async () => {

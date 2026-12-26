@@ -1,5 +1,7 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
+import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
+import { StyleSheet, Switch, Text, View } from 'react-native';
 import { correggiUltimoInizioCiclo, ErroreDataCiclo, segnaInizioCiclo, ultimoInizioCiclo } from '@/lib/ciclo';
 import { chiaveGiorno } from '@/lib/data';
 import { Impostazioni as Valori, leggiImpostazioni, salvaImpostazioni, TRADIZIONI, Tradizione } from '@/lib/impostazioni';
@@ -8,12 +10,13 @@ import { Schermo } from '@/ui/Schermo';
 import { SezioneBackup } from '@/ui/SezioneBackup';
 import { Corpo, Etichetta, Titolo } from '@/ui/Testi';
 import { font, Tema, useTema } from '@/ui/tema';
+import { useSchermoCompatto } from '@/ui/useSchermoCompatto';
 
 const LIMITI = { durataCiclo: [20, 45], durataFlusso: [2, 10] } as const;
 
-function Riga({ children }: { children: React.ReactNode }) {
+function Riga({ children, impila = false }: { children: React.ReactNode; impila?: boolean }) {
   const tema = useTema();
-  return <View style={[styles.riga, { borderBottomColor: tema.linea }]}>{children}</View>;
+  return <View style={[styles.riga, { borderBottomColor: tema.linea }, impila && { flexDirection: 'column', alignItems: 'stretch', gap: 10 }]}>{children}</View>;
 }
 
 function Interruttore({ etichetta, valore, onCambia, tema }: { etichetta: string; valore: boolean; onCambia: (v: boolean) => void; tema: Tema }) {
@@ -32,6 +35,7 @@ function Interruttore({ etichetta, valore, onCambia, tema }: { etichetta: string
 }
 
 function Durata({ nome, giorni, onCambia, tema }: { nome: string; giorni: number; onCambia: (delta: number) => void; tema: Tema }) {
+  const { compatto } = useSchermoCompatto();
   const bottone = (delta: number, segno: string, descrizione: string) => (
     <Pressable
       accessibilityRole="button"
@@ -44,8 +48,8 @@ function Durata({ nome, giorni, onCambia, tema }: { nome: string; giorni: number
     </Pressable>
   );
   return (
-    <Riga>
-      <Corpo style={styles.testoRiga}>{nome}</Corpo>
+    <Riga impila={compatto}>
+      <Corpo style={compatto ? { paddingRight: 0 } : styles.testoRiga}>{nome}</Corpo>
       <View style={styles.durata}>
         {bottone(-1, '−', 'in meno')}
         <Text style={[styles.giorni, { color: tema.inchiostro }]}>{`${giorni} giorni`}</Text>
@@ -340,7 +344,7 @@ const styles = StyleSheet.create({
   riga: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingVertical: 14, borderBottomWidth: StyleSheet.hairlineWidth },
   testoRiga: { flex: 1, paddingRight: 16 },
   durata: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  passo: { width: 32, height: 32, borderRadius: 16, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
+  passo: { minWidth: 44, minHeight: 44, borderRadius: 22, borderWidth: 1, alignItems: 'center', justifyContent: 'center' },
   segno: { fontFamily: font.sans, fontSize: 18, lineHeight: 20 },
   giorni: { fontFamily: font.sans, fontSize: 15, minWidth: 64, textAlign: 'center' },
   spunta: { width: 24, height: 24, borderWidth: 1, borderRadius: 4, alignItems: 'center', justifyContent: 'center' },

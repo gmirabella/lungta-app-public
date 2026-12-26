@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useCallback, useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { aggiungiAllenamento, ALLENAMENTI, allenamentiTra, TipoAllenamento } from '@/lib/allenamenti';
 import { chiaveGiorno, dataEstesa, intervalloGiorni, nomeMese } from '@/lib/data';
 import {
@@ -133,6 +134,8 @@ function QuestaSettimana(props: {
   scegli: (data: string) => void;
 }) {
   const { tracker } = props;
+  const { fontScale } = useWindowDimensions();
+  const larghezzaTracker = 104 + 7 * Math.max(44, Math.ceil(24 * fontScale));
   const perTipo = tracker
     ? Object.entries(tracker.minutiPerTipo).sort((x, y) => y[1] - x[1]).map(([tipo, min]) => `${nomeTipo(tipo)} ${min} min`)
     : [];
@@ -146,7 +149,8 @@ function QuestaSettimana(props: {
       </View>
       {tracker?.vuota && <Text style={styles.trackerVuota}>Nessuna pratica in questa settimana.</Text>}
       {tracker && (
-        <View style={styles.tracker}>
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ minWidth: '100%', padding: 3 }}>
+        <View style={[styles.tracker, { minWidth: larghezzaTracker, flex: 1 }]}>
           <View style={styles.trackerRiga}>
             <View style={styles.trackerNome} />
             {tracker.giorni.map((g, i) => (
@@ -154,9 +158,8 @@ function QuestaSettimana(props: {
                 key={g.data}
                 style={styles.trackerCella}
                 onPress={() => props.scegli(g.data)}
-                accessible={g.oggi}
-                accessibilityRole={g.oggi ? 'button' : undefined}
-                accessibilityLabel={g.oggi ? `Oggi, ${date[i]}` : undefined}
+                accessibilityRole="button"
+                accessibilityLabel={g.oggi ? `Oggi, ${date[i]}` : `Storico di ${date[i]}`}
               >
                 <View style={[styles.puntoOggi, { opacity: g.oggi ? 1 : 0 }]} />
                 <Text style={[styles.iniziale, g.oggi && styles.inizialeOggi]}>{g.iniziale}</Text>
@@ -188,6 +191,7 @@ function QuestaSettimana(props: {
           ))}
           {perTipo.length > 0 && <Text style={styles.trackerPerTipo}>{perTipo.join(' · ')}</Text>}
         </View>
+        </ScrollView>
       )}
     </View>
   );
@@ -209,7 +213,7 @@ function Sezione(props: {
     <View style={styles.sezione}>
       <View style={styles.testata}>
         <Freccia testo="‹" etichetta={`${props.nome} precedente`} onPress={props.precedente} />
-        <Titolo>{props.titolo}</Titolo>
+        <Titolo style={{ flex: 1, minWidth: 0, textAlign: 'center' }}>{props.titolo}</Titolo>
         {props.successiva ? <Freccia testo="›" etichetta={`${props.nome} successivo`} onPress={props.successiva} /> : <View style={styles.freccia} />}
       </View>
 
@@ -307,12 +311,12 @@ function GiornoPassato({ periodo, adesso, registrato }: { periodo: Periodo; ades
 const styles = StyleSheet.create({
   spazio: { height: 12 },
   sezione: { marginTop: 20, marginBottom: 12 },
-  testata: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 20 },
-  freccia: { width: 28, alignItems: 'center' },
+  testata: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8, marginBottom: 20 },
+  freccia: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   frecciaTesto: { fontFamily: font.serif, fontSize: 28 },
   riga: { marginBottom: 16 },
   rigaTesto: { flexDirection: 'row', justifyContent: 'space-between', marginBottom: 6 },
-  nome: { fontFamily: font.serif, fontSize: 16 },
+  nome: { fontFamily: font.serif, fontSize: 16, flex: 1, flexShrink: 1 },
   valore: { fontFamily: font.sans, fontSize: 13 },
   binario: { height: 4, borderRadius: 4, overflow: 'hidden' },
   barra: { height: 4, borderRadius: 4 },
@@ -322,14 +326,14 @@ const styles = StyleSheet.create({
   giorni: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 12 },
   giorno: { borderWidth: 1, borderRadius: 999, paddingVertical: 6, paddingHorizontal: 12 },
   giornoTesto: { fontFamily: font.sansMedio, fontSize: 12 },
-  trackerTitolo: { color: o.inchiostro, fontFamily: o.titolo, fontSize: 22, letterSpacing: -0.4 },
+  trackerTitolo: { color: o.inchiostro, fontFamily: o.titolo, fontSize: 22, letterSpacing: -0.4, flex: 1, textAlign: 'center' },
   trackerVuota: { color: o.attenuato, fontFamily: o.font, fontSize: 15, lineHeight: 24, marginBottom: 16 },
   tracker: { gap: 14 },
   trackerRiga: { flexDirection: 'row', alignItems: 'center' },
   trackerNome: { width: 104 },
   trackerEtichetta: { color: o.inchiostro, fontFamily: o.font, fontSize: 15 },
   trackerMinuti: { color: o.attenuato, fontFamily: o.font, fontSize: 13, fontVariant: ['tabular-nums'] },
-  trackerCella: { flex: 1, alignItems: 'center' },
+  trackerCella: { flex: 1, minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   puntoOggi: { width: 5, height: 5, borderRadius: 3, backgroundColor: o.inchiostro, marginBottom: 4 },
   iniziale: { color: o.attenuato, fontFamily: o.font, fontSize: 13 },
   inizialeOggi: { color: o.inchiostro, fontFamily: o.titolo },

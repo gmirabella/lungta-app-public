@@ -2,6 +2,11 @@ import { useState } from 'react';
 import { fireEvent, render, screen } from '@testing-library/react-native';
 import { FrequencySetter } from '@/ui/FrequencySetter';
 import type { Etichetta } from '@/lib/consiglio';
+import { etichetteApprovate } from '../lib/consiglio';
+import { VOCI_KB } from '../lib/consiglioDelGiorno';
+
+const mockSuperficie = jest.fn(() => null);
+jest.mock('expo-gl', () => ({ GLView: () => mockSuperficie() }), { virtual: true });
 
 const stati = [{ id: 'calma', nome: 'Calma' }, { id: 'agitazione', nome: 'Agitazione' }];
 const zone = [{ id: 'petto', nome: 'Petto' }, { id: 'testa', nome: 'Testa' }];
@@ -63,6 +68,8 @@ it('mostra solo le scelte sotto il titolo, senza un campo illustrato separato', 
   expect(screen.queryByTestId('sintonia-compatta', { includeHiddenElements: true })).toBeNull();
   expect(screen.queryByText('Lo scorrimento esplora, il tocco sceglie.')).toBeNull();
   expect(screen.getByRole('button', { name: 'Calma' })).toBeOnTheScreen();
+  expect(screen.getByRole('button', { name: 'Petto' })).toBeOnTheScreen();
+  expect(mockSuperficie).not.toHaveBeenCalled();
 });
 
 it('non inventa opzioni quando una famiglia di etichette non è disponibile', async () => {
@@ -78,4 +85,13 @@ it('mantiene selezionabili anche le nuove sensazioni del catalogo', async () => 
   await render(<FrequencySetter stati={emozioni} zone={[]} scelte={{ stati: emozioni, zone: [] }} onAlterna={jest.fn()} onConferma={jest.fn()} />);
   expect(screen.getByRole('button', { name: 'Conferma la sintonia' })).toBeEnabled();
   for (const e of emozioni) expect(screen.getByRole('button', { name: e.nome })).toBeSelected();
+});
+
+// Il catalogo resta identico anche senza la visualizzazione 3D.
+it('mantiene le tredici emozioni del catalogo', async () => {
+  const stati = etichetteApprovate(VOCI_KB).stati;
+  await render(<FrequencySetter stati={stati} zone={[]} scelte={{ stati: [], zone: [] }} onAlterna={jest.fn()} onConferma={jest.fn()} />);
+  for (const nome of ['Felicità', 'Stanchezza', 'Tristezza']) expect(screen.getByRole('button', { name: nome })).toBeOnTheScreen();
+  for (const nome of ['Dubbio', 'Orgoglio']) expect(screen.queryByRole('button', { name: nome })).toBeNull();
+  expect(stati).toHaveLength(13);
 });

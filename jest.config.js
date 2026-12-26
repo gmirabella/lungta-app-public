@@ -10,10 +10,9 @@ module.exports = {
   testPathIgnorePatterns: ['/node_modules/', '<rootDir>/.claude/', '<rootDir>/worker/'],
   modulePathIgnorePatterns: ['<rootDir>/.claude/'],
   // @noble è distribuito solo come ESM: va trasformato come i pacchetti Expo.
-  transformIgnorePatterns: transformIgnorePatterns.map(p => p.replace('(?!(.pnpm|', '(?!(.pnpm|@noble|three|')),
+  transformIgnorePatterns: transformIgnorePatterns.map(p => p.replace('(?!(.pnpm|', '(?!(.pnpm|@noble|')),
   setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
   moduleNameMapper: {
-    '^three$': '<rootDir>/node_modules/three/build/three.module.js',
     '^@/(.*)$': '<rootDir>/src/$1'
   }
 };

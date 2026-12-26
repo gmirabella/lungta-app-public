@@ -217,7 +217,7 @@ Spline opened a separate phase of experiments with depth, matte material, spring
 
 *Actual Spline scene captures. Left: the particle-flow study. Right: the neutral state of the later sphere. These are editor renders.*
 
-The particle flow and emotion-form studies are documented by the approved captures above. The experiments led to a native GL implementation, and a subsequent preview-readiness pass simplified the interface again by removing the visualisation. The emotion selections and their local history stayed. These different development snapshots are documented rather than presented as one finished feature.
+The particle flow and emotion-form studies are documented by the approved captures above. The experiments led to a native GL implementation, then the interface was simplified again. The current app keeps the emotion and body-zone buttons and their local history; the sphere, GL renderer and Three.js dependency have been removed. The captures document the experiments, rather than a feature still present in the app.
 
 ## Building with a team of agents
 
@@ -297,6 +297,12 @@ the duration chooser uses less vertical space, and the timer's Pause/Finish cont
 stay below the scroll area. Archive family headers are smaller, and the tab bar
 reserves less height while accounting for enlarged system text. Content remains
 scrollable; larger fonts are not disabled to force a screen to fit.
+
+The weekly tracker scrolls horizontally when seven usable day columns cannot fit.
+Day cells and navigation arrows keep at least 44 logical pixels of touch area.
+Settings duration controls stack below their labels on compact windows. Form fields
+stay inside the page instead of switching to Android's fullscreen text editor, and
+long button labels wrap within the available width.
 
 **Search without a network connection:** open **Archivio**, type a name or topic,
 then press **Enter** to open the first result. On compact windows the search field
