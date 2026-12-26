@@ -1,4 +1,5 @@
-import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
+import { ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Galassia } from './Galassia';
 import { PulsanteSintonia } from './PulsanteSintonia';
 import { organica as o } from './organica/tokens';

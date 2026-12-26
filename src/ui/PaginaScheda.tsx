@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { ReactNode, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import Animated, { FadeIn, LinearTransition, ReduceMotion } from 'react-native-reanimated';
 import type { Scheda } from '@/lib/archivio';
 import { linkWeb } from '@/lib/pratichePersonali';

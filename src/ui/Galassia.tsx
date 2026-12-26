@@ -10,7 +10,7 @@ import type { OpzioniGalassia } from './sintonia/motoreGalassia';
 interface Misure { larghezza: number; altezza: number }
 interface StatoGalassia extends OpzioniGalassia { stati: string[]; attiva: boolean }
 
-export function Galassia({ stati, pausa = false }: { stati: string[]; pausa?: boolean }) {
+export function Galassia({ stati, pausa = false, altezza }: { stati: string[]; pausa?: boolean; altezza?: number }) {
   const ridottoIniziale = useReducedMotion();
   const [ridotto, setRidotto] = useState(ridottoIniziale);
   const [sospesa, setSospesa] = useState(AppState.currentState !== 'active');
@@ -77,7 +77,7 @@ export function Galassia({ stati, pausa = false }: { stati: string[]; pausa?: bo
   }, []);
 
   if (!disponibile) return null;
-  return <View pointerEvents="none" accessible={false} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={styles.riquadro}
+  return <View pointerEvents="none" accessible={false} accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={[styles.riquadro, altezza !== undefined && { height: altezza }]}
     onLayout={e => {
       misure.current = { larghezza: e.nativeEvent.layout.width, altezza: e.nativeEvent.layout.height };
       inizializza();

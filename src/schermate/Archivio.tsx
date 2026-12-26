@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { BackHandler, Linking, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
+import { useCallback, useEffect, useRef, useState, type ComponentRef } from 'react';
+import { BackHandler, Linking, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
 import { cercaSchede, famiglie, presetDaScheda, Scheda, schedaPerId, schedeDellaFamiglia } from '@/lib/archivio';
 import { creaPraticaPersonale, DatiPraticaPersonale, elencaPratichePersonali, NOMI_TIPO, TipoPratica } from '@/lib/pratichePersonali';
@@ -15,11 +16,15 @@ import { MOVIMENTO } from '@/ui/movimento/costanti';
 import { Livello, SchermoMovimento } from '@/ui/movimento/SchermoMovimento';
 import { Corpo, Titolo } from '@/ui/Testi';
 import { font, useTema } from '@/ui/tema';
+import { useSchermoCompatto } from '@/ui/useSchermoCompatto';
 
 // Due tocchi nello stesso millisecondo devono comunque dare segni diversi.
 let avvii = 0;
 export function Archivio() {
   const tema = useTema();
+  const { compatto } = useSchermoCompatto();
+  const campoRicerca = useRef<ComponentRef<typeof TextInput>>(null);
+  const [ricercaAFuoco, setRicercaAFuoco] = useState(false);
   const { width, fontScale } = useWindowDimensions();
   const [larghezzaGriglia, setLarghezzaGriglia] = useState(0);
   const spazioGriglia = larghezzaGriglia || Math.max(100, width - 52);
@@ -39,6 +44,9 @@ export function Archivio() {
   const [moduloPreset, setModuloPreset] = useState(false);
   const [errorePreset, setErrorePreset] = useState(false);
   const [erroreAvvio, setErroreAvvio] = useState(false);
+  useFocusEffect(useCallback(() => {
+    if (compatto && !famiglia && !nuovaPratica) campoRicerca.current?.focus();
+  }, [compatto, famiglia, nuovaPratica]));
   // Un link del consiglio (/archivio?scheda=<id>) apre direttamente la scheda, se è visibile.
   const { scheda: idScheda } = useLocalSearchParams<{ scheda?: string }>();
   const linkAperto = useRef<string | null>(null);
@@ -65,6 +73,7 @@ export function Archivio() {
     const trovata = schedaPerId(idScheda) ?? schedaPerId(idScheda, proprie);
     if (!trovata) return;
     linkAperto.current = idScheda;
+    daRicerca.current = false;
     setFamiglia(trovata.famiglia);
     apriScheda(trovata.scheda);
     // Tolto il parametro, lo stesso link toccato di nuovo da Oggi riapre la scheda.
@@ -121,8 +130,9 @@ export function Archivio() {
       setFamiglia(null);
       return true;
     }
+    if (ricerca) { setRicerca(''); return true; }
     return false;
-  }, [scheda, famiglia]);
+  }, [scheda, famiglia, ricerca]);
   useFocusEffect(useCallback(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', indietro);
     return () => sub.remove();
@@ -159,7 +169,7 @@ export function Archivio() {
     apriScheda(risultato.scheda);
   };
   return <SchermoMovimento key={studiesAperti ? (scheda?.id ?? 'ayurveda-studies') : 'archivio'}>
-    {famiglia && !scheda && famiglia !== 'altro' ? <Livello fattore={MOVIMENTO.parallasse.luna} cresce style={{ alignItems: 'center', paddingVertical: 8 }}><IconaFamiglia id={`famiglia-${famiglia}`} size={MOVIMENTO.archivio.icona} /></Livello> : null}
+    {famiglia && !scheda && famiglia !== 'altro' ? <Livello fattore={MOVIMENTO.parallasse.luna} cresce style={{ alignItems: 'center', paddingVertical: 8 }}><IconaFamiglia id={`famiglia-${famiglia}`} size={compatto ? 88 : MOVIMENTO.archivio.icona} /></Livello> : null}
     {famiglia ? <Pressable accessibilityRole="button" accessibilityLabel="Indietro" onPress={indietro} style={{
       paddingVertical: 12,
       alignSelf: 'flex-start'
@@ -168,22 +178,24 @@ export function Archivio() {
       height: 16
     }} /></>}
     {!famiglia ? <>
-      <View style={[styles.ricerca, { borderColor: tema.linea }]}>
-        <TextInput accessibilityLabel="Cerca nell’Archivio" placeholder="Cerca una pratica o un argomento"
+      <View style={[styles.ricerca, { borderColor: ricercaAFuoco ? tema.inchiostro : tema.linea }]}>
+        <TextInput ref={campoRicerca} accessibilityLabel="Cerca nell’Archivio" placeholder="Cerca una pratica o un argomento"
           placeholderTextColor={tema.attenuato} value={ricerca} onChangeText={setRicerca}
           style={[styles.campoRicerca, { color: tema.inchiostro }]} returnKeyType="search"
           autoCorrect={false} autoCapitalize="none" disableFullscreenUI submitBehavior="submit"
+          underlineColorAndroid="transparent" onFocus={() => setRicercaAFuoco(true)} onBlur={() => setRicercaAFuoco(false)}
           onSubmitEditing={() => { if (risultati[0]) apriRisultato(risultati[0]); }} />
         {ricerca ? <Pressable accessibilityRole="button" accessibilityLabel="Cancella ricerca"
           style={styles.cancella} onPress={() => setRicerca('')}><Corpo>×</Corpo></Pressable> : null}
       </View>
+      {compatto && !ricerca.trim() ? <Text style={{ color: tema.attenuato, fontFamily: font.sans, fontSize: 13, marginBottom: 8 }}>Scrivi per cercare · Invio apre il primo risultato · Tab sposta il focus</Text> : null}
       {ricerca.trim() ? <View>
         <Corpo attenuato>{risultati.length ? `${risultati.length} risultati · Invio apre il primo` : 'Nessuna scheda trovata. Prova con un altro nome o argomento.'}</Corpo>
         {risultati.map(r => riga(r.scheda.nome, () => apriRisultato(r), undefined, famiglie.find(f => f[0] === r.famiglia)?.[1], r.scheda.id))}
       </View> : <><View testID="griglia-famiglie" style={styles.griglia}
       onLayout={evento => setLarghezzaGriglia(evento.nativeEvent.layout.width)}>
       {famiglie.map(([id, nome]) => <Pressable key={id} accessibilityRole="button" accessibilityLabel={nome}
-        onPress={() => setFamiglia(id)} style={({ pressed }) => [styles.cella, { width: latoCella, opacity: pressed ? 0.6 : 1 }]}>
+        onPress={() => setFamiglia(id)} style={({ pressed }) => [styles.cella, compatto && { minHeight: 120, gap: 6 }, { width: latoCella, opacity: pressed ? 0.6 : 1 }]}>
         <View style={styles.iconaCella}><IconaFamiglia id={`famiglia-${id}`} size={76} grana={false} /></View>
         <Text style={[styles.nomeCella, { color: tema.inchiostro }]}>{nome}</Text>
       </Pressable>)}

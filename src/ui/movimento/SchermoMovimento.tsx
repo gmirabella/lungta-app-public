@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Grana } from '../Grana';
 import { useTema } from '../tema';
 import { scalaOverscroll, spostamentoParallasse } from './parallasse';
+import { useSchermoCompatto } from '../useSchermoCompatto';
 
 const Scorrimento = createContext<SharedValue<number> | null>(null);
 
@@ -16,6 +17,7 @@ export function useScorrimento(): SharedValue<number> {
 
 // Come Schermo, ma lo scorrimento è condiviso sul thread UI: i livelli si muovono senza re-render.
 export function SchermoMovimento({ children, testata }: { children: ReactNode; testata?: ReactNode }) {
+  const { compatto } = useSchermoCompatto();
   const tema = useTema();
   const insets = useSafeAreaInsets();
   const scrollY = useSharedValue(0);
@@ -28,11 +30,12 @@ export function SchermoMovimento({ children, testata }: { children: ReactNode; t
         <Animated.ScrollView
           onScroll={alloScorrere}
           scrollEventThrottle={16}
+          keyboardShouldPersistTaps="handled"
           style={styles.radice}
-          contentContainerStyle={{ flexGrow: 1, paddingTop: testata ? 0 : insets.top + 28, paddingBottom: insets.bottom + 32 }}
+          contentContainerStyle={{ flexGrow: 1, paddingTop: testata ? 0 : insets.top + (compatto ? 8 : 28), paddingBottom: insets.bottom + (compatto ? 16 : 32) }}
         >
           {testata}
-          <View style={styles.contenuto}>{children}</View>
+          <View style={[styles.contenuto, compatto && { paddingHorizontal: 18 }]}>{children}</View>
         </Animated.ScrollView>
         <View pointerEvents="none" style={StyleSheet.absoluteFill}>
           <Grana />

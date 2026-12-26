@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, Text } from 'react-native';
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
+import { StyleSheet, Text } from 'react-native';
 import { font, useTema } from './tema';
 
 export function Bottone({ testo, onPress, etichetta, attivo }: { testo: string; onPress: () => void; etichetta?: string; attivo?: boolean }) {

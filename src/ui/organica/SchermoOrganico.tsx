@@ -1,13 +1,16 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { ReactNode, useEffect } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import Animated, { useAnimatedScrollHandler, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Line } from 'react-native-svg';
 import { Fondale, useMondo } from './Mondo';
 import { organica as o } from './tokens';
+import { useSchermoCompatto } from '../useSchermoCompatto';
 
-export function SchermoOrganico({ children, pagina, timer = false, azioneDestra }: { children: ReactNode; pagina: 'Oggi' | 'Pratica'; timer?: boolean; azioneDestra?: ReactNode }) {
+export function SchermoOrganico({ children, pagina, timer = false, azioneDestra, piede }: { children: ReactNode; pagina: 'Oggi' | 'Pratica'; timer?: boolean; azioneDestra?: ReactNode; piede?: ReactNode }) {
   const insets = useSafeAreaInsets();
+  const { compatto, margine } = useSchermoCompatto();
   const mondo = useMondo();
   const locale = useSharedValue(0);
   const scroll = mondo?.scroll ?? locale;
@@ -16,10 +19,11 @@ export function SchermoOrganico({ children, pagina, timer = false, azioneDestra 
   const onScroll = useAnimatedScrollHandler(e => { scroll.set(e.contentOffset.y); });
   return <View style={styles.radice}>
     {!mondo && <Fondale scena={timer ? 'quiete' : pagina === 'Oggi' ? 'oggi' : 'pratica'} scroll={scroll} />}
-    <Animated.ScrollView key={timer ? 'timer' : 'scelta'} onScroll={onScroll} scrollEventThrottle={16} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false} contentContainerStyle={[styles.contenuto, { paddingTop: insets.top + 22, paddingBottom: timer ? insets.bottom + 40 : 28 }]}>
+    <Animated.ScrollView testID="contenuto-organico" key={timer ? 'timer' : 'scelta'} onScroll={onScroll} scrollEventThrottle={16} keyboardShouldPersistTaps="handled" showsVerticalScrollIndicator={false} contentContainerStyle={[styles.contenuto, { paddingHorizontal: margine, paddingTop: insets.top + (compatto ? 8 : 22), paddingBottom: piede ? 12 : timer ? insets.bottom + 40 : 28 }]}>
       <View style={styles.marca}><Text style={styles.nome}>Lung-ta</Text><View style={styles.destra}><Text style={styles.pagina}>{pagina}</Text>{azioneDestra}</View></View>
       {children}
     </Animated.ScrollView>
+    {piede ? <View testID="comandi-fissi" style={{ paddingHorizontal: margine, paddingTop: 8, paddingBottom: insets.bottom + 8 }}>{piede}</View> : null}
   </View>;
 }
 export function AccessoImpostazioni({ onPress }: { onPress: () => void }) {

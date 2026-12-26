@@ -1,4 +1,5 @@
-import { Pressable, StyleSheet, Text, ViewStyle } from 'react-native';
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
+import { StyleSheet, Text, ViewStyle } from 'react-native';
 import { organica as o } from './tokens';
 
 export function Azione({ testo, onPress, style }: { testo: string; onPress: () => void; style?: ViewStyle }) {

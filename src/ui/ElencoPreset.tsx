@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useEffect, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { elencaPreset, Preset, semeSeVuota } from '@/lib/preset';
 import { IconaFamiglia } from './IconaFamiglia';
 import { NOMI_FAMIGLIA, ORDINE_FAMIGLIE } from './famiglie';

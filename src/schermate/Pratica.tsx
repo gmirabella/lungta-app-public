@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { aggiornaPreset, cancellaPreset, creaPreset, DatiPreset, elencaPreset, Preset } from '@/lib/preset';
 import { annotaSessione, registraEmozioniFinali, salvaSessione } from '@/lib/sessioni';
 import { leggiOsservazioneSintonia } from '@/lib/sintonia';
@@ -25,6 +26,7 @@ import { cambioDaYoutube, idYoutube, sceltaAutoguarigione, testoErroreVideo } fr
 import { PlayerYoutube } from '@/ui/PlayerYoutube';
 import { FrequencySetter } from '@/ui/FrequencySetter';
 import { Galassia } from '@/ui/Galassia';
+import { useSchermoCompatto } from '@/ui/useSchermoCompatto';
 
 const PROPOSTE_MIN = [10, 15, 30];
 const EMOZIONI = etichetteApprovate(VOCI_KB).stati;
@@ -41,6 +43,7 @@ function orologio(sec: number): string {
 const minutiDi = (p?: Preset) => (p?.durataSec ? Math.max(1, Math.round(p.durataSec / 60)) : 15);
 
 export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeExpo }: { ora?: () => number; alTermine?: () => void; preset?: Preset; suono?: DipendenzeSuono }) {
+  const { compatto } = useSchermoCompatto();
   const tema = useTema();
   const [scelto, setScelto] = useState<Preset | undefined>(preset);
   const [minuti, setMinuti] = useState(minutiDi(preset));
@@ -227,11 +230,16 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
     if (idSessione) void annotaSessione(idSessione, { nota: nota.trim() || undefined }).catch(() => setErrorePratica('Non riesco a salvare la nota.'));
   }
 
+  const controlliTimer = fase === 'in_corso' && timer ? <View style={[styles.controlli, !video && { paddingTop: 30 }, compatto && { paddingTop: 0, marginTop: 0, flexWrap: 'wrap', gap: 16 }]}>
+    <Azione testo={inPausa ? 'Ripresa' : 'Pausa'} style={{ minWidth: 132 }} onPress={alternaPausa} />
+    <Pressable accessibilityRole="button" onPress={() => termina(timer)} style={styles.fine}><Text style={styles.fineTesto}>Fine</Text></Pressable>
+  </View> : null;
+
   return (
-    <SchermoOrganico pagina="Pratica" timer={fase !== 'scelta'}>
+    <SchermoOrganico pagina="Pratica" timer={fase !== 'scelta'} piede={compatto ? controlliTimer : undefined}>
 
       {fase === 'scelta' && (
-        <View style={styles.scelta}>
+        <View style={[styles.scelta, compatto && { paddingTop: 8 }]}>
           <Text accessibilityRole="header" style={styles.titolo}>Il tuo tempo.</Text>
           <Text style={styles.etichetta} accessibilityLabel={scelto ? `preset scelto: ${scelto.nome}` : undefined}>{scelto?.nome ?? 'Timer libero'}</Text>
           {autoguarigione.corta && autoguarigione.lunga && (
@@ -243,13 +251,13 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
               ))}
             </View>
           )}
-          <View style={styles.durata}>
+          <View style={[styles.durata, compatto && { marginTop: 12, minHeight: 88 }]}>
             <Pressable accessibilityRole="button" accessibilityLabel="un minuto in meno" hitSlop={4} onPress={() => setMinuti(m => Math.max(1, m - 1))} style={styles.passo}><Text style={styles.segno}>−</Text></Pressable>
-            <Text accessibilityLabel={`${minuti} minuti`} accessibilityLiveRegion="polite" style={styles.numero}>{minuti}</Text>
+            <Text accessibilityLabel={`${minuti} minuti`} accessibilityLiveRegion="polite" style={[styles.numero, compatto && { fontSize: 80, lineHeight: 88, letterSpacing: -4 }]}>{minuti}</Text>
             <Pressable accessibilityRole="button" accessibilityLabel="un minuto in più" hitSlop={4} onPress={() => setMinuti(m => Math.min(180, m + 1))} style={styles.passo}><Text style={styles.segno}>+</Text></Pressable>
           </View>
           <Text style={styles.unita}>minuti</Text>
-          <View style={styles.proposte}>
+          <View style={[styles.proposte, compatto && { marginVertical: 12 }]}>
             {PROPOSTE_MIN.map(m => <Pressable key={m} accessibilityRole="button" accessibilityLabel={`${m} min`} accessibilityState={{ selected: m === minuti }} onPress={() => setMinuti(m)} style={[styles.proposta, m === minuti && styles.propostaAttiva]}><Text style={[styles.minuti, m === minuti && styles.minutiAttivi]}>{m}</Text></Pressable>)}
           </View>
           <Azione testo="Inizio" onPress={inizia} />
@@ -279,11 +287,11 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
       )}
 
       {fase === 'in_corso' && timer && (
-        <View style={styles.timer}>
+        <View style={[styles.timer, compatto && { minHeight: 0, paddingTop: 8, paddingBottom: 8 }]}>
           <Pressable accessibilityRole="button" accessibilityLabel="Torna alla pratica" onPress={() => termina(timer)} style={styles.indietro}><Text style={styles.fineTesto}>‹ Pratica</Text></Pressable>
           <Text selectable style={sequenza.length ? styles.titoloTimer : styles.mantra}>{sequenza.length ? 'Un movimento alla volta.' : '“Se è per me, mostrami i segni.\nSe non lo è, togli il desiderio dal mio cuore.”'}</Text>
-          {!video && <View testID="sfera-pratica" style={{ alignSelf: 'stretch', paddingTop: 18 }}><Galassia stati={emozioniIniziali.current.map(e => e.id)} pausa={inPausa} /></View>}
-          <Text accessibilityRole="timer" accessibilityLabel={`Tempo restante, ${tempoRestante}`} style={[styles.orologio, !video ? { marginTop: 18 } : sequenza.length > 0 ? { marginTop: 48 } : null]}>{tempoRestante}</Text>
+          {!video && <View testID="sfera-pratica" style={{ alignSelf: 'stretch', paddingTop: compatto ? 8 : 18 }}><Galassia stati={emozioniIniziali.current.map(e => e.id)} pausa={inPausa} altezza={compatto ? 112 : undefined} /></View>}
+          <Text accessibilityRole="timer" accessibilityLabel={`Tempo restante, ${tempoRestante}`} style={[styles.orologio, !video ? { marginTop: 18 } : sequenza.length > 0 ? { marginTop: 48 } : null, compatto && { fontSize: 60, lineHeight: 68, marginTop: 12 }]}>{tempoRestante}</Text>
           <Text style={styles.notaTimer}>{inPausa ? 'In pausa' : scelto?.nome ?? 'Meditazione'}</Text>
           {passo && <View style={{ alignSelf: 'stretch', gap: 12, paddingTop: 30 }}>
             <Text accessibilityLiveRegion="polite" accessibilityLabel={`Esercizio ${passo.indice + 1} di ${sequenza.length}: ${passo.nome}`} style={styles.titoloTimer}>{passo.nome}</Text>
@@ -293,7 +301,7 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
           {video && videoRifiutato && <Text style={styles.notaTimer}>{testoErroreVideo(videoRifiutato.codice)}</Text>}
           {videoInSessione && <View style={{ alignSelf: 'stretch', paddingTop: 24 }}>
             <PlayerYoutube
-              height={Math.round((width * 9) / 16)}
+              height={Math.round(((width - (compatto ? 36 : 52)) * 9) / 16)}
               videoId={videoInSessione}
               play={!inPausa}
               onChangeState={stato => {
@@ -307,16 +315,13 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
             <CollegamentoPratica titolo={titoloLink} url={collegamento} />
             <Corpo attenuato>Il timer continua mentre usi il contenuto esterno.</Corpo>
           </View>}
-          <View style={[styles.controlli, !video && { paddingTop: 30 }]}>
-            <Azione testo={inPausa ? 'Ripresa' : 'Pausa'} style={{ minWidth: 132 }} onPress={alternaPausa} />
-            <Pressable accessibilityRole="button" onPress={() => termina(timer)} style={styles.fine}><Text style={styles.fineTesto}>Fine</Text></Pressable>
-          </View>
+          {!compatto && controlliTimer}
         </View>
       )}
 
       {fase === 'dopo' && timer && (
         <>
-          <Text style={[styles.orologio, { color: tema.inchiostro }]}>{orologio(effettivoSec(timer, timer.fine ?? istante))}</Text>
+          <Text style={[styles.orologio, { color: tema.inchiostro }, compatto && { marginTop: 20, fontSize: 60, lineHeight: 68 }]}>{orologio(effettivoSec(timer, timer.fine ?? istante))}</Text>
           <View style={styles.spazio} />
           {idSessione ? (
             <>

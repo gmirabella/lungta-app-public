@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { calcolaTithi } from '@/lib/astronomia';
 import { giornoLunareDelMattino } from '@/lib/calendario';
@@ -25,8 +26,10 @@ import { Scena } from '@/ui/Scena';
 import { AccessoImpostazioni, SchermoOrganico } from '@/ui/organica/SchermoOrganico';
 import { organica as o } from '@/ui/organica/tokens';
 import { Saluto } from '@/ui/Saluto';
+import { useSchermoCompatto } from '@/ui/useSchermoCompatto';
 
 export function Oggi({ adesso }: { adesso: Date }) {
+  const { compatto, testataAffiancata } = useSchermoCompatto();
   // Il giorno lunare si legge al mattino, come nel calendario; la luna disegnata segue la fase reale di adesso.
   const giorno = useMemo(() => ({ ...giornoLunareDelMattino(adesso), elongazione: calcolaTithi(adesso).elongazione }), [adesso]);
   const chiave = chiaveGiorno(adesso);
@@ -137,10 +140,10 @@ export function Oggi({ adesso }: { adesso: Date }) {
 
   return (
     <SchermoOrganico pagina="Oggi" azioneDestra={<AccessoImpostazioni onPress={() => router.push('/impostazioni')} />}>
-      <View style={styles.lunare}>
-        <View style={styles.luna}><Scena elongazione={giorno.elongazione} lato={142} /></View>
-        <View accessible accessibilityLabel={`${giorno.giornoLunare}° giorno lunare, luna ${giorno.fase}`} style={styles.giorno}>
-          <Text style={styles.titolo}><Text>{String(giorno.giornoLunare)}</Text>{'° giorno\nlunare'}</Text>
+      <View style={[styles.lunare, compatto && { minHeight: 0, paddingVertical: 16 }, testataAffiancata && { flexDirection: 'row', justifyContent: 'center', gap: 18 }]}>
+        <View style={compatto ? undefined : styles.luna}><Scena elongazione={giorno.elongazione} lato={compatto ? 96 : 142} /></View>
+        <View accessible accessibilityLabel={`${giorno.giornoLunare}° giorno lunare, luna ${giorno.fase}`} style={[styles.giorno, compatto && { paddingTop: testataAffiancata ? 0 : 12, flexShrink: 1 }]}>
+          <Text style={[styles.titolo, compatto && { fontSize: 28, lineHeight: 32 }]}><Text>{String(giorno.giornoLunare)}</Text>{'° giorno\nlunare'}</Text>
           <Text style={styles.fase}>{`luna ${giorno.fase}`}</Text>
         </View>
       </View>

@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { ReactNode, useState } from 'react';
-import { Pressable, StyleSheet, Text, TextLayoutEvent, TextStyle, View } from 'react-native';
+import { StyleSheet, Text, TextLayoutEvent, TextStyle, View } from 'react-native';
 import { organica as o } from './organica/tokens';
 
 const RIGHE_VISIBILI = 4;

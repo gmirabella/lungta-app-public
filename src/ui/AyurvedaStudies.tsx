@@ -1,5 +1,6 @@
+import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { Pressable, StyleSheet, Text, View } from 'react-native';
+import { StyleSheet, Text, View } from 'react-native';
 import { FONTI_STUDIES, guidaAyurveda, MOMENTI_AYURVEDA, momentoAyurveda, NOMI_DOSHA, type MomentoAyurveda } from '@/lib/ayurvedaStudies';
 import { ultimiSquilibri } from '@/lib/checkIn';
 import { etichetteApprovate, type Etichetta } from '@/lib/consiglio';
