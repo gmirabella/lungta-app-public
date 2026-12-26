@@ -281,6 +281,42 @@ Image origins and capture limitations are recorded in [the showcase notes](docs/
 
 </details>
 
+## Compact screens and physical keyboards
+
+Lung-ta also supports short, nearly square Android screens, including the
+[Unihertz Titan 2 Elite](https://www.unihertz.com/products/titan-2-elite)
+(1080 × 1200 physical pixels). Layout decisions use the available **logical** window,
+safe-area insets and system font scale, rather than a device name or a fixed pixel density.
+The compact layout applies below 600 available logical pixels in height or at an
+available height-to-width ratio of 1.35 or less; taller portrait phones retain their
+existing layout.
+
+The blue, grain, fonts, moon rendering and illustrated backgrounds are unchanged.
+On compact screens, the moon and lunar day share a row when text scaling allows it,
+the duration chooser uses less vertical space, and the timer's Pause/Finish controls
+stay below the scroll area. Archive family headers are smaller, and the tab bar
+reserves less height while accounting for enlarged system text. Content remains
+scrollable; larger fonts are not disabled to force a screen to fit.
+
+**Search without a network connection:** open **Archivio**, type a name or topic,
+then press **Enter** to open the first result. On compact windows the search field
+receives focus when entering or returning to the Archive root. Search ignores accents
+and case, matches all query words across names and content, includes locally saved
+practices, and preserves the existing visibility restrictions. Going back from a result
+restores the query; Android Back clears an active query before leaving the root.
+
+Use **Tab / Shift+Tab** to move between focusable controls and **Enter** to activate
+the focused control. Android also supplies directional focus navigation where the
+current control permits it. A cream outline identifies focused buttons without changing
+their selected state. Text entry and submission use native `TextInput` events;
+there are no global letter shortcuts, and no dependency on Android hardware keys
+being reported through `onKeyPress`.
+
+Automated checks cover offline search, opening and returning from results, compact timer
+controls, and visible focus. The Android JavaScript bundle is checked separately from
+on-device input and visual testing. A physical Titan remains the final check for its
+keyboard firmware, chosen display density, font size and system keyboard settings.
+
 ## Credits and reuse
 
 Product direction, curation and final visual decisions were human-led. The Midnight Gospel and Headspace are named as visual references; this independent project is unaffiliated with them. AI collaboration and prototyping tools are described above.

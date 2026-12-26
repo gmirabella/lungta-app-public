@@ -46,17 +46,27 @@ export function schedaPerId(id: string, voci = kb.voci as unknown as Scheda[]): 
 }
 
 const normalizza = (testo: string) => testo.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('it');
+const valoriTestuali = (valore: unknown): string => {
+  if (typeof valore === 'string') return valore;
+  if (Array.isArray(valore)) return valore.map(valoriTestuali).join(' ');
+  if (valore && typeof valore === 'object') return Object.values(valore).map(valoriTestuali).join(' ');
+  return '';
+};
 
 // Stessa visibilità dell'Archivio; ricerca locale anche nelle istruzioni, senza AI o rete.
 export function cercaSchede(query: string, proprie: Scheda[] = []): { scheda: Scheda; famiglia: string }[] {
   const parole = normalizza(query).match(/[\p{L}\p{N}]+/gu) ?? [];
   if (!parole.length) return [];
-  const testo = (v: Scheda) => normalizza(JSON.stringify({
-    nome: v.nome, famiglia: famiglia(v), tipo: v.tipo, tradizione: v.tradizione,
-    istruzioni: v.istruzioni, testo: v.testo, note: v.note, passi: v.passi
-  }));
+  const testo = (v: Scheda) => normalizza(valoriTestuali([
+    v.nome, famiglie.find(f => f[0] === famiglia(v))?.[1], v.tipo, v.tradizione,
+    v.istruzioni, v.testo, v.note, v.passi
+  ]));
   return [...kb.voci as unknown as Scheda[], ...proprie]
-    .filter(v => consultabile(v) && parole.every(p => testo(v).includes(p)))
+    .filter(v => {
+      if (!consultabile(v)) return false;
+      const contenuto = testo(v);
+      return parole.every(p => contenuto.includes(p));
+    })
     .sort((a, b) => {
       const nelNome = (v: Scheda) => parole.every(p => normalizza(v.nome).includes(p)) ? 0 : 1;
       return nelNome(a) - nelNome(b) || a.nome.localeCompare(b.nome, 'it');
