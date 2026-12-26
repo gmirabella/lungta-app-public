@@ -1,12 +1,14 @@
 import { PulsanteTastiera as Pressable } from '@/ui/PulsanteTastiera';
 import { CampoTesto as TextInput } from '@/ui/CampoTesto';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useRouter } from 'expo-router';
 import { StyleSheet, Switch, Text, View } from 'react-native';
 import { correggiUltimoInizioCiclo, ErroreDataCiclo, segnaInizioCiclo, ultimoInizioCiclo } from '@/lib/ciclo';
 import { chiaveGiorno } from '@/lib/data';
 import { Impostazioni as Valori, leggiImpostazioni, salvaImpostazioni, TRADIZIONI, Tradizione } from '@/lib/impostazioni';
 import { Luogo, luogoCorrente, salvaLuogo, validaLuogo } from '@/lib/luogo';
 import { Schermo } from '@/ui/Schermo';
+import { Bottone } from '@/ui/Bottone';
 import { SezioneBackup } from '@/ui/SezioneBackup';
 import { Corpo, Etichetta, Titolo } from '@/ui/Testi';
 import { font, Tema, useTema } from '@/ui/tema';
@@ -60,6 +62,7 @@ function Durata({ nome, giorni, onCambia, tema }: { nome: string; giorni: number
 }
 
 export function Impostazioni({ oggi }: { oggi: Date }) {
+  const router = useRouter();
   const tema = useTema();
   const chiave = chiaveGiorno(oggi);
   const [valori, setValori] = useState<Valori | null>(null);
@@ -239,6 +242,9 @@ export function Impostazioni({ oggi }: { oggi: Date }) {
           })
         }
       />
+      <View style={styles.sezione}>
+        <Bottone testo="Come l’ho fatto" onPress={() => router.push('/come-l-ho-fatto')} />
+      </View>
     </Schermo>
   );
 }

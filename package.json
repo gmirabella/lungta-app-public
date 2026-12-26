@@ -8,7 +8,8 @@
     "ios": "expo start --ios",
     "test": "jest",
     "lint": "eslint .",
-    "kb": "tsx scripts/kb/build.ts"
+    "kb": "tsx scripts/kb/build.ts",
+    "docs:build": "tsx scripts/docs/build.ts"
   },
   "dependencies": {
     "@expo-google-fonts/inter": "^0.4.2",
@@ -52,6 +53,7 @@
     "eslint": "^8.57.0",
     "jest": "~30.5.2",
     "jest-expo": "^58.0.13",
+    "marked": "^18.4.4",
     "test-renderer": "^1.3.1",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
