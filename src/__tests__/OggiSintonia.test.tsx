@@ -50,7 +50,7 @@ describe('confini della conferma nella Home', () => {
   it('un doppio tocco produce una sola richiesta e la bozza cambiata nel frattempo resta bozza', async () => {
     const { personali, rispondi } = reteSospesa();
     await render(<Oggi adesso={new Date('2026-11-01T09:00:00')} />);
-    await screen.findByText(/Le proposte arrivano dopo la conferma/);
+    await screen.findByText(/Conferma per vedere i consigli/);
     await fireEvent.press(screen.getByRole('button', { name: 'Stato A' }));
     const prima = fireEvent.press(screen.getByRole('button', { name: 'Conferma la sintonia' }));
     await turni();
@@ -70,14 +70,14 @@ describe('confini della conferma nella Home', () => {
   it('una risposta arrivata nella nuova giornata non compare nel giorno nuovo e la conferma resta disponibile', async () => {
     const { personali, rispondi } = reteSospesa();
     const vista = await render(<Oggi adesso={new Date('2026-11-01T23:59:00')} />);
-    await screen.findByText(/Le proposte arrivano dopo la conferma/);
+    await screen.findByText(/Conferma per vedere i consigli/);
     const conferma = fireEvent.press(screen.getByRole('button', { name: 'Conferma la sintonia' }));
     await turni();
     expect(personali()).toHaveLength(1);
     await vista.rerender(<Oggi adesso={new Date('2026-11-02T00:01:00')} />);
     await act(async () => { rispondi(); await conferma; });
     await fireEvent.press(await screen.findByRole('tab', { name: 'Mente' }));
-    expect(await screen.findByText(/Le proposte arrivano dopo la conferma/)).toBeOnTheScreen();
+    expect(await screen.findByText(/Conferma per vedere i consigli/)).toBeOnTheScreen();
     expect(screen.queryByText('Una proposta di prova.')).toBeNull();
     expect(screen.queryByRole('alert')).toBeNull();
     await waitFor(() => expect(screen.getByRole('button', { name: 'Conferma la sintonia' })).toBeEnabled());
@@ -111,7 +111,7 @@ it('attende la conferma anche senza selezioni e alla riapertura ritrova il consi
 it('una rilettura lenta non sovrascrive una nuova conferma completata', async () => {
  const {attese,rispondi} = reteSospesa();
  const vista = await render(<Oggi adesso={new Date('2026-11-01T09:00:00')} />);
- await screen.findByText(/Le proposte arrivano dopo la conferma/);
+ await screen.findByText(/Conferma per vedere i consigli/);
  await fireEvent.press(screen.getByRole('button', {name:'Stato A'}));
  const prima=fireEvent.press(screen.getByRole('button',{name:'Conferma la sintonia'}));
  await turni();

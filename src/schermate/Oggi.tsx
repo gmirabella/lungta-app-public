@@ -150,7 +150,7 @@ export function Oggi({ adesso }: { adesso: Date }) {
       <View style={styles.lettura}>
         <Text accessibilityRole="header" style={styles.titoloSezione}>Oggi</Text>
         {lettura ? <LetturaOggi key={`${chiave}:${lettura.testo}:${lettura.sintesi ?? ''}`} lettura={lettura} />
-          : <Text style={styles.testoLettura}>La lettura della giornata…</Text>}
+          : <Text style={styles.testoLettura}>Caricamento…</Text>}
       </View>
       <FrequencySetter stati={etichette.stati} zone={etichette.zone} scelte={scelte} onAlterna={alterna} onConferma={conferma}
         pendente={pendente || !caricata} modificata={modificata} confermata={!!salvata} />
@@ -163,10 +163,10 @@ export function Oggi({ adesso }: { adesso: Date }) {
         </Pressable>)}</View>
         {modificata && <Text style={styles.nota}>Riferito alla sintonia precedente</Text>}
         {errore && <Text accessibilityRole="alert" style={styles.errore}>{errore}</Text>}
-        {!caricata ? <Text style={styles.nota}>Ritrovo la tua sintonia…</Text> : !salvata ? <Text style={styles.testoConsiglio}>Le proposte arrivano dopo la conferma della sintonia. Le selezioni sono facoltative.</Text> : proposta ? <>
+        {!caricata ? <Text style={styles.nota}>Caricamento…</Text> : !salvata ? <Text style={styles.testoConsiglio}>Conferma per vedere i consigli.</Text> : proposta ? <>
           <TestoEspandibile key={proposta.testo} testo={proposta.testo} style={styles.testoConsiglio}>{testoConsiglio}</TestoEspandibile>
           {pratica && <Pressable accessibilityRole="link" onPress={() => router.push({ pathname: '/archivio', params: { scheda: pratica.id } })} style={styles.apriPratica}><Text style={styles.apriTesto}>{pratica.nome}</Text><Text style={styles.nota}>Apri la pratica</Text></Pressable>}
-        </> : <Text style={styles.testoConsiglio}>Per questo ambito non ci sono proposte disponibili. Puoi scegliere un altro ambito o modificare la sintonia.</Text>}
+        </> : <Text style={styles.testoConsiglio}>Nessuna proposta disponibile.</Text>}
       </View>
       {semina ? <SchedaSemina apertura={semina.apertura} /> : null}
       {finestraSguardo ? <SchedaSguardo adesso={adesso} /> : null}

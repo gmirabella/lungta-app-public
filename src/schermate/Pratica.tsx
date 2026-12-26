@@ -260,10 +260,9 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
             {PROPOSTE_MIN.map(m => <Pressable key={m} accessibilityRole="button" accessibilityLabel={`${m} min`} accessibilityState={{ selected: m === minuti }} onPress={() => setMinuti(m)} style={[styles.proposta, m === minuti && styles.propostaAttiva]}><Text style={[styles.minuti, m === minuti && styles.minutiAttivi]}>{m}</Text></Pressable>)}
           </View>
           <Azione testo="Inizio" onPress={inizia} />
-          {video && <Corpo attenuato style={{ marginTop: 16 }}>Il video parte con Inizio, qui in Pratica.</Corpo>}
           {collegamento && !video && <View style={{ marginTop: 16, gap: 8 }}>
             <CollegamentoPratica titolo={titoloLink} url={collegamento} />
-            <Corpo attenuato>Avvia il timer con Inizio, poi apri il contenuto esterno. I due tempi sono indipendenti.</Corpo>
+            <Corpo attenuato>Timer e contenuto esterno sono indipendenti.</Corpo>
           </View>}
           <AnteprimaMattino preset={scelto ? { ...scelto, durataSec: minuti * 60 } : undefined} />
           <View style={styles.preset}><IconaFamiglia id={`famiglia-${scelto?.famiglia ?? 'respiro'}`} size={36} coloriOriginali /><Text style={styles.presetNome}>{`${scelto?.nome ?? 'Meditazione'} · ${minuti} min`}</Text></View>
@@ -311,7 +310,6 @@ export function Pratica({ ora = Date.now, alTermine, preset, suono = dipendenzeE
           </View>}
           {collegamento && !video && <View style={{ paddingTop: 24, gap: 8 }}>
             <CollegamentoPratica titolo={titoloLink} url={collegamento} />
-            <Corpo attenuato>Il timer continua mentre usi il contenuto esterno.</Corpo>
           </View>}
           {!compatto && controlliTimer}
         </View>

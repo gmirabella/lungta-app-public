@@ -207,7 +207,7 @@ export function Archivio() {
     {famiglia === 'timer' && !scheda ? <View style={{
       gap: 20,
       paddingVertical: 20
-    }}><Corpo attenuato>Scegli quanto tempo dedicarti.</Corpo><Bottone testo="Apri il timer libero" onPress={() => router.push('/pratica')} /></View> : null}
+    }}><Bottone testo="Apri il timer libero" onPress={() => router.push('/pratica')} /></View> : null}
     {studiesAperti && !scheda ? <>
       <AyurvedaStudies versione={versione} onLink={apriLink} />
       {schedePersonali.map(v => riga(v.nome, () => apriScheda(v), undefined, nota(v), v.id))}
