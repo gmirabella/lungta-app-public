@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { BackHandler, Linking, Pressable, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { BackHandler, Linking, Pressable, StyleSheet, Text, TextInput, useWindowDimensions, View } from 'react-native';
 import { useFocusEffect, useLocalSearchParams, useRouter } from 'expo-router';
-import { famiglie, presetDaScheda, Scheda, schedaPerId, schedeDellaFamiglia } from '@/lib/archivio';
+import { cercaSchede, famiglie, presetDaScheda, Scheda, schedaPerId, schedeDellaFamiglia } from '@/lib/archivio';
 import { creaPraticaPersonale, DatiPraticaPersonale, elencaPratichePersonali, NOMI_TIPO, TipoPratica } from '@/lib/pratichePersonali';
 import { creaPreset, DatiPreset, elencaPreset } from '@/lib/preset';
 import { presetGiaSalvato } from '@/lib/scheda';
@@ -28,9 +28,12 @@ export function Archivio() {
   const router = useRouter();
   const [erroreLink, setErroreLink] = useState(false);
   const [famiglia, setFamiglia] = useState<string | null>(null);
+  const [ricerca, setRicerca] = useState('');
+  const daRicerca = useRef(false);
   const [scheda, setScheda] = useState<Scheda | null>(null);
   const [riferimentiAperti, setRiferimentiAperti] = useState(false);
   const [proprie, setProprie] = useState<Scheda[]>([]);
+  const risultati = cercaSchede(ricerca, proprie);
   const [versione, setVersione] = useState(0);
   const [nuovaPratica, setNuovaPratica] = useState(false);
   const [moduloPreset, setModuloPreset] = useState(false);
@@ -110,6 +113,7 @@ export function Archivio() {
     setErroreLink(false);
     if (scheda) {
       setScheda(null);
+      if (daRicerca.current) { setFamiglia(null); daRicerca.current = false; }
       return true;
     }
     if (famiglia) {
@@ -149,6 +153,11 @@ export function Archivio() {
     setErroreLink(false);
     void Linking.openURL(url).catch(() => setErroreLink(true));
   };
+  const apriRisultato = (risultato: typeof risultati[number]) => {
+    daRicerca.current = true;
+    setFamiglia(risultato.famiglia);
+    apriScheda(risultato.scheda);
+  };
   return <SchermoMovimento key={studiesAperti ? (scheda?.id ?? 'ayurveda-studies') : 'archivio'}>
     {famiglia && !scheda && famiglia !== 'altro' ? <Livello fattore={MOVIMENTO.parallasse.luna} cresce style={{ alignItems: 'center', paddingVertical: 8 }}><IconaFamiglia id={`famiglia-${famiglia}`} size={MOVIMENTO.archivio.icona} /></Livello> : null}
     {famiglia ? <Pressable accessibilityRole="button" accessibilityLabel="Indietro" onPress={indietro} style={{
@@ -158,7 +167,20 @@ export function Archivio() {
     {scheda ? null : <><Titolo>{nomeFamiglia ?? 'Archivio'}</Titolo><View style={{
       height: 16
     }} /></>}
-    {!famiglia ? <><View testID="griglia-famiglie" style={styles.griglia}
+    {!famiglia ? <>
+      <View style={[styles.ricerca, { borderColor: tema.linea }]}>
+        <TextInput accessibilityLabel="Cerca nell’Archivio" placeholder="Cerca una pratica o un argomento"
+          placeholderTextColor={tema.attenuato} value={ricerca} onChangeText={setRicerca}
+          style={[styles.campoRicerca, { color: tema.inchiostro }]} returnKeyType="search"
+          autoCorrect={false} autoCapitalize="none" disableFullscreenUI submitBehavior="submit"
+          onSubmitEditing={() => { if (risultati[0]) apriRisultato(risultati[0]); }} />
+        {ricerca ? <Pressable accessibilityRole="button" accessibilityLabel="Cancella ricerca"
+          style={styles.cancella} onPress={() => setRicerca('')}><Corpo>×</Corpo></Pressable> : null}
+      </View>
+      {ricerca.trim() ? <View>
+        <Corpo attenuato>{risultati.length ? `${risultati.length} risultati · Invio apre il primo` : 'Nessuna scheda trovata. Prova con un altro nome o argomento.'}</Corpo>
+        {risultati.map(r => riga(r.scheda.nome, () => apriRisultato(r), undefined, famiglie.find(f => f[0] === r.famiglia)?.[1], r.scheda.id))}
+      </View> : <><View testID="griglia-famiglie" style={styles.griglia}
       onLayout={evento => setLarghezzaGriglia(evento.nativeEvent.layout.width)}>
       {famiglie.map(([id, nome]) => <Pressable key={id} accessibilityRole="button" accessibilityLabel={nome}
         onPress={() => setFamiglia(id)} style={({ pressed }) => [styles.cella, { width: latoCella, opacity: pressed ? 0.6 : 1 }]}>
@@ -167,7 +189,8 @@ export function Archivio() {
       </Pressable>)}
     </View><View style={{
         height: 20
-      }} /><Bottone testo="Nuova pratica" attivo={nuovaPratica} onPress={() => setNuovaPratica(n => !n)} />{nuovaPratica ? <ModuloPratica onSalva={salvaPratica} /> : null}</> : null}
+      }} /><Bottone testo="Nuova pratica" attivo={nuovaPratica} onPress={() => setNuovaPratica(n => !n)} />{nuovaPratica ? <ModuloPratica onSalva={salvaPratica} /> : null}</>}
+    </> : null}
     {famiglia === 'timer' && !scheda ? <View style={{
       gap: 20,
       paddingVertical: 20
@@ -189,6 +212,9 @@ export function Archivio() {
   </SchermoMovimento>;
 }
 const styles = StyleSheet.create({
+  ricerca: { flexDirection: 'row', alignItems: 'center', borderBottomWidth: 1, marginBottom: 16 },
+  campoRicerca: { flex: 1, minWidth: 0, minHeight: 48, paddingVertical: 12, fontFamily: font.sans, fontSize: 16 },
+  cancella: { minWidth: 48, minHeight: 48, alignItems: 'center', justifyContent: 'center' },
   griglia: { flexDirection: 'row', flexWrap: 'wrap', columnGap: 12, rowGap: 20, paddingTop: 12, paddingBottom: 8 },
   cella: { alignItems: 'center', minHeight: 148, paddingVertical: 8, gap: 10 },
   iconaCella: { width: 84, height: 84, alignItems: 'center', justifyContent: 'center' },
